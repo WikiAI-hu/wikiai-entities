@@ -7,8 +7,8 @@
   "sync_direction": "wordpress-to-github",
   "wordpress_post_id": 1946,
   "canonical_url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/",
-  "wordpress_modified": "2026-11-21T13:16:35",
-  "html_sha256": "fd0904206e1ee18b806ec9ab7c9e04628f35e49917c2cd2ba6b378cd0e72c0a8",
+  "wordpress_modified": "2026-11-29T12:01:33",
+  "html_sha256": "3361c247462d28ea6ae35a1e1cd0c39551b0b28f52c8f9fa41b810db4c649db8",
   "spotify_show_url": "https://open.spotify.com/show/0kBSFHE2qHO8xSzi7pB5BJ",
   "apple_podcasts_show_url": "https://podcasts.apple.com/podcast/id6834785544",
   "episodes": [
@@ -66,6 +66,17 @@
       "machine_record": "episodes/05.md",
       "transcript_mirror": "transcripts/05.md",
       "timestamped_paragraphs": 35
+    },
+    {
+      "number": 6,
+      "id": "epizod-06",
+      "name": "AI Percek #06 – Mit tud a ChatGPT a cégedről? AI-láthatósági teszt 2026",
+      "canonical_url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-06",
+      "transcript_url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#atirat-06",
+      "youtube_url": "https://www.youtube.com/watch?v=JKXgWxQRu0E",
+      "machine_record": "episodes/06.md",
+      "transcript_mirror": "transcripts/06.md",
+      "timestamped_paragraphs": 36
     }
   ]
 }

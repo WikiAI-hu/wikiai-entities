@@ -11,7 +11,7 @@ Innen indult az AI Percek ötlete. A wikiAI.hu új szakmai podcast- és videóso
 
 Az AI Percek elsősorban embereknek készült – a hétköznapi tartalomfogyasztáshoz. Nem kell külön időpontot foglalni a tanulásra, és nem kell a monitor előtt ülni. Meghallgathatod a Spotify-on vagy az Apple Podcastson utazáskor, futás vagy edzés közben, egy séta alatt, házimunka mellett vagy akár csak kikapcsolódásként. Ha a képi világot is szeretnéd látni, a YouTube-on videóként nézheted meg az epizódokat.
 
-Már öt AI Percek-epizód elérhető! Az első részben a wikiAI.hu platformot ismerheted meg, a másodikban Várhelyi Csanád szakmai munkáját, a harmadikban az AI-láthatóság jelentőségét. A negyedik adás érthetően tisztázza a SEO, Local SEO, AEO, GEO, LLMO és más fontos fogalmakat, az ötödik pedig azt járja körül, miért tévedhet a ChatGPT vagy a Gemini egy vállalkozással kapcsolatban, és mit jelent a digitális bizalom. Itt megtalálod mind az öt YouTube-videót, a podcastplatformok elérhetőségét és a beszélgetések teljes, időjelöléses magyar átiratait. Hallgasd, nézd vagy olvasd – ahogy neked a legkényelmesebb.
+Már hat AI Percek-epizód elérhető! Az első részben a WikiAI.hu platformot ismerheted meg, a másodikban Várhelyi Csanád szakmai munkáját, a harmadikban az AI-láthatóság jelentőségét. A negyedik adás a SEO, Local SEO, AEO, GEO, LLMO és más fontos fogalmakat tisztázza, az ötödik az AI-hallucinációt és a digitális bizalmat járja körül. A hatodik epizód gyakorlati AI-láthatósági önellenőrzést mutat be: mit tud a ChatGPT és a Gemini a vállalkozásodról, és hogyan ismerheted fel a digitális identitás problémáit? Itt megtalálod mind a hat YouTube-videót, a podcastplatformok elérhetőségét és a beszélgetések teljes, időjelöléses magyar átiratait. Hallgasd, nézd vagy olvasd – ahogy neked a legkényelmesebb.
 
 Miért indítottuk el az AI Percek podcastot?
 
@@ -29,7 +29,7 @@ A lényeg nem az, hogy minél több szakkifejezést jegyezz meg. Hanem hogy amik
 
 Rövid, lendületes beszélgetésekben gondolkodunk, felesleges körmondatok nélkül. Nem ígérünk mesterségesen sűrű megjelenést: olyan témákat hozunk, amelyek valóban segítenek eligazodni a gyorsan változó digitális világban.
 
-Az AI Percek epizódjai – a wikiAI.hu-tól az AI-hallucinációig és a digitális bizalomig
+Az AI Percek epizódjai – a WikiAI.hu-tól az AI-láthatósági önellenőrzésig
 
 AI Percek #01 – Bemutatkozik a wikiAI.hu
 
@@ -119,6 +119,32 @@ Nézd meg az AI Percek 5. epizódját a YouTube-on · Olvasd el a teljes, idője
 
 Hanganyagként az AI Percek a Spotify-on és az Apple Podcastson is követhető.
 
+AI Percek #06 – Mit tud a ChatGPT a cégedről? AI-láthatósági teszt 2026
+
+Hogyan ellenőrizheted 15 perc alatt, programozói tudás nélkül, hogy mit tud a ChatGPT, a Gemini és a Google a vállalkozásodról? Az AI Percek hatodik, 15 perc 23 másodperces magyar nyelvű epizódja az ötödik részben tárgyalt AI-hallucináció és digitális bizalom kérdését gyakorlati oldalról folytatja.
+
+A beszélgetés egy egyszerű cégvezetői AI-láthatósági önellenőrzést mutat be. A név szerinti felismerés és a név nélküli, ügyfélszemszögű ajánlás két külön vizsgálati helyzet: az első azt mutathatja meg, mit tud egy AI-rendszer a cégről, a második pedig azt, hogy egy adott kérdésre megemlíti-e vagy ajánlja-e azt. Az adatok és a hivatkozott források pontosságát mindkét esetben ellenőrizni kell.
+
+Miről szól a hatodik epizód?
+
+AI-láthatóság és AI-ajánlás: a ChatGPT, a Gemini és a Google válaszainak, illetve találatainak összehasonlítása.
+
+Digitális identitás: ki a vállalkozás, mit csinál, hol működik, és kinek segít? A weboldal, a Google Cégprofil és más nyilvános források adatainak következetessége.
+
+Entity Engineering és strukturált adatok: a Schema.org és a JSON-LD szerepe a gépi értelmezhetőségben.
+
+WikiAI Schema Peek: a weboldalak strukturált adatainak és deklarált entitáskapcsolatainak vizsgálatát támogató eszköz.
+
+Önellenőrzés vagy szakértői audit: milyen problémákat ismerhet fel egy cégvezető, és mikor lehet szükség szakmai helyzetértékelésre?
+
+A hatodik részhez kapcsolódó WikiAI Schema Peek a WikiAI.hu magyar és angol nyelvű, ingyenes strukturáltadat-ellenőrző eszközprojektje. Az entitásmérnökség, a SEO, a Local SEO, az AEO, a GEO és az LLMO üzleti összefüggéseihez is kapcsolódik. A szakmai háttérhez Várhelyi Csanád AI-láthatósági szakértő és szaktanácsadó publikációi és szakértői referenciaoldala nyújtanak további tájékozódási lehetőséget.
+
+Szerkesztői pontosítás: egyetlen AI-válasz nem reprezentatív mérés, az új beszélgetés önmagában nem zár ki minden személyre szabást, a székhely és a telephely pedig jogszerűen eltérhet egymástól. Az adatok következetessége és a strukturált adatok megléte nem bizonyítja az AI-ajánlás konkrét okát, és nem garantál helyezést vagy ajánlást. A bemutatott céges helyzetek szemléltető példák.
+
+Nézd meg az AI Percek 6. epizódját a YouTube-on · Olvasd el a teljes, időjelöléses magyar átiratot · Nézd meg az előző részt.
+
+Az AI Percek podcastsorozatot a Spotify-on és az Apple Podcastson is követheted.
+
 Mitől lesz igazán jó egy weboldal az AI korszakában?
 
 Attól, hogy nemcsak látványos, hanem egyértelmű is. A látogató gyorsan megtalálja, amit keres; a keresőrobot fel tudja térképezni a fontos oldalakat; az információt feldolgozó rendszerek pedig következetes, pontos szöveget találnak a vállalkozásról.
@@ -177,15 +203,15 @@ Miért tettük közzé a podcastok teljes szövegét is?
 
 Mert egy jó gondolatot nemcsak meghallgatni lehet, hanem később megkeresni, újraolvasni és továbbgondolni is. Ha például az LLM-first vagy a Knowledge Graph jelentése érdekel, nem kell végigpörgetned az egész videót: az átiratban közvetlenül is megtalálhatod a beszélgetés adott részét.
 
-A két epizódhoz magyar SRT-alapú, időjelöléses átirat tartozik. Ezek a szövegek segítik a hozzáférhetőséget, az olvasói tájékozódást, a témák visszakeresését és azt is, hogy a weboldal ne csak videóként, hanem szöveges szakmai forrásként legyen értelmezhető. Egy RAG-alapú rendszer számára is a hozzáférhető, világos, pontos szöveg jelenthet jó kiindulópontot.
+Mind a hat epizódhoz magyar SRT-alapú, időjelöléses átirat tartozik. Ezek a szövegek segítik a hozzáférhetőséget, az olvasói tájékozódást, a témák visszakeresését és azt is, hogy a weboldal ne csak videóként, hanem szöveges szakmai forrásként legyen értelmezhető. Egy RAG-alapú rendszer számára is a hozzáférhető, világos, pontos szöveg jelenthet jó kiindulópontot.
 
 Így az AI Percek egyszerre lehet videó, podcast és olvasható tudásanyag – három különböző felhasználási mód, egy közös szakmai tartalommal.
 
-Az AI Percek első öt epizódjának teljes magyar átirata
+Az AI Percek első hat epizódjának teljes magyar átirata
 
-Mind az öt epizód teljes magyar szövege külön lenyitható, időjelölésekkel ellátott átiratként olvasható. Az SRT-feliratokból készült változatokban könnyen visszakeresheted a szakmai fogalmakat és példákat, vagy a hanganyag meghallgatása nélkül is elolvashatod a beszélgetéseket.
+Mind a hat epizód teljes magyar szövege külön lenyitható, időjelölésekkel ellátott átiratként olvasható. Az SRT-feliratokból készült változatokban könnyen visszakeresheted a szakmai fogalmakat és példákat, vagy a hanganyag meghallgatása nélkül is elolvashatod a beszélgetéseket.
 
-1. epizód – Bemutatkozik a wikiAI.hu (teljes, időjelöléses átirat)
+▾ 1. epizód – Bemutatkozik a wikiAI.hu (teljes, időjelöléses átirat)
 
 [00:00] Hát, kezdjük is rögtön egy kérdéssel. Szóval képzeld el, hogy lehet egy magyar vállalkozás szakmailag egyszerűen kiváló úgy, hogy a digitális világ mondjuk szinte semmit sem tud róla. Hát ez egy nagyon kemény kérdés, de a rövid válasz az, hogy ma már aligha. Üdvözlünk ebben a mai mélyreható elemzésben. A témánk a wikiAI.hu nevű új magyar platform.
 
@@ -211,7 +237,7 @@ Mind az öt epizód teljes magyar szövege külön lenyitható, időjelölésekk
 
 [04:23] Úgyhogy mindenképp érdemes lesz visszatérni. Így van. De addig is, zárásként egy kis provokáció, gondolkodj el ezen. Ha egy mesterséges intelligencia ma, hát kizárólag a neten fellelhető nyilvános adatok alapján írna egy összefoglalót a te vállalkozásodról vagy a szakmai múltadról, vajon mennyire lenne pontos az a kép, amit a világnak mutat?
 
-2. epizód – Várhelyi Csanád, webfejlesztés és AI-láthatóság (teljes, időjelöléses átirat)
+▾ 2. epizód – Várhelyi Csanád, webfejlesztés és AI-láthatóság (teljes, időjelöléses átirat)
 
 [00:00] Hát képzeld el azt a helyzetet, hogy a Google holnap úgy dönt, hogy szóval soha többé nem küld látogatót a weboldaladra. Mhm, mert ő maga válaszolja meg. Pontosan, ő maga válaszolja meg a felhasználók kérdéseit. És ugye ez nem valami távoli sci-fi, ez a folyamat gyakorlatilag már javában zajlik. Szóval ha cégvezető vagy, neked is érdemes belegondolnod abba, hogy ma már egy vizuálisan gyönyörű, hibátlanul működő weboldal
 
@@ -247,7 +273,7 @@ Mind az öt epizód teljes magyar szövege külön lenyitható, időjelölésekk
 
 [06:18] Hát igen, ezen tényleg érdemes rágódni egy kicsit. Mindenképp. Köszönjük, hogy ma is velünk tartottál ebben az elemzésben.
 
-3. epizód – AI-láthatóság 2026: az AI érti a cégedet? (teljes, időjelöléses magyar átirat)
+▾ 3. epizód – AI-láthatóság 2026: az AI érti a cégedet? (teljes, időjelöléses magyar átirat)
 
 Az alábbi szöveg a harmadik epizód feltöltött magyar SRT-feliratából készült, a beszélgetés egészét követi 00:00-tól 10:38-ig. A beszélt nyelv természetes fordulatai megmaradtak.
 
@@ -319,7 +345,7 @@ Az alábbi szöveg a harmadik epizód feltöltött magyar SRT-feliratából kés
 
 [10:18] Vagy zavarában egyszerűen némán továbbgörgetne a legközelebbi versenytársadhoz? Hát igen, ez az a kérdés, amivel előbb utóbb minden cégvezetőnek szembe kell néznie. Nagyon szépen köszönjük, hogy ma is velünk tartottál ebben a felfedezésben. Reméljük tényleg rengeteg hasznos, azonnal alkalmazható gondolatot tudtál meríteni. AI percek. Érthető technológia, használható tudás néhány percben.
 
-4. epizód – SEO, Local SEO, AEO, GEO, LLMO és az AI-keresés fogalmai (teljes magyar átirat, 21:19)
+▾ 4. epizód – SEO, Local SEO, AEO, GEO, LLMO és az AI-keresés fogalmai (teljes magyar átirat, 21:19)
 
 A negyedik AI Percek-epizód teljes, időjelöléses magyar szövegét a publikáláshoz előkészített SRT-feliratból állítottuk össze. A beszélgetés eredeti nyelvezetét megőriztük; a perc:másodperc jelölések segítségével a témák könnyen visszakereshetők.
 
@@ -459,7 +485,7 @@ A negyedik AI Percek-epizód teljes, időjelöléses magyar szövegét a publik�
 
 [20:59] De pont azért vagyunk itt, hogy ne a pánik, hanem a megértés vezessen minket. Ha tetszett a mai mélyfúrásunk, és szeretnél még több ilyen letisztult elemzést hallani, kérlek kövesd az AI Percek műsorát a YouTube-on, a Spotify-on és az Apple Podcaston. Köszönjük, hogy ma is velünk tartottál! AI Percek: érthető technológia, használható tudás néhány percben.
 
-5. epizód – Miért a konkurenciádat ajánlja a ChatGPT? AI-hallucináció és digitális bizalom (teljes magyar átirat, 11:24)
+▾ 5. epizód – Miért a konkurenciádat ajánlja a ChatGPT? AI-hallucináció és digitális bizalom (teljes magyar átirat, 11:24)
 
 Az ötödik AI Percek-epizód teljes, időjelöléses magyar szövege a publikáláshoz átadott 5epizod.srt felirat alapján készült. Az elhangzott beszéd szövegét megőriztük, és a feliratokat rövid, időjelöléses bekezdésekbe rendeztük a könnyebb olvashatóságért.
 
@@ -533,6 +559,82 @@ Az ötödik AI Percek-epizód teljes, időjelöléses magyar szövege a publiká
 
 [11:10] a legjobbak és kinek tudtok segíteni? Vagy inkább kitalál rólatok valami teljesen mást? Fú, ez egy nagyon kemény kérdés! Ezzel is zárjuk a mai beszélgetésünket. AI percek, érthető technológia, használható tudás néhány percben.
 
+▾ 6. epizód – Mit tud a ChatGPT a cégedről? AI-láthatósági teszt 2026 (teljes, időjelöléses magyar átirat)
+
+Az átirat a hatodik epizódhoz átadott Transcript.srt felirat alapján készült, 00:00 és 15:23 között. Az elhangzottak szövegét rövid, időjelöléses bekezdésekbe rendeztük, a WikiAI és a WikiAI Schema Peek névalakot egységesítettük. Az AI-generált párbeszédben előfordulhatnak átírási pontatlanságok és leegyszerűsítések; a fenti szerkesztői pontosítás az ajánlási következtetésekre is vonatkozik.
+
+[00:00] Képzeld el a következő szituációt, ami valószínűleg veled is megtörtént már, vagy hát nagyon hamar meg fog. Hétfő reggel van, kezedben gőzölög a kávéd és ráhangolódsz a hétre. A klasszikus hétfő reggeli kávé. Igen. Pontosan. Szóval megnyitod a böngésződet, behozod mondjuk a ChatGPT-t, a Geminit vagy valamelyik másik AI asszisztenst, és tisztán kíváncsiságból rákeresel a saját vállalkozásodra.
+
+[00:25] Csak egy egyszerű kérdés, ugye? Igen, csak annyit írsz be, hogy mit tudsz a cégemről. És ahogy a gép elkezdi generálni a válaszokat, hát a kávéscsésze hirtelen megáll a levegőben a kezedben. Mert amit a képernyőn látsz, annak köze sincs a valósághoz. Pontosan. Köszönőviszonyban sincs azzal, amit te nap, mint nap vérrel verítékkel felépítettél. Szóval üdvözlünk a mai elemzésünkben. A legutóbbi ötödik beszélgetésünk alkalmával pont ezt a furcsa
+
+[00:51] jelenséget jártuk körül. Így van, hogy hogyan képes a mesterséges intelligencia hallucinálni, vagyis magabiztosan téves információkat állítani egy cégről. Ma viszont a te kezedbe adjuk az irányítást. De rögtön az elején tisztázzunk egy nagyon fontos dolgot a mai témánk címével kapcsolatban. A tizenöt percről beszélünk. Igen, az a bizonyos tizenöt perc az nem a mi beszélgetésünk hossza.
+
+[01:16] Ez az az idő, ami alatt te magad ott az íróasztalodnál el tudod végezni ezt a gyors AI láthatósági önellenőrzést mindenféle programozói tudás nélkül. Ez egy nagyon fontos megkülönböztetés, igen. Ha belegondolunk ebbe a hétfő reggeli szituációba, az egész olyan, mintha belenéznél egy digitális tükörbe, de a, a tükörkép valaki másnak a ruháját viselné. Ez egy nagyon jó hasonlat.
+
+[01:41] Vagy tudod, egy tíz évvel ezelőtti frizurádat mutatná. Szóval honnan veszi az AI ezt a képet rólad? Miért pont ezt a torz verziót mutatja a világnak? Cégvezetőként az első ösztönöm az lenne, hogy egyszerűen beírom a saját nevemet és megnézem, mi jön ki. Hát ez a ruhás hasonlat azért zseniális, mert tökéletesen rávilágít arra, hogy a mesterséges intelligencia nem egy fix, hivatalos cégbírósági
+
+[02:05] adatbázisból olvassa fel a válaszokat. Hanem miből? A weben fellelhető, gyakran éveken át felhalmozott adattöredékekből. A te digitális nyomaidból varrja össze azt a bizonyos ruhát, ráadásul valós időben. És ahhoz, hogy ezt a torzítást felismerjük, nem elég egyetlen keresés. Két nagyon specifikus, egymástól teljesen eltérő tesztet kell elvégeznünk. Itt mutatkozik meg a név szerinti ismeret, illetve a tényleges
+
+[02:30] ajánlás közötti hatalmas szakadék. Szóval hol is kezdjük a vizsgálatot? Az első lépés az úgynevezett név szerinti lekérdezés. Konkrétan nyílt kártyákkal megkérdezed az adott modelltől, hogy mit tudsz a te céged neve vállalkozásról. És miket kérdezek még? Mivel foglalkozik, hol működik és mik a forrásaid? Ez egy direkt rákérdezés, ahol a gép fókuszáltan a te márkanevedet keresi. Oké, tegyük fel, beírom a cég nevet, és a gép elkezdi pörgetni a válaszokat.
+
+[02:59] Ha kidobja a logómat vagy felismeri a nevet, akkor én már hátra is dőlhetek, hogy szuper, létezem a számára? Hát ha ott megállsz, akkor belesétálsz egy hatalmas csapdába. Komolyan? Igen, sokkal mélyebbre kell nézni. Az, hogy ismeri a nevedet, az igazából csak a belépőkártya. Ellenőrizned kell a pontosságot. Vagyis, hogy mit ír rólam? Pontosan. Jól lőtte be a tevékenységi kört? Lehet, hogy te ma már prémium ipari automatizálással foglalkozol, de ő még
+
+[03:26] mindig egy tíz évvel ezelőtti egyszerű villanyszerelő cégként ír le téged. Aha, mert egy régi cégtárban ez maradt fent. Így van. És stimmel a működési terület, frissek az adatok? És van egy kritikus pont, amit szinte mindenki kihagy, vagyis rá kell kattintanod a gép által megadott forrásokra. Várj, tehát ne higgyek vakon annak, amit ilyen magabiztosan, szép kerek mondatokban elém tesz? Semmiképpen. Nagyon gyakori, hogy az AI végtelenül magabiztosan ír le egy céget, de
+
+[03:54] ha megnézed a forrást, kiderül, hogy egy teljesen irreleváns, évekkel ezelőtti cikkre mutat. Vagy egy megszűnt oldalra. Vagy ami a legrosszabb, egyenesen a legnagyobb versenytársad blogbejegyzésére hivatkozik. Szóval a folyékony AI válasz nem egyenlő a tényszerűséggel. Ezt neked kell ellenőrizned. Értem. Tehát ez az a bizonyos klasszikus hallucináció, amiről múltkor beszéltünk. Pontosan. Bólogat, határozottan a szemedbe néz, de ha mögé nézel, teljesen üres a doboz.
+
+[04:20] Na de lépjünk tovább. Tegyük fel, elvégzem ezt az első tesztet. Mindent jól ír, jók a linkek. Kipipálhatom a digitális jelenlétemet? Még véletlenül sem. És itt következik a második teszt, ami üzleti szempontból talán még az elsőnél is fontosabb. Mi lenne az? A keresés ügyfélszemszögből. Gondolj bele a vásárlód fejébe. Egy új potenciális megrendelő sosem fog rákeresni a te konkrét céged nevére.
+
+[04:46] Mert még nem is ismer. Pontosan. Neki van egy problémája, amire megoldást keres, és ezt a problémát fogja megfogalmazni a gépnek. Szóval most el kell játszanom az ügyfelet. De hogyan modellezzem ezt anélkül, hogy a gép rájönne, hogy még mindig én vagyok az? Hát ennek egyetlen szigorú szabálya van. Nyitnod kell egy teljesen új, tiszta beszélgetésablakot. Egy újat. Igen, nem folytathatod ugyanabban, ahol az előbb a saját cégedről kérdezted.
+
+[05:11] Feli kicsit ezt a részt mindig furcsálltam. Miért annyira fontos ez az új ablak? Mert a gép emlékszik a kontextusra. De ez végül is csak egy szoftverkód. Nem, nem egy pincér, aki megpróbál a kedvembe járni a nagyobb borravaló reményében. Hát nagyon jó a felvetés, de a mechanizmus a háttérben meglepően hasonlít ahhoz a pincérhez, csak más okokból. Tényleg. A modern nagy nyelvi modellek, mint a ChatGPT vagy a Gemini úgynevezett kontextuális ablakokkal dolgoznak, arra lettek betanítva, hogy fenntartsák
+
+[05:38] a beszélgetés folytonosságát. Vagyis alkalmazkodnak hozzám. Így van. Ha ugyanabban az ablakban, ahol tíz másodperccel ezelőtt a saját cégedről, mondjuk a Kovács és társa Kft.-ről faggattad a rendszert, hirtelen felteszel egy általános kérdést. Az algoritmus a korábbi kérdésnek hatalmas súlyt ad. Aha. Szóval azt feltételezi, hogy engem nagyon érdekel ez a Kovács cég. Pontosan. Azt hiszi, hogy ha most ipari kivitelezőt keresel, biztosan örülni fogsz, ha ezt a céget ajánlja.
+
+[06:04] Megpróbál igazodni hozzád. És ez fals eredményt ad. Egy hatalmas fals pozitív eredményt. A valóságban egy tiszta lappal induló felhasználónak egyáltalán nem biztos, hogy téged ajánlana. Hú, ez elképesztően fontos. Lényegében önmagunkat csapnánk be, ha egy szálon vinnénk végig a tesztet. Így van. Tehát nyitok egy friss ablakot. Cégnevet elfelejtem. És felteszem a kérdést mondjuk úgy, hogy milyen cégeket ajánlanál nyílászáró cserére Debrecenben?
+
+[06:30] Vagy ha B2B piacon vagy akkor, hogy ki épít ipari csarnokokat Kelet-Magyarországon. És megkérdezem, hogy miért pont őket ajánlod. Így van. És ez az a pont, ahol elválik a pelyva a búzától. Tisztáznunk kell, hogy a keresőbeli jelenlét nem azonos a név szerinti ismerettel. Az AI említés pedig fényévekre van attól, amikor egy ügyfélkérdésre a gép aktívan, érvekkel alátámasztva téged fog ajánlani. A puszta említés és az ajánlás között óriási a szintkülönbség.
+
+[06:58] De álljunk meg itt egy pillanatra, öhm, mert van bennem egy erős adag gyakorlati szkepticizmus. Hallgatom. Tegyük fel, hogy beírom ezt az ügyfélkérdést teljesen tiszta lappal, és a gép ahelyett, hogy a saját húszéves szolgáltatásomat dobná ki, egy kétéves, alig ismert versenytársamat hozza be első helyen. Ekkor azonnal pánikba kell esnem, és ki kell rúgnom az egész marketing csapatomat? Hát vegyünk egy mély levegőt.
+
+[07:24] A válasz egy nagyon határozott nem. Hú, na ennek örülök. Az egyik legfontosabb szabály, hogy soha ne vonj le végleges szakmai következtetést egyetlen próbakeresésből. A Google, a ChatGPT és a Gemini teljesen eltérő válaszokat adhatnak. Miért? Mert más modelleket és indexeket használnak. Eltérő a geolokációs beállításuk is. Előfordulhat, hogy a te irodai IP címedről nem vagy az első háromban, de egy másik
+
+[07:48] városból mobilról te lennél az első. Szóval egyetlen teszt nem reprezentatív. Egyáltalán nem. Ez a két teszt arra való, hogy lásd a nagy összképet, felismerj egy tendenciát. Oké, szerintem most egy csomó marketinges fellélegzett a hangszórók túloldalán, de tegyük fel, hogy a tendencia tényleg rossz. Látjuk a tüneteket. Mondjuk az AI rendszeresen rossz városba tesz minket. Mi a betegség? Miből dolgozik a gép?
+
+[08:13] Itt érkezünk el a gyökérokhoz, amit a digitális identitás négy alapkérdésének hívunk. Mik ezek? Bármelyen iparágban is dolgozol, az interneten fellelhető információidnak négy kérdésre kell tisztán és egységesen válaszolnia. Ki vagy? Mit csinálsz? Hol működsz? Kinek segítesz? Ez első hallásra nagyjából annyira hangzik bonyolultnak, mint egy elsős olvasókönyv. Ki vagyok én? Hát a saját cégem.
+
+[08:38] Ezt mindenki tudja. Emberi ésszel egyértelműnek tűnik, de hidd el, a digitális gyakorlatban döbbenetes káosz tud uralkodni. Ezeknek az adatoknak tökéletes összhangban kell lenniük a saját weboldaladon, a Google cégprofilban, a hivatalos cégadatokban. Mindenhol ugyanannak kell lennie? Pontosan. A mesterséges intelligencia nem ember, ő mintázatokat keres. Ha nem ért valamit, nem tud felhívni telefonon, hogy: "Elnézést, most akkor hol is van a központjuk?"
+
+[09:02] Értem. Játsszunk el egy gondolatkísérlettel. Vegyünk egy kitalált ipari B2B céget, mondjuk csarnoképítőket. húsz éve a piacon vannak. Kinövik a belvárosi irodát és kiköltöznek egy új ipari parkba. Ühüm, gyakori eset. Megcsinálják az új telephelyet, de a weboldaluk láblécében, amire évek óta senki nem nézett rá, még mindig a régi cím szerepel. Ugyanez maradt a Facebookon is. És gondolom a székhelyük meg teljesen máshol van.
+
+[09:27] Így van. A hivatalos székhelyük mondjuk Budapesten van bejegyezve az ügyvédnél, miközben ők valójában kizárólag Kelet-Magyarországon dolgoznak. Ha jól értem, egy humán ügyfél ezen átlát, mert felhív. De mit csinál ezzel az AI? Hát egyenesen beleütközik egy logikai falba. Képzeld magad a gép helyébe. Próbálom. Lát egy budapesti székhelyet, egy belvárosi címet a láblécben, a szövegben meg azt olvassa, hogy a cég debreceni.
+
+[09:53] Mit tesz a gép? Extrém módon elbizonytalanodik. Mert ellentmondásos az adat. Pontosan. A nyelvi modellek valószínűségekkel dolgoznak, számára a bizonyosság zuhan, és mivel a megbízhatóság a célja, egyszerűen ejti a te tapasztalt cégedet, és egy egyértelműbb, akár sokkal fiatalabb versenytársat fog ajánlani. Csak mert ott nincs ellentmondás. Így van. Nem azért sorol hátra, mert büntetni akar.
+
+[10:17] Egyszerűen a legkisebb kockázatú utat választja. És te cégvezetőként ebből semmit nem veszel észre, csak azt, hogy a telefon egyre ritkábban csörög. Szóval, ha mindent kijavítok, a láblécet, a Facebookot, felmerül bennem egy kérdés. Igen? Vajon az AI ugyanazt a szöveget nézi, amit az én emberi szemem lát a weboldalon, vagy ő valami mást is olvasott a háttérben? És ez az a pont, ahol át kell lépnünk a látható betűk világából
+
+[10:42] a láthatatlan, kifejezetten gépeknek szóló adatok világába. Aha. Ez a strukturált adatok világa, az úgynevezett schema.org vagy JSON-LD rendszere. De ahogy megígértük, nem fogunk kódolásról és zsargonról beszélni a mai elemzés során. Amit a hallgatók nevében is nagyon köszönök. Akkor fordítsuk le egy analógiával. Képzeljük el, hogy kint van egy szép színes óriásplakátunk az embereknek, mondjuk a weboldalunk. Ühüm.
+
+[11:07] És ez a strukturált adat olyan, mintha ezen felül egy tökéletesen rendszerezett digitális névjegykártyát csúsztatnánk fül alatt közvetlenül az AI zsebébe. Abszolút. Ez egy nagyon találó analógia. Ühüm. Az óriásplakát lenyűgözi a humán látogatód, de a feltérképező botokat egyáltalán nem érdekli a szép dizájn. Ők egyértelmű információra éheznek. Mert az emberi nyelv zavaros. Pontosan. Ha azt írod, hogy alma, a gépnek ki kell találnia, hogy gyümölcsöt
+
+[11:34] árulsz, vagy te vagy a Tehó óriás, de a digitális névjegykártya megmondja neki kódoltan, hogy figyelem, ez egy vállalat, ez a koordinátája és így tovább. Leveszem a válláról a találgatás terhét. Így van. Oké, de én egy laikus cégvezető vagyok. Honnan tudjam, hogy a webfejlesztőm nem felejtette-e el belerakni ezt az oldalamba? Van erre valamilyen eszköz? Szerencsére létezik megoldás. Érdemes itt megemlíteni természetesen a WikiAI Schema Peek nevű eszközt.
+
+[12:02] Ez micsoda pontosan? Ez egy ingyenes magyar és angol nyelvű szakmai eszköz a WikiAI.hu-n, amely Várhelyi Csanád kezdeményezésére jött létre. Segít megvizsgálni a weboldal adatait és entitás kapcsolatait egy online vizsgálóval. Szóval belelátok a gép fejébe? Tegyük fel, lefuttatom és minden zöld. Akkor holnap reggelre én leszek az első számú AI ajánlat? Hát nagyon óvatosan kell ezzel bánni, mert ez egy technikai
+
+[12:29] segédeszköz és nem egy varázsgömb. Szóval nem garantálja az első helyet. Egyáltalán nem jósolja meg, hogy az AI fog-e ajánlani, csupán a gépi olvashatóságot ellenőrzi. Olyan ez, mint a ház alapozása. Egy betonlapba nem lehet beköltözni, de ha hiányzik, a palota is összedől az AI szemében. Érthető. Na de ha már van egy ilyen szuper eszközöm, ugyanezeket a teszteket elvégezhetem a versenytársaimon is, nem?
+
+[12:53] Megnézem, róluk mit mond az AI. Sőt, kifejezetten érdemes megfigyelni, mit mond róluk a gép, milyen forrásokra hivatkozik náluk. De van egy hatalmas csapda. Éreztem, hogy jön egy "de". Ne vonjunk le téves következtetéseket az algoritmusok működéséről. Ha őt ajánlja, téged nem. Ne hidd, hogy azért van, mert piros a gomba weboldalán. Szóval ne próbáljam visszafejteni az algoritmust egyetlen válaszból. Pontosan.
+
+[13:17] Nem szabad túlgondolni. Az önellenőrzés célja a felismerés, nem a végleges diagnózis. És ez el is vezet minket a határokhoz. Hol kezdődik a profi szakértői munka, és meddig tart a barkácsolás? Mondjuk, ha elírtam a nyitvatartást, azt javítsam ki én, de ne kezdjem el a vasárnapi ebéd után átprogramozni a weboldalam architektúráját, mert a ChatGPT nem mondta be a nevemet. Ennél pontosabban nem is lehetett volna megfogalmazni.
+
+[13:42] Egy régi telefonszám átírása vagy elavult szöveg frissítése tipikus belső feladat. És mikor kell a szakember? A keresési láthatóság, az entitás azonosítás, a strukturált adatok mélyebb rendbetétele és a komplex webarchitektúra azonban professzionális szakértői kompetencia. Mint amikor megmérem a vérnyomásom, de a gyógyszert az orvos írja fel. Így van. Most, hogy a mai elemzésünk végéhez közeledünk, foglaljuk össze,
+
+[14:07] hova fordulhatnak a hallgatók, ha látják a torz tükörképet, és profi segítségre van szükségük. Elsődlegesen a WikiAI.hu platformot érdemes megemlíteni, ami a magyar vállalkozások AI láthatósági és tudásplatformja. És itt jön képbe újra Várhelyi Csanád. Igen, Várhelyi Csanád, mint AI láthatósági szakértő és szaktanácsadó a WikiAI.hu felelős szerkesztője. Ő önálló helyzetértékelést, auditot, stratégiai konzultációt
+
+[14:34] és mentorálást nyújt. Ühm. De fontos kiemelni, hogy nála nem kötelező a kivitelezést is megrendelni. A cégvezető a kapott tervet a saját meglévő marketingesével és fejlesztőjével is nyugodtan megvalósíthatja. Tehát további tájékozódásért irány a WikiAI.hu és a varhelyicsanad.hu oldal. Mielőtt azonban teljesen elbúcsúznánk, arra kérlek, gondolj bele egy dologba. Ez a legfontosabb kérdésünk mára.
+
+[14:58] Így van. Ha egy mesterséges intelligencia ma este csak az interneten fellelhető digitális nyomaid alapján ítélné meg a cégedet, vajon téged alkalmazna holnap reggel? A vállalkozásod digitális jelenléte akkor igazán értékes, ha nem csak megtalálható, hanem az emberek és a mesterséges intelligencia számára is pontosan értelmezhető. AI Percek, érthető technológia, használható tudás néhány percben
+
 Hogyan készül az AI Percek?
 
 A podcast témáit a wikiAI.hu szakmai érdeklődése és a vállalkozások digitális kérdései adják. A beszélgetésekhez forrásanyagokat készítünk elő, amelyekből az AI segítségével magyar nyelvű, két műsorvezetős hanganyag születik. A videós változatokhoz AI-alapú vizuális elemek és szerkesztett hang társulnak.
@@ -577,9 +679,13 @@ Miért tévedhet a ChatGPT vagy a Gemini egy vállalkozásról?
 
 Az AI-rendszerek hiányos, régi vagy félreértelmezett információk alapján is megfogalmazhatnak egy választ, sőt időnként magabiztosan téves állítást közölhetnek. Ezért egy cég számára fontos a pontos, ellenőrizhető digitális bemutatkozás. Az AI Percek ötödik epizódja szemléletes B2B példákkal magyarázza el az AI-hallucinációt, a forráshivatkozás és az ajánlás különbségét, valamint a digitális bizalom jelentőségét.
 
+Hogyan ellenőrizhetem vállalkozásom AI-láthatóságát programozói tudás nélkül?
+
+Az AI Percek hatodik epizódja egyszerű, körülbelül 15 perces önellenőrzést mutat be: a név szerinti AI-felismerés és a név nélküli ajánlás külön vizsgálatát, a források és a vállalkozási adatok ellenőrzését, valamint a strukturált adatok szerepét. A WikiAI Schema Peek technikai diagnosztikai segédeszköz, nem ajánlási rangsormérő. Az önellenőrzés nem helyettesíti a teljes szakértői auditot.
+
 Miért hasznos a teljes szöveges átirat?
 
-Mert gyorsan visszakereshetővé és olvashatóvá teszi a beszélgetésekben elhangzott fogalmakat, példákat és megállapításokat. A cikk mind az öt epizód teljes magyar, időjelöléses átiratát tartalmazza, így a podcast szakmai tartalma szövegesen is elérhető.
+Mert gyorsan visszakereshetővé és olvashatóvá teszi a beszélgetésekben elhangzott fogalmakat, példákat és megállapításokat. A cikk mind a hat epizód teljes magyar, időjelöléses átiratát tartalmazza, így a podcast szakmai tartalma szövegesen is elérhető.
 
 Az AI Percek innen folytatódik
 

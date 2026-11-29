@@ -29,6 +29,9 @@
         },
         {
           "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-05"
+        },
+        {
+          "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-06"
         }
       ]
     },
@@ -155,6 +158,31 @@
         "url": "https://www.youtube.com/watch?v=oLDEUGbBRfQ",
         "embedUrl": "https://www.youtube.com/embed/oLDEUGbBRfQ",
         "name": "AI Percek #05 – Miért a konkurenciádat ajánlja a ChatGPT? AI-hallucináció és digitális bizalom"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-06",
+      "name": "AI Percek #06 – Mit tud a ChatGPT a cégedről? AI-láthatósági teszt 2026",
+      "episodeNumber": 6,
+      "description": "Hogyan ellenőrizheted 15 perc alatt, programozói tudás nélkül, hogy mit tud a ChatGPT, a Gemini és a Google a vállalkozásodról? Az AI Percek hatodik, 15 perc 23 másodperces magyar nyelvű epizódja az ötödik részben tárgyalt AI-hallucináció és digitális bizalom kérdését gyakorlati oldalról folytatja. A beszélgetés egy egyszerű cégvezetői AI-láthatósági önellenőrzést mutat be. A név szerinti felismerés és a név nélküli, ügyfélszemszögű ajánlás két külön vizsgálati helyzet: az első azt mutathatja meg, mit tud egy AI-rendszer a cégről, a második pedig azt, hogy egy adott kérdésre megemlíti-e vagy ajánlja-e azt. Az adatok és a hivatkozott források pontosságát mindkét esetben ellenőrizni kell. Miről szól a hatodik epizód? AI-láthatóság és AI-ajánlás: a ChatGPT, a Gemini és a Google válaszainak, illetve találatainak összehasonlítása. Digitális identitás: ki a vállalkozás, mit csinál, hol működik, és kinek segít? A weboldal, a Google Cégprofil és más nyilvános források adatainak következetessége. Entity Engineering és strukturált adatok: a Schema.org és a JSON-LD szerepe a gépi értelmezhetőségben. WikiAI Schema Peek: a weboldalak strukturált adatainak és deklarált entitáskapcsolatainak vizsgálatát támogató eszköz. Önellenőrzés vagy szakértői audit: milyen problémákat ismerhet fel egy cégvezető, és mikor lehet szükség szakmai helyzetértékelésre? A hatodik részhez kapcsolódó WikiAI Schema Peek a WikiAI.hu magyar és angol nyelvű, ingyenes strukturáltadat-ellenőrző eszközprojektje. Az entitásmérnökség, a SEO, a Local SEO, az AEO, a GEO és az LLMO üzleti összefüggéseihez is kapcsolódik. A szakmai háttérhez Várhelyi Csanád AI-láthatósági szakértő és szaktanácsadó publikációi és szakértői referenciaoldala nyújtanak további tájékozódási lehetőséget. Szerkesztői pontosítás: egyetlen AI-válasz nem reprezentatív mérés, az új beszélgetés önmagában nem zár ki minden személyre szabást, a székhely és a telephely pedig jogszerűen eltérhet egymástól. Az adatok következetessége és a strukturált adatok megléte nem bizonyítja az AI-ajánlás konkrét okát, és nem garantál helyezést vagy ajánlást. A bemutatott céges helyzetek szemléltető példák. Nézd meg az AI Percek 6. epizódját a YouTube-on · Olvasd el a teljes, időjelöléses magyar átiratot · Nézd meg az előző részt. Az AI Percek podcastsorozatot a Spotify-on és az Apple Podcastson is követheted.",
+      "inLanguage": "hu-HU",
+      "url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-06",
+      "partOfSeries": {
+        "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#podcast"
+      },
+      "transcript": {
+        "@type": "CreativeWork",
+        "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#atirat-06",
+        "inLanguage": "hu-HU",
+        "url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#atirat-06"
+      },
+      "associatedMedia": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=JKXgWxQRu0E",
+        "url": "https://www.youtube.com/watch?v=JKXgWxQRu0E",
+        "embedUrl": "https://www.youtube.com/embed/JKXgWxQRu0E",
+        "name": "AI Percek #06 – Mit tud a ChatGPT a cégedről? AI-láthatósági teszt 2026"
       }
     }
   ]
