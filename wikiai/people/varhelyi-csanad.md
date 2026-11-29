@@ -7,8 +7,8 @@ canonical_url: "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
 source_post_id: 143
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
-source_last_modified: "2026-11-27T09:13:28+00:00"
-synced_at: "2026-11-27T14:58:35+00:00"
+source_last_modified: "2026-11-28T17:56:09+00:00"
+synced_at: "2026-11-29T21:42:40+00:00"
 relationship_to_wikiai: "responsible_editor"
 ---
 
@@ -453,6 +453,7 @@ Várhelyi Csanád személyes profiljai a fejlesztői munka, a termékbemutatók 
 
 - [GitHub – Várhelyi Csanád fejlesztői profilja](https://github.com/varhelyicsanad)
 - [Hugging Face – Várhelyi Csanád személyes profilja](https://huggingface.co/varhelyicsanad)
+- [Kaggle – Várhelyi Csanád kutatói profilja](https://www.kaggle.com/varhelyicsanad)
 - [Product Hunt – Csanád Várhelyi Maker profilja](https://www.producthunt.com/@csanad_varhelyi)
 - [LinkedIn – Várhelyi Csanád szakmai profilja](https://www.linkedin.com/in/varhelyicsanad/)
 
