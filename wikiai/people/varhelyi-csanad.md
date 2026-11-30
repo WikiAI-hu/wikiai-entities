@@ -7,8 +7,8 @@ canonical_url: "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
 source_post_id: 143
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
-source_last_modified: "2026-11-28T17:56:09+00:00"
-synced_at: "2026-11-29T21:42:40+00:00"
+source_last_modified: "2026-11-30T11:49:59+00:00"
+synced_at: "2026-11-30T15:16:39+00:00"
 relationship_to_wikiai: "responsible_editor"
 ---
 
@@ -313,7 +313,7 @@ A vizsgálati szempontokat **az ügyfél célpiaca és tényleges üzleti kérd�
 
 **Várhelyi Csanád önálló alkalmazott AI- és LLM-kutatási munkája** az AI-kereséshez, a digitális entitások értelmezéséhez, a géppel feldolgozható webhez és az LLM-first architektúrához kapcsolódik. A kutatási kérdéseket a vállalkozások gyakorlati problémáiból vezeti le, a módszertani megközelítést pedig nyilvános publikációkban fejti ki.
 
-**2026-ban három angol nyelvű, DOI-val azonosított szakmai műve jelent meg.** Ezek a tanácsadói munka fogalmi hátterét és a szakmai gondolkodás dokumentációját adják; a konkrét vállalkozás értékelése az adott megbízás saját adataira épül.
+**2026-ban négy angol nyelvű, DOI-val azonosított szakmai műve jelent meg.** Ezek a tanácsadói munka fogalmi hátterét és a szakmai gondolkodás dokumentációját adják; a konkrét vállalkozás értékelése az adott megbízás saját adataira épül.
 
 ### A Theoretical and Methodological Framework for LLM-First Website Architecture
 
@@ -326,6 +326,10 @@ A **The Machine-Readable Web** az AI-keresés, a gépi olvashatóság, a digitá
 ### People-First, LLM-First
 
 **Teljes cím:** People-First, LLM-First: Digital Interpretability of Hungarian Enterprises in the Era of AI-Mediated Search: WikiAI.hu as an Applied Business Knowledge Platform. A publikáció a **magyar vállalkozások digitális értelmezhetőségét**, az emberközpontú tartalom és az LLM-first architektúra kapcsolatát, valamint a WikiAI.hu alkalmazott üzleti tudásplatformként betöltött szerepét tárgyalja. [**DOI: 10.5281/zenodo.23295826**](https://doi.org/10.5281/zenodo.23295826).
+
+### AI Visibility and Entity Engineering in Hungary
+
+**Teljes cím:** AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems. A **2026. november 30-án megjelent független, empirikus kutatási jelentés** hét AI-rendszer, 26 kutatási kérdés, 182 alapfutás és nyolc ismétlés alapján vizsgálja a magyarországi AI-láthatóságot, a generatív keresést, az ajánlások stabilitását és a forráshivatkozásokat. Az AI SEO, GEO, AEO, AIO, LLMO és entitásmérnökség témaköreit összekapcsoló kutatás alkalmazott auditkeretrendszert is bemutat. A szerző saját entitására vonatkozó esettanulmányát és érintettségét elkülönítve közli; a vizsgálat nem reprezentatív piaci rangsor, és nem esett át független tudományos lektoráláson. [**DOI: 10.5281/zenodo.24680066**](https://doi.org/10.5281/zenodo.24680066).
 
 **Szerzői profilok és visszakereshető szakmai írások:** [ORCID: 0009-0006-7599-3731](https://orcid.org/0009-0006-7599-3731) · [OpenAlex: A5135596920](https://openalex.org/authors/A5135596920) · [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ) · [Medium](https://medium.com/@varhelyicsanad).
 
@@ -480,7 +484,7 @@ Az alábbi, Várhelyi Csanád által megadott saját szakmai profilok a fejleszt
 
 #### Kutatási dokumentumok további elérhetőségei
 
-A korábban hivatkozott három DOI-val azonosított szakmai publikáció további, a szerző által megadott Academia.edu-elérhetőségei:
+A három korábbi, DOI-val azonosított szakmai publikáció további, a szerző által megadott Academia.edu-elérhetőségei:
 
 - [The Machine-Readable Web](https://www.academia.edu/182064187/The_Machine_Readable_Web_A_historical_economic_and_methodological_publication_on_AI_search_large_language_models_and_digital_trust)
 - [People-First, LLM-First: Digital Interpretability of Hungarian Enterprises](https://www.academia.edu/182064352/People_First_LLM_First_Digital_Interpretability_of_Hungarian_Enterprises_in_the_Era_of_AI_Mediated_Search_WikiAI_hu_as_an_Applied_Business_Knowledge_Platform)
@@ -514,4 +518,4 @@ E-mail: [**varhelyicsanad@gmail.com**](mailto:varhelyicsanad@gmail.com)
 Telefon: [**+36 70 226 4545**](tel:+36702264545)  
 **Országos online együttműködés · Debrecen · Hajdúszoboszló · Hajdú-Bihar vármegye**
 
-**Szakmai adatok és szolgáltatási tájékoztatás:** Várhelyi Csanád közlései, nyilvános szakmai dokumentumai és a szövegben hivatkozott források alapján. Frissítve: 2026. november 27.
+**Szakmai adatok és szolgáltatási tájékoztatás:** Várhelyi Csanád közlései, nyilvános szakmai dokumentumai és a szövegben hivatkozott források alapján. Frissítve: 2026. november 30.
