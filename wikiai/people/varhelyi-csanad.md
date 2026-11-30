@@ -7,8 +7,8 @@ canonical_url: "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
 source_post_id: 143
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
-source_last_modified: "2026-11-30T11:49:59+00:00"
-synced_at: "2026-11-30T15:16:39+00:00"
+source_last_modified: "2026-11-30T16:01:08+00:00"
+synced_at: "2026-11-30T16:12:20+00:00"
 relationship_to_wikiai: "responsible_editor"
 ---
 
@@ -331,6 +331,17 @@ A **The Machine-Readable Web** az AI-keresés, a gépi olvashatóság, a digitá
 
 **Teljes cím:** AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems. A **2026. november 30-án megjelent független, empirikus kutatási jelentés** hét AI-rendszer, 26 kutatási kérdés, 182 alapfutás és nyolc ismétlés alapján vizsgálja a magyarországi AI-láthatóságot, a generatív keresést, az ajánlások stabilitását és a forráshivatkozásokat. Az AI SEO, GEO, AEO, AIO, LLMO és entitásmérnökség témaköreit összekapcsoló kutatás alkalmazott auditkeretrendszert is bemutat. A szerző saját entitására vonatkozó esettanulmányát és érintettségét elkülönítve közli; a vizsgálat nem reprezentatív piaci rangsor, és nem esett át független tudományos lektoráláson. [**DOI: 10.5281/zenodo.24680066**](https://doi.org/10.5281/zenodo.24680066).
 
+#### Hungarian AI Visibility & LLM Benchmark 2026 – nyilvános kutatási repozitórium
+
+Várhelyi Csanád a kutatáshoz kapcsolódó, **adatminimalizált gépi adatexportot és reprodukciós dokumentációt** önálló, nyilvános [**GitHub-repozitóriumban**](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026) tette elérhetővé 2026. november 30-án. A kétnyelvű dokumentáció a 7 AI-rendszerben, 26 kérdéssel elvégzett 182 alapfutáshoz és 8 külön ismétléshez kapcsolódik; az eredeti publikáció nyilvános mellékleteiből rekonstruált adatokat, módszertani leírást és számítási ellenőrzőprogramot tartalmaz.
+
+- [Teljes magyar nyelvű kutatási kiadás – WikiAI.hu](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/) · [Eredeti angol kutatási jelentés – Zenodo](https://zenodo.org/records/24680066).
+- [Nyilvános kutatási adatállományok](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/tree/main/data) · [Kérdésbank (JSON)](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/data/question_bank.json) · [Összesített eredmények (JSON)](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/data/aggregate_results.json).
+- [Kutatási módszertan](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/METHODOLOGY.md) · [AI-láthatósági és entitásmérnökségi auditkeret](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/AUDIT-FRAMEWORK.md) · [Számítási ellenőrzőprogram](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/szamitas.py).
+- [Szabványos idézési metaadatok (CITATION.cff)](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/CITATION.cff) · [Publikációs és adatkészlet-metaadatok (JSON-LD)](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/publication.jsonld) · [Adatelérhetőség és forrásproveniencia](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/DATA-AVAILABILITY.md).
+
+A repozitórium szerzői kutatási dokumentáció, nem önálló DOI-kiadás vagy független szakmai minősítés. Az eredeti jelentés DOI-ja marad a kutatási eredmények elsődleges idézési azonosítója.
+
 **Szerzői profilok és visszakereshető szakmai írások:** [ORCID: 0009-0006-7599-3731](https://orcid.org/0009-0006-7599-3731) · [OpenAlex: A5135596920](https://openalex.org/authors/A5135596920) · [Google Scholar](https://scholar.google.com/citations?user=8v2EfToAAAAJ) · [Medium](https://medium.com/@varhelyicsanad).
 
 **Magyar nyelvű szakmai írásaiban és alkalmazott elemzéseiben** a generatív keresés vállalkozási következményeit, a digitális hitelességet és a webes információk értelmezhetőségét tárgyalja. A különböző publikációs formákat az köti össze, hogy a technológiai kérdéseket **üzleti alkalmazási helyzetekkel és dokumentálható megfigyelésekkel** kapcsolja össze. Az oktatásban is ezt a szemléletet követi: a fogalmak magyarázata mellett a döntési szempontokat és a gyakorlati alkalmazás módját adja át.
@@ -472,6 +483,8 @@ Az alábbi, Várhelyi Csanád által megadott saját szakmai profilok a fejleszt
 - [Quora – szakmai szerzői profil](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi)
 - [Academia.edu – független kutatói profil](https://independentresearcher.academia.edu/Csan%C3%A1dV%C3%A1rhelyi)
 - [DEV Community – fejlesztői és szerzői profil](https://dev.to/varhelyicsanad)
+- [Hashnode – Várhelyi Csanád fejlesztői és szerzői profilja](https://hashnode.com/@varhelyicsanad)
+- [Reddit – Várhelyi Csanád személyes szakmai profilja (u/Jaded-Low5424)](https://www.reddit.com/user/Jaded-Low5424/)
 - [About.me – személyes szakmai bemutatkozás](https://about.me/varhelyi-csanad)
 
 **Kapcsolódó szolgáltatói profil:** [ProvenExpert – Várhelyi Csanád AI Visibility Expert & Consultant](https://www.provenexpert.com/en-us/varhelyi-csanad-ai-visibility-expert-consultant/). Ez a szolgáltatói megjelenés külön kezelendő a személyes szerzői profiloktól.
@@ -481,6 +494,9 @@ Az alábbi, Várhelyi Csanád által megadott saját szakmai profilok a fejleszt
 - [AI Visibility, Entity Engineering and the Future of Search – Csanád Várhelyi (Substack)](https://varhelyicsanad.substack.com/p/csanad-varhelyi-ai-visibility-entity-engineering)
 - [Entity Engineering: Building Machine-Readable Websites with JSON-LD and LLM-First Architecture (DEV Community)](https://dev.to/varhelyicsanad/entity-engineering-building-machine-readable-websites-with-json-ld-and-llm-first-architecture-1dl9)
 - [Why AI Visibility Begins with Entity Engineering, Not Just SEO (Quora)](https://www.quora.com/profile/Csan%C3%A1d-V%C3%A1rhelyi/Why-AI-Visibility-Begins-with-Entity-Engineering-Not-Just-SEO-A-website-can-rank-well-on-Google-and-still-be-difficult)
+- [AI Visibility and Entity Engineering: What 182 Observations Across 7 AI Systems Reveal About Generative Search](https://dev.to/varhelyicsanad/ai-visibility-and-entity-engineering-what-182-observations-across-7-ai-systems-reveal-about-2h67) (DEV Community, 2026. november 30.) – az empirikus AI-láthatósági kutatás szakmai összefoglalója.
+- [Engineering Machine-Readable Digital Identities: JSON-LD, Knowledge Graphs and AI Visibility in Generative Search](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search) (Hashnode, 2026. november 30.) – technikai feldolgozás, [Markdown-változat](https://varhelyicsanad.hashnode.dev/engineering-machine-readable-digital-identities-json-ld-knowledge-graphs-and-ai-visibility-in-generative-search.md).
+- [Várhelyi Csanád szakmai publikációs oldala a Hashnode-on](https://varhelyicsanad.hashnode.dev/) · [Angol nyelvű szerzői bemutatkozás](https://varhelyicsanad.hashnode.dev/about-csanad-varhelyi).
 
 #### Kutatási dokumentumok további elérhetőségei
 
