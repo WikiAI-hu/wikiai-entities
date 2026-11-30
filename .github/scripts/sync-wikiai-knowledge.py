@@ -126,7 +126,8 @@ def discover(pages):
         p = lookup.get(post_id)
         if not p or p.get("slug") != slug or p.get("status") != "publish":
             raise RuntimeError("Required WikiAI organizational page missing: #" + str(post_id))
-        canonical(p["link"])
+        if canonical(p["link"]) != BASE + "/" + slug + "/":
+            raise RuntimeError("Core page canonical URL mismatch: #" + str(post_id))
         docs.append((p, document_type, path, None))
     people = []
     for p in pages:
@@ -142,7 +143,7 @@ def discover(pages):
         title = cleaned_title(p.get("title", {}).get("rendered"))
         if not title or len(title) > 160:
             raise RuntimeError("Missing/inconsistent expert title for " + slug)
-        role = ROLES.get(p["id"], "external_professional_partner")
+        role = ROLES.get(p["id"], "professional_profile")
         people.append((p, "person_profile", "wikiai/people/" + slug + ".md", role))
     if not people:
         raise RuntimeError("No published expert profiles found; refusing to empty the public roster")

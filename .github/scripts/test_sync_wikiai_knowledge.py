@@ -71,6 +71,19 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual([p["id"] for p,_,_,_ in people], [143,144,1880])
         self.assertNotIn(1334,[p["id"] for p,_,_,_ in people])
 
+    def test_core_page_wrong_canonical_is_rejected(self):
+        inventory = pages()
+        inventory[0]["link"] = "https://www.wikiai.hu/another-page/"
+        with self.assertRaisesRegex(RuntimeError, "canonical URL mismatch"):
+            mod.discover(inventory)
+
+    def test_unknown_profile_role_defaults_to_professional_profile(self):
+        inventory = pages()
+        inventory.append(page(1880, "uj-szakerto", "Új szakértő",
+                              "https://www.wikiai.hu/szakertok/uj-szakerto/"))
+        record = next(r for r in mod.discover(inventory)[1] if r[0]["id"] == 1880)
+        self.assertEqual(record[3], "professional_profile")
+
     def test_absent_required_page_blocks(self):
         with self.assertRaisesRegex(RuntimeError,"Required"):
             mod.discover([p for p in pages() if p["id"]!=22])

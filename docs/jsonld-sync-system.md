@@ -44,7 +44,7 @@ Existing mirrors are enrolled after checking the current live graph. Earlier ver
 
 ## Safety and reporting
 
-The workflow reports failure when any company cannot be mirrored, while still saving successful company updates and an audit report. Problems never delete or overwrite an existing validated mirror.
+The script can prepare successful company updates and a per-company audit report in its local worktree. The GitHub Actions workflow fails closed if any company cannot be mirrored: it does not push a partial set of updates or a failed status report to main. The job summary and Actions logs are the evidence for a failed run; the repository report represents the last successfully published run. Problems never delete or overwrite an existing validated mirror.
 
 Checks: correct HTTPS canonical host, successful HTTP response, public rendered HEAD, valid JSON-LD, exactly one matching deep graph, consistency between Article and business entity, WikiAI publisher, unique node IDs, minimum graph depth, and checksum guard.
 
@@ -60,7 +60,9 @@ If a previously published company disappears from the manifest, the mirror is fl
 
 2026-10-17: all **17 published external business profiles** reached a mirrored state with **0 blocking synchronization errors**. Non-blocking source-quality warnings are shown independently in the audit report.
 
-## Retired personal-domain identity transition (2026-10-23)
+## Historical personal-domain identity transition (2026-10-23)
+
+**Current scope (2026-11-25 onward):** the personal domain is active again. Preserve the stable WikiAI Person identifier and documented identity links to the personal-domain Person. Historical legacy-reference warnings are not evidence that the restored website is retired or represents another person. Resolve actual mismatches at the source, not through global URL rewriting.
 
 The preferred editor identity is `https://www.wikiai.hu/szakertok/varhelyi-csanad/#person`, replacing historical `https://www.varhelyicsanad.hu/#person`. The validator treats the old form as a **deprecated source warning**, not as a different person; it never silently rewrites authoritative WordPress/HFCM JSON-LD. Update active HFCM source graphs to use the current Person ID, then let the hourly audited mirror synchronize. For any graph with a compact `vc:person` reference, update both the prefix mapping and the actual source identifier, preserving Schema.org graph identity consistency.
 

@@ -35,7 +35,7 @@ jobs:
         run: python -m unittest discover -s .github/scripts -p 'test_*.py' -v
       - name: Fetch and validate every published business HFCM deep graph
         run: python .github/scripts/sync-deep-jsonld.py
-      - name: Require all 17 source graphs valid before GitHub publication
+      - name: Require all published business source graphs valid before GitHub publication
         run: python .github/scripts/sync-deep-jsonld.py --check-status
       - name: Commit verified JSON-LD and audit report
         shell: bash
@@ -55,6 +55,7 @@ jobs:
             git reset --hard origin/main
             python -m unittest discover -s .github/scripts -p 'test_*.py' -q
             python .github/scripts/sync-deep-jsonld.py
+            python .github/scripts/sync-deep-jsonld.py --check-status
             git add -A -- 'entities/*.jsonld' jsonld-sync-manifest.json jsonld-sync-status.json
             if git diff --cached --quiet; then
               echo 'Remote already contains current valid mirrors.'

@@ -27,7 +27,7 @@ Dynamic people:
 - wikiai/knowledge-sync-state.json - tracked SHA-256 checksums
 - wikiai/knowledge-sync-status.json - audit and orphan report
 
-Existing Markdown stays byte-for-byte if its WordPress modified timestamp is unchanged. Updated pages are converted from current rendered WordPress HTML, using a pinned HTML-to-Markdown library. Git history retains older versions. Out-of-band changes to an enrolled managed mirror block overwrite.
+Existing Markdown stays byte-for-byte if its WordPress modified timestamp is unchanged. Updated pages are converted from current rendered WordPress HTML, using a pinned HTML-to-Markdown library. Git history retains older versions. Out-of-band changes to an enrolled managed mirror force a fresh, validated WordPress read and regeneration. If the source cannot be validated, the existing mirror is not overwritten or re-enrolled.
 
 ## Scheduling
 
@@ -42,7 +42,7 @@ No WordPress-to-GitHub write token is stored in this job. GitHub Actions uses th
 - **Do not deactivate WikiAI GitHub Entity Sync**: it publishes the separate business Markdown records in entities/ and maintains the root business manifest used by JSON-LD automation.
 - **WikiAI GitHub Knowledge Sync is a different plugin.** Its WordPress-side HTML/Markdown link discovery and root-manifest repair are not recreated by the GitHub-only job. Evaluate these features before deactivation.
 - The new job never modifies the business entities/ folder.
-- It does **not** overwrite manually maintained wikiai/team.jsonld, wikiai/wikiai-hu.jsonld, or wikiai/people/*.jsonld.
+- It does **not** overwrite wikiai/team.jsonld, wikiai/wikiai-hu.jsonld, or wikiai/people/*.jsonld. The separate first-party HFCM audit and mirror workflow manages its enrolled JSON-LD files.
 - Missing core WordPress pages and incomplete REST inventories cause an error rather than incomplete publication.
 - Unpublished/deleted people are removed from index/manifest; orphan Markdown is flagged instead of being deleted silently.
 
@@ -51,6 +51,10 @@ No WordPress-to-GitHub write token is stored in this job. GitHub Actions uses th
 The 5 core pages and all 3 then-published expert profiles were confirmed. Knowledge manifest/index include Várhelyi Csanád, Várhelyi Viktória and Simon Imre. The former page #145 is absent from the published WordPress inventory and from the current knowledge manifest/index.
 
 The legacy plugin was **not** deactivated by the repository migration; this runbook does not claim replacement of WordPress-side HTML discovery.
+
+## Pre-publication validation
+
+The shared `.github/scripts/validate-wikiai-knowledge.py` guard verifies all five core page mappings, unique WordPress IDs and Markdown paths, canonical URL and source ID parity, expert-role and index consistency, and the published phone priority. It runs after the first sync and after each retry from a new main-branch head; failed checks prevent a push. Unknown profile roles default to `professional_profile` unless the published source explicitly documents a partnership. This does not change the existing verified staff or partner identities.
 
 ## Monitoring
 

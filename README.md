@@ -91,6 +91,18 @@ The Chrome Web Store listing and the Product Hunt product launch became publicly
 
 This project section is documentation pointing to the official product resources. It does not create a second canonical product profile, and it does not replace the validated WordPress-derived machine-readable mirrors.
 
+## Related published AI visibility research (2026-11-30)
+
+**Hungarian AI Visibility & LLM Benchmark 2026** is Csanád Várhelyi's independent exploratory research project examining generative search, AI SEO, GEO, AEO, AIO, LLMO and Entity Engineering in Hungary: seven user-facing AI systems, 26 fixed queries, 182 baseline observations and eight separate Q1 repetitions.
+
+- [Original English research report, version 3.0 — DOI 10.5281/zenodo.24680066](https://doi.org/10.5281/zenodo.24680066)
+- [Hungarian research edition on WikiAI.hu](https://www.wikiai.hu/ai-lathatosag-ai-seo-entitasmernokseg-magyarorszag-2026/)
+- [Public benchmark repository and data-minimized research export](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026)
+- [Research data and methodology](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/tree/main/data) · [Citation metadata](https://github.com/varhelyicsanad/hungarian-ai-visibility-llm-benchmark-2026/blob/main/CITATION.cff)
+- [Author's WikiAI profile](https://www.wikiai.hu/szakertok/varhelyi-csanad/) · [ORCID](https://orcid.org/0009-0006-7599-3731)
+
+The benchmark repository is a separate, author-maintained research documentation and data export. It is not a second DOI, an independent corroboration of the author, an organizational entity mirror, or a representative national ranking. The study discloses the author's involvement; independent scientific peer review was not performed. The original report remains the primary citation for research findings.
+
 ## Structured JSON-LD mirrors
 
 The WordPress pages and their active HFCM structured data are the first-party source of truth. The versioned first-party JSON-LD mirrors are maintained by the [first-party HFCM audit and mirror workflow](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-official-jsonld.yml), which validates the live canonical HTML before updating a snapshot. They are not replacements for the canonical pages.
