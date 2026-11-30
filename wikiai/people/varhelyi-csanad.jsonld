@@ -12,7 +12,7 @@
       "inLanguage": "hu-HU",
       "dateCreated": "2026-09-09T11:12:51+02:00",
       "datePublished": "2026-09-09T11:12:51+02:00",
-      "dateModified": "2026-11-27T10:13:28+01:00",
+      "dateModified": "2026-11-30T12:49:59+01:00",
       "isAccessibleForFree": true,
       "mainEntity": {
         "@type": "Person",
@@ -482,6 +482,9 @@
         },
         {
           "@id": "https://zenodo.org/records/23295826#publication"
+        },
+        {
+          "@id": "https://zenodo.org/records/24680066#publication"
         },
         {
           "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#hvtv-video"
@@ -2309,6 +2312,9 @@
             },
             {
               "@id": "https://zenodo.org/records/23295826#publication"
+            },
+            {
+              "@id": "https://zenodo.org/records/24680066#publication"
             }
           ]
         },
@@ -2418,8 +2424,8 @@
     {
       "@type": "ItemList",
       "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#research-publications",
-      "name": "Várhelyi Csanád – három DOI-val azonosított szakmai publikáció",
-      "numberOfItems": 3,
+      "name": "Várhelyi Csanád – négy DOI-val azonosított szakmai publikáció",
+      "numberOfItems": 4,
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -2440,6 +2446,13 @@
           "position": 3,
           "item": {
             "@id": "https://zenodo.org/records/23295826#publication"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://zenodo.org/records/24680066#publication"
           }
         }
       ]
@@ -2603,6 +2616,114 @@
       "subjectOf": [
         {
           "@id": "https://www.academia.edu/182064352/People_First_LLM_First_Digital_Interpretability_of_Hungarian_Enterprises_in_the_Era_of_AI_Mediated_Search_WikiAI_hu_as_an_Applied_Business_Knowledge_Platform"
+        }
+      ]
+    },
+    {
+      "@type": "Report",
+      "@id": "https://zenodo.org/records/24680066#publication",
+      "url": "https://zenodo.org/records/24680066",
+      "name": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+      "headline": "AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems",
+      "description": "English-language independent exploratory empirical research report on AI visibility and entity engineering in Hungary. The study examines generative search, recommendation stability and source attribution across seven AI systems using 26 fixed queries, 182 baseline query-system observations and eight additional repetitions. It proposes an applied AI visibility audit framework. The author case study and conflict of interest are disclosed separately. The purposive one-day study does not establish a representative national ranking or causal optimization effects, and the report has not undergone independent scientific peer review.",
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://zenodo.org/",
+        "name": "Zenodo",
+        "url": "https://zenodo.org/"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24680066",
+        "url": "https://doi.org/10.5281/zenodo.24680066"
+      },
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24680066",
+        "https://zenodo.org/records/24680066"
+      ],
+      "datePublished": "2026-11-30",
+      "version": "3.0",
+      "genre": [
+        "Independent empirical research report",
+        "Applied methodological study"
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "AI visibility",
+        "AI SEO",
+        "Generative Engine Optimization (GEO)",
+        "Answer Engine Optimization (AEO)",
+        "AI Optimization (AIO)",
+        "Large Language Model Optimization (LLMO)",
+        "Entity Engineering",
+        "Entity Resolution",
+        "LLM-first Website Architecture",
+        "Retrieval-Augmented Generation (RAG)",
+        "Information Retrieval",
+        "Knowledge Graphs",
+        "JSON-LD",
+        "Generative Search",
+        "Recommendation Stability",
+        "Source Attribution",
+        "AI Visibility Audit",
+        "Hungary"
+      ],
+      "about": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#ai-visibility"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#seo"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#aeo"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#geo"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#aio"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#llmo"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#llm"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#llm-first"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#entity-engineering"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#knowledge-graph"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#structured-data"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#jsonld"
+        }
+      ],
+      "spatialCoverage": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "citation": [
+        {
+          "@id": "https://zenodo.org/records/20069426#publication"
+        },
+        {
+          "@id": "https://zenodo.org/records/20422832#publication"
+        },
+        {
+          "@id": "https://zenodo.org/records/23295826#publication"
         }
       ]
     },
