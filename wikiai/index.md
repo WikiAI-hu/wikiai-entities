@@ -27,8 +27,8 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 
 - [Várhelyi Csanád](people/varhelyi-csanad.md)
 - [Várhelyi Viktória](people/varhelyi-viktoria.md)
-- [Dr. Olajos József](people/dr-olajos-jozsef.md)
 - [Simon Imre](people/simon-imre.md)
+- [Dr. Olajos József](people/dr-olajos-jozsef.md)
 
 ## Gepi index
 

@@ -6,9 +6,7 @@
   "published_wordpress_page_count": 19,
   "updated_paths": [
     "wikiai/index.md",
-    "wikiai/manifest.json",
-    "wikiai/people/dr-olajos-jozsef.md",
-    "wikiai/team.md"
+    "wikiai/manifest.json"
   ],
   "orphan_managed_markdown": [],
   "orphan_unmanaged_markdown": [],
@@ -26,15 +24,15 @@
       "role": "founder"
     },
     {
-      "id": 2388,
-      "name": "Dr. Olajos József",
-      "path": "wikiai/people/dr-olajos-jozsef.md",
-      "role": "external_professional_partner"
-    },
-    {
       "id": 1334,
       "name": "Simon Imre",
       "path": "wikiai/people/simon-imre.md",
+      "role": "external_professional_partner"
+    },
+    {
+      "id": 2388,
+      "name": "Dr. Olajos József",
+      "path": "wikiai/people/dr-olajos-jozsef.md",
       "role": "external_professional_partner"
     }
   ],

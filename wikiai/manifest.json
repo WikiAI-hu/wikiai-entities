@@ -7,7 +7,7 @@
   "source_of_truth": "https://www.wikiai.hu/",
   "sync_direction": "wordpress-to-github",
   "language_default": "hu-HU",
-  "last_updated": "2026-12-03T18:07:40+00:00",
+  "last_updated": "2026-12-03T18:15:27+00:00",
   "generator": "WikiAI GitHub Knowledge Mirror 1.0.0",
   "scope": "WikiAI.hu organization, services, pricing, team and contact knowledge",
   "documents": [
@@ -63,18 +63,18 @@
     },
     {
       "document_type": "person_profile",
-      "path": "wikiai/people/dr-olajos-jozsef.md",
-      "canonical_url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/",
-      "wordpress_post_id": 2388,
-      "name": "Dr. Olajos József",
-      "relationship_to_wikiai": "external_professional_partner"
-    },
-    {
-      "document_type": "person_profile",
       "path": "wikiai/people/simon-imre.md",
       "canonical_url": "https://www.wikiai.hu/szakertok/simon-imre/",
       "wordpress_post_id": 1334,
       "name": "Simon Imre",
+      "relationship_to_wikiai": "external_professional_partner"
+    },
+    {
+      "document_type": "person_profile",
+      "path": "wikiai/people/dr-olajos-jozsef.md",
+      "canonical_url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/",
+      "wordpress_post_id": 2388,
+      "name": "Dr. Olajos József",
       "relationship_to_wikiai": "external_professional_partner"
     }
   ]
