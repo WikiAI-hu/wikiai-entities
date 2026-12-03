@@ -63,6 +63,20 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual([p["id"] for p,_,_,_ in people],[143,144,1334])
         self.assertNotIn(145,[p["id"] for p,_,_,_ in people])
 
+    def test_published_olajos_external_partner_is_discovered(self):
+        inventory = pages()
+        inventory.append(page(2388, "dr-olajos-jozsef", "Dr. Olajos József",
+                              "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/"))
+        docs, people = mod.discover(inventory)
+        self.assertEqual(len(people), 4)
+        record = next(r for r in people if r[0]["id"] == 2388)
+        self.assertEqual(record[2], "wikiai/people/dr-olajos-jozsef.md")
+        self.assertEqual(mod.profile_role(
+            record, '<article data-entity-role="external-professional-partner">Published profile</article>'),
+            "external_professional_partner")
+        self.assertIn("people/dr-olajos-jozsef.md", mod.update_index(
+            "# WikiAI\n\n## Szemelyek\n\n## Gepi index\n", people))
+
     def test_future_personnel_changes_without_simon(self):
         team = [p for p in pages() if p["id"] != 1334]
         team.append(page(1880,"uj-tanacsado","Új tanácsadó",

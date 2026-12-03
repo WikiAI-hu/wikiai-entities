@@ -44,7 +44,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for retry in 1 2 3; do
-            git add -- wikiai/wikiai-hu.jsonld wikiai/team.jsonld wikiai/people/simon-imre.jsonld wikiai/people/varhelyi-csanad.jsonld
+            git add -- wikiai/wikiai-hu.jsonld wikiai/team.jsonld wikiai/people/simon-imre.jsonld wikiai/people/varhelyi-csanad.jsonld wikiai/people/dr-olajos-jozsef.jsonld
             if git diff --cached --quiet; then
               echo 'First-party JSON-LD mirrors already current.'
               exit 0

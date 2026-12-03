@@ -2,6 +2,7 @@
 import importlib.util
 import json
 import unittest
+import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
@@ -71,6 +72,33 @@ class OfficialMirrorTests(unittest.TestCase):
         graph["@graph"][2]["duns"] = "000000000"
         with patch.object(mod, "fetch", return_value=html(graph)):
             with self.assertRaisesRegex(ValueError, "D-U-N-S"):
+                mod.validate_directory_or_profile(path)
+
+    def test_olajos_profile_identity_and_first_mirror(self):
+        path = "/szakertok/dr-olajos-jozsef/"
+        canonical = mod.BASE + path
+        graph = {"@context": "https://schema.org", "@graph": [
+            {"@type": "ProfilePage", "@id": canonical + "#webpage",
+             "url": canonical, "publisher": {"@id": mod.ORG},
+             "mainEntity": {"@type": "Person", "@id": canonical + "#person",
+                            "name": "Dr. Olajos József", "url": canonical}},
+            {"@type": "Organization", "@id": mod.ORG, "name": "WikiAI.hu"},
+        ] + [{"@type": "Thing", "@id": canonical + "#fixture-" + str(i)}
+             for i in range(10)]}
+        self.assertEqual(mod.MIRRORS[path].as_posix(), "wikiai/people/dr-olajos-jozsef.jsonld")
+        with patch.object(mod, "fetch", return_value=html(graph)):
+            self.assertEqual(mod.validate_directory_or_profile(path), graph)
+            with tempfile.TemporaryDirectory() as td:
+                target = Path(td) / "dr-olajos-jozsef.jsonld"
+                with patch.object(mod, "PAGES", {}), patch.object(mod, "MIRRORS", {path: target}):
+                    self.assertEqual(mod.main([]), 1)
+                    self.assertFalse(target.exists())
+                    self.assertEqual(mod.main(["--sync"]), 0)
+                    self.assertEqual(json.loads(target.read_text(encoding="utf-8")), graph)
+                    self.assertEqual(mod.main([]), 0)
+        graph["@graph"][0]["mainEntity"]["name"] = "Wrong identity"
+        with patch.object(mod, "fetch", return_value=html(graph)):
+            with self.assertRaisesRegex(ValueError, "identity mismatch"):
                 mod.validate_directory_or_profile(path)
 
 

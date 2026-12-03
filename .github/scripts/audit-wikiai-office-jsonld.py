@@ -17,10 +17,12 @@ MIRRORS = {
     "/wikiai-hu/": Path("wikiai/wikiai-hu.jsonld"),
     "/szakertok/": Path("wikiai/team.jsonld"),
     "/szakertok/simon-imre/": Path("wikiai/people/simon-imre.jsonld"),
+    "/szakertok/dr-olajos-jozsef/": Path("wikiai/people/dr-olajos-jozsef.jsonld"),
     "/szakertok/varhelyi-csanad/": Path("wikiai/people/varhelyi-csanad.jsonld"),
 }
 PROFILE_NAMES = {
     "/szakertok/simon-imre/": "Simon Imre",
+    "/szakertok/dr-olajos-jozsef/": "Dr. Olajos József",
     "/szakertok/varhelyi-csanad/": "Várhelyi Csanád",
 }
 ORG = BASE + "/#organization"
@@ -180,7 +182,7 @@ def validate(path, minimum, mirrored_graph=None):
 def validate_directory_or_profile(path):
     canonical = BASE + path
     kind = "CollectionPage" if path == "/szakertok/" else "ProfilePage"
-    minimum = 18 if kind == "CollectionPage" else (30 if path.endswith("/varhelyi-csanad/") else 4)
+    minimum = 18 if kind == "CollectionPage" else (30 if path.endswith("/varhelyi-csanad/") else 12 if path.endswith("/dr-olajos-jozsef/") else 4)
     candidates = []
     for document in read_head(path):
         graph = document.get("@graph")
@@ -212,6 +214,13 @@ def validate_directory_or_profile(path):
         if (entity["@id"] != expected or not has_type(person, "Person")
                 or person.get("name") != PROFILE_NAMES[path]):
             raise ValueError("ProfilePage mainEntity Person identity mismatch")
+        if path.endswith("/dr-olajos-jozsef/"):
+            org = by_id.get(ORG, {})
+            if (not has_type(org, "Organization") or org.get("name") != "WikiAI.hu"
+                    or page.get("publisher") != {"@id": ORG}):
+                raise ValueError("Incorrect WikiAI publisher identity")
+            if person.get("url") != canonical:
+                raise ValueError("Unexpected expert profile URL")
         if path.endswith("/varhelyi-csanad/"):
             business = by_id.get(canonical + "#professional-service", {})
             org = by_id.get(ORG, {})
@@ -240,7 +249,9 @@ def main(argv=None):
                    else validate_directory_or_profile(path))
             if path in MIRRORS:
                 target = MIRRORS[path]
-                old = json.loads(target.read_text(encoding="utf-8"))
+                # A newly enrolled mirror may not exist yet. Only --sync may
+                # create it, after ALL live source graphs pass the checks below.
+                old = json.loads(target.read_text(encoding="utf-8")) if target.exists() else None
                 if doc != old:
                     if not sync:
                         raise ValueError("Live HFCM graph differs from GitHub mirror: " + str(target))
