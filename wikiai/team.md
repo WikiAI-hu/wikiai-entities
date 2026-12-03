@@ -7,8 +7,8 @@ canonical_url: "https://www.wikiai.hu/szakertok/"
 source_post_id: 22
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
-source_last_modified: "2026-11-22T15:27:27+00:00"
-synced_at: "2026-11-22T18:29:17+00:00"
+source_last_modified: "2026-12-03T17:37:46+00:00"
+synced_at: "2026-12-03T18:07:40+00:00"
 ---
 
 # Munkatársaink
@@ -54,9 +54,9 @@ A WikiAI.hu alapítójaként a partneri és üzleti kapcsolatok, az online reput
 
 [Szakmai profil megtekintése →](https://www.wikiai.hu/szakertok/varhelyi-viktoria/)
 
-## Külső szakmai partner
+## Külső szakmai partnerek
 
-A WikiAI.hu belső szakmai csapata mellett önálló külső technológiai partnerrel is együttműködik. Simon Imre az INF-GROUP Kft. képviseletében biztosítja az informatikai infrastruktúrához kapcsolódó szakmai hátteret; nem a WikiAI.hu belső munkatársa.
+A WikiAI.hu belső szakmai csapata mellett **önálló külső szakmai partnerekkel** is együttműködik. Simon Imre az INF-GROUP Kft. képviseletében biztosítja az informatikai infrastruktúrához kapcsolódó szakmai hátteret, Dr. Olajos József pedig a GDPR24 szakértőjeként az adatvédelmi és AI-jogi szaktudást képviseli. Egyikük sem a WikiAI.hu belső munkatársa.
 
 ## [Simon Imre](https://www.wikiai.hu/szakertok/simon-imre/)
 
@@ -65,6 +65,14 @@ INF-GROUP Kft. tulajdonosa és ügyvezetője · Vállalati IT-infrastruktúra ·
 Simon Imre debreceni informatikai szakember, az INF-GROUP Kft. tulajdonosa és ügyvezetője. Szakterülete a vállalati számítógépek és szerverek karbantartása, a hálózatok üzemeltetése, a rendszergazdai felügyelet, valamint a biztonságos adattárolás. Vállalkozása a WikiAI.hu webtárhely-szolgáltatója, emellett Várhelyi Csanád webfejlesztési ügyfelei számára tárhelyet és domainregisztrációs támogatást biztosít.
 
 [Szakmai profil megtekintése →](https://www.wikiai.hu/szakertok/simon-imre/)
+
+## [Dr. Olajos József](https://www.wikiai.hu/szakertok/dr-olajos-jozsef/)
+
+Adatvédelmi és kiberbiztonsági szakjogász · GDPR24 · GDPR- és AI Act-megfelelési szakértő · Külső adatvédelmi és AI-jogi szakmai partner
+
+Dr. Olajos József a **GDPR24 szakértője**. Több mint 15 éves adatvédelmi és információbiztonsági tapasztalattal támogatja a magyar kis- és középvállalkozásokat a **GDPR- és AI Act-megfelelésben**, a személyre szabott adatvédelmi dokumentáció kialakításában és a mesterséges intelligencia vállalati alkalmazásának jogi szabályozásában. A WikiAI.hu önálló külső adatvédelmi és AI-jogi szakmai partnere; kiberbiztonsági szakterülete a jogi és megfelelési kérdésekre terjed ki.
+
+[Szakmai profil megtekintése →](https://www.wikiai.hu/szakertok/dr-olajos-jozsef/)
 
 ## Két egymást kiegészítő belső szerep
 
@@ -90,11 +98,13 @@ Nem minden projektben van szükség minden területre. A cél az, hogy mindig az
 
 **A részletes szolgáltatási lehetőségek és az együttműködés formái a [Szolgáltatások](https://www.wikiai.hu/szolgaltatasok/) oldalon olvashatók.**
 
-## Belső csapat és külső szakmai partner
+## Belső csapat és külső szakmai partnerek
 
 A WikiAI.hu belső működését Várhelyi Viktória alapítói és üzleti szerepe, valamint Várhelyi Csanád felelős szerkesztői és szakmai szerepe adja. Meghatározott projektekhez ettől elkülönülten külső szakmai partnerek is kapcsolódhatnak.
 
 **Simon Imre és az INF-GROUP Kft. a WikiAI.hu külső informatikai és technológiai szakmai partnere.** A vállalat biztosítja a WikiAI.hu webtárhely-szolgáltatását, emellett Várhelyi Csanád webfejlesztési ügyfelei számára is tárhelyet, valamint domainregisztrációhoz kapcsolódó technikai támogatást nyújt. Az INF-GROUP Kft. további szolgáltatásai – rendszergazdai felügyelet, számítógép- és szerverüzemeltetés, hálózatépítés és -karbantartás, helyi és felhőalapú biztonsági mentések – a vállalkozások informatikai működését is támogathatják. A partnerség nem jelent tulajdonosi, munkaviszonybeli vagy szervezeti összetartozást a WikiAI.hu és az INF-GROUP Kft. között.
+
+**[Dr. Olajos József](https://www.wikiai.hu/szakertok/dr-olajos-jozsef/), a GDPR24 szakértője a WikiAI.hu külső adatvédelmi és AI-jogi szakmai partnere.** Az együttműködés a vállalati adatvédelem, a GDPR- és AI Act-megfelelés, valamint a mesterséges intelligencia jogszerű vállalati alkalmazásának szakmai kérdéseit kapcsolja össze a WikiAI.hu technológiai és AI-láthatósági tevékenységével. József önálló külső szakmai partner, nem a platform munkatársa vagy általános jogi képviselője.
 
 ## Gyakori kérdések
 
@@ -108,7 +118,7 @@ A WikiAI.hu rendezett vállalkozási bemutatással, következetes szakmai inform
 
 ### Miben tud segíteni a WikiAI.hu szakmai csapata?
 
-A fő területek közé tartozik a weboldalfejlesztés, keresési és AI-láthatóság, vállalkozási adatok rendezése, szakmai tartalomkészítés, online reputáció, partneri kommunikáció és folyamatos tartalomgondozás. Meghatározott projektekben külső szakmai partner is bevonható.
+A fő területek közé tartozik a weboldalfejlesztés, keresési és AI-láthatóság, vállalkozási adatok rendezése, szakmai tartalomkészítés, online reputáció, partneri kommunikáció és folyamatos tartalomgondozás. Meghatározott projektekben külső szakmai partnerek is bevonhatók az informatikai infrastruktúra, valamint az adatvédelem és az AI-jogi megfelelés területén.
 
 ### Hol találhatók a vállalkozások számára elérhető szolgáltatások?
 

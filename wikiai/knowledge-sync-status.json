@@ -2,9 +2,14 @@
   "schema_version": "1.0",
   "ok": true,
   "published_core_documents": 5,
-  "published_people": 3,
-  "published_wordpress_page_count": 18,
-  "updated_paths": [],
+  "published_people": 4,
+  "published_wordpress_page_count": 19,
+  "updated_paths": [
+    "wikiai/index.md",
+    "wikiai/manifest.json",
+    "wikiai/people/dr-olajos-jozsef.md",
+    "wikiai/team.md"
+  ],
   "orphan_managed_markdown": [],
   "orphan_unmanaged_markdown": [],
   "indexed_people": [
@@ -19,6 +24,12 @@
       "name": "Várhelyi Viktória",
       "path": "wikiai/people/varhelyi-viktoria.md",
       "role": "founder"
+    },
+    {
+      "id": 2388,
+      "name": "Dr. Olajos József",
+      "path": "wikiai/people/dr-olajos-jozsef.md",
+      "role": "external_professional_partner"
     },
     {
       "id": 1334,
