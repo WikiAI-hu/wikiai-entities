@@ -131,6 +131,8 @@ def discover(pages):
         docs.append((p, document_type, path, None))
     people = []
     for p in pages:
+        if p.get("status") != "publish":
+            continue
         url = canonical(p["link"])
         m = re.fullmatch(r"/szakertok/([a-z0-9-]+)/", urlsplit(url).path)
         if not m:
@@ -147,8 +149,10 @@ def discover(pages):
         people.append((p, "person_profile", "wikiai/people/" + slug + ".md", role))
     if not people:
         raise RuntimeError("No published expert profiles found; refusing to empty the public roster")
+    # Preserve the internal editorial/founder order, then stable WP ID order.
+    # This avoids title prefixes (e.g. Dr.) moving established external partners.
     people.sort(key=lambda t: (0 if t[0]["id"] == 143 else 1 if t[0]["id"] == 144 else 2,
-                               cleaned_title(t[0]["title"]["rendered"]).casefold()))
+                               t[0]["id"]))
     return docs, people
 
 

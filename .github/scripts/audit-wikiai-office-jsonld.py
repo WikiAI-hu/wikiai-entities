@@ -237,10 +237,94 @@ def validate_directory_or_profile(path):
     return document
 
 
+
+def roster_issues(team, manifest):
+    """Report source roster consistency without rewriting any source snapshot."""
+    graph = team.get("@graph", [])
+    by_id = {n["@id"]: n for n in graph if isinstance(n, dict) and "@id" in n}
+    issues = []
+    observed = {}
+    person_ids = set()
+    team_url = BASE + "/szakertok/"
+    for suffix, role in (("#internal-team-list", "internal"),
+                         ("#external-partner-list", "external")):
+        listing = by_id.get(team_url + suffix, {})
+        items = listing.get("itemListElement", [])
+        if not has_type(listing, "ItemList") or not isinstance(items, list):
+            issues.append("Missing team ItemList: " + suffix)
+            continue
+        if listing.get("numberOfItems") != len(items):
+            issues.append("ItemList count differs from listed entries: " + suffix)
+        for position, entry in enumerate(items, 1):
+            if not isinstance(entry, dict):
+                issues.append("Invalid team ListItem: " + suffix)
+                continue
+            if entry.get("position") != position:
+                issues.append("Nonconsecutive team ListItem position: " + suffix)
+            item = entry.get("item", {})
+            identity = item.get("@id") if isinstance(item, dict) else None
+            if not identity or identity in person_ids:
+                issues.append("Missing or repeated team person identifier: " + str(identity))
+                continue
+            person_ids.add(identity)
+            person = by_id.get(identity, item)
+            if not has_type(person, "Person"):
+                issues.append("Team list item does not resolve to Person: " + identity)
+                continue
+            ref = person.get("mainEntityOfPage", {})
+            profile = by_id.get(ref.get("@id"), {}) if isinstance(ref, dict) else {}
+            canonical = profile.get("url") or person.get("url")
+            if not isinstance(canonical, str) or not canonical.startswith(team_url):
+                issues.append("Team person has no canonical expert profile: " + identity)
+                continue
+            if canonical in observed:
+                issues.append("Repeated expert profile in team lists: " + canonical)
+                continue
+            observed[canonical] = (person, role, identity)
+    expected = {}
+    for entry in manifest.get("people", []):
+        role = entry.get("relationship_to_wikiai")
+        if role not in ("founder", "responsible_editor", "external_professional_partner"):
+            continue
+        url = entry["canonical_url"]
+        expected[url] = entry
+        record = observed.get(url)
+        if record is None:
+            issues.append("Missing published expert in team HFCM graph: " + url)
+            continue
+        person, actual_role, identity = record
+        wanted_role = "external" if role == "external_professional_partner" else "internal"
+        if actual_role != wanted_role or person.get("name") != entry.get("name"):
+            issues.append("Team role or person name differs from manifest: " + url)
+        if identity != url + "#person":
+            issues.append("Team Person uses noncanonical WikiAI identifier: " + identity)
+    for url in sorted(set(observed) - set(expected)):
+        issues.append("Team-listed profile not in published staff/partner manifest: " + url)
+    return issues
+
+
+def report_roster(root=Path("."), strict=False):
+    team = json.loads((root / "wikiai/team.jsonld").read_text(encoding="utf-8"))
+    manifest = json.loads((root / "wikiai/manifest.json").read_text(encoding="utf-8"))
+    issues = roster_issues(team, manifest)
+    if issues:
+        print("SOURCE_ROSTER_MISMATCH:", len(issues), "findings; review the canonical HFCM source.")
+        for issue in issues:
+            print("::warning::" + issue.replace("%", "%25").replace("\n", "%0A").replace("\r", "%0D"))
+        return 1 if strict else 0
+    print("SOURCE_ROSTER_PARITY: all published staff/partners match the team graph.")
+    return 0
+
+
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--sync", action="store_true", help="Regenerate known mirrors from validated live HFCM graphs")
-    sync = cli.parse_args(argv).sync
+    cli.add_argument("--roster-only", action="store_true", help="Report team/manifest consistency without rewriting mirrors")
+    cli.add_argument("--strict-roster", action="store_true", help="Return nonzero on roster discrepancies in roster-only mode")
+    args = cli.parse_args(argv)
+    if args.roster_only:
+        return report_roster(strict=args.strict_roster)
+    sync = args.sync
     failures = []
     documents = {}
     for path in list(PAGES) + [p for p in MIRRORS if p not in PAGES]:

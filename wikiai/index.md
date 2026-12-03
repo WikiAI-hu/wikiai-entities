@@ -33,8 +33,14 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 ## Gepi index
 
 - [WikiAI manifest](manifest.json)
+- [Szervezeti JSON-LD-tükör](wikiai-hu.jsonld)
+- [Munkatársaink JSON-LD-tükre](team.jsonld)
+- [Markdown-szinkronizálási állapot](knowledge-sync-status.json)
 
-## Személyes JSON-LD-tükör
+## Személyes JSON-LD-tükrök
+
+- [Simon Imre – személyes JSON-LD](people/simon-imre.jsonld)
+- [Dr. Olajos József – személyes JSON-LD](people/dr-olajos-jozsef.jsonld)
 
 [Várhelyi Csanád – teljes személyes JSON-LD gráf](people/varhelyi-csanad.jsonld) · az élő [WikiAI.hu szakmai profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) ellenőrzött HFCM JSON-LD tükre. A JSON-LD és a Markdown külön, automatikus WordPress-forrású szinkronfolyamatban frissül. A saját [magyar](https://www.varhelyicsanad.hu/) és [angol](https://www.varhelyicsanad.hu/en/) referenciaoldal önálló LLM-first szakmai információforrás.
 

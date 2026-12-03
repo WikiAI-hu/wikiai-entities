@@ -69,6 +69,7 @@ class KnowledgeTests(unittest.TestCase):
                               "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/"))
         docs, people = mod.discover(inventory)
         self.assertEqual(len(people), 4)
+        self.assertEqual([p["id"] for p, _, _, _ in people], [143, 144, 1334, 2388])
         record = next(r for r in people if r[0]["id"] == 2388)
         self.assertEqual(record[2], "wikiai/people/dr-olajos-jozsef.md")
         self.assertEqual(mod.profile_role(
@@ -76,6 +77,15 @@ class KnowledgeTests(unittest.TestCase):
             "external_professional_partner")
         self.assertIn("people/dr-olajos-jozsef.md", mod.update_index(
             "# WikiAI\n\n## Szemelyek\n\n## Gepi index\n", people))
+
+    def test_unpublished_profiles_excluded_even_if_returned_by_api(self):
+        inventory = pages()
+        unpublished = page(2388, "dr-olajos-jozsef", "Dr. Olajos József",
+                           "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/")
+        unpublished["status"] = "draft"
+        inventory.append(unpublished)
+        _, people = mod.discover(inventory)
+        self.assertNotIn(2388, [p["id"] for p, _, _, _ in people])
 
     def test_future_personnel_changes_without_simon(self):
         team = [p for p in pages() if p["id"] != 1334]

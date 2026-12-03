@@ -74,6 +74,29 @@ class OfficialMirrorTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "D-U-N-S"):
                 mod.validate_directory_or_profile(path)
 
+    def test_roster_consistency_reports_missing_external_partner(self):
+        root = mod.BASE + "/szakertok/"
+        url = root + "dr-olajos-jozsef/"
+        manifest = {"people": [{"name": "Dr. Olajos József", "canonical_url": url,
+                                 "relationship_to_wikiai": "external_professional_partner"}]}
+        internal = {"@type": "ItemList", "@id": root + "#internal-team-list",
+                    "numberOfItems": 0, "itemListElement": []}
+        external = {"@type": "ItemList", "@id": root + "#external-partner-list",
+                    "numberOfItems": 0, "itemListElement": []}
+        graph = {"@graph": [internal, external]}
+        self.assertEqual(mod.roster_issues(graph, manifest),
+                         ["Missing published expert in team HFCM graph: " + url])
+        person = {"@type": "Person", "@id": url + "#person",
+                  "name": "Dr. Olajos József", "url": url}
+        graph["@graph"].append(person)
+        external["itemListElement"] = [{"@type": "ListItem", "position": 1,
+                                         "item": {"@id": person["@id"]}}]
+        external["numberOfItems"] = 1
+        self.assertEqual(mod.roster_issues(graph, manifest), [])
+        external["numberOfItems"] = 2
+        self.assertTrue(any("count differs" in issue
+                            for issue in mod.roster_issues(graph, manifest)))
+
     def test_olajos_profile_identity_and_first_mirror(self):
         path = "/szakertok/dr-olajos-jozsef/"
         canonical = mod.BASE + path

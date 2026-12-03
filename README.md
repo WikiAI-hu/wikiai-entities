@@ -29,11 +29,17 @@ wikiai-entities/
     ├── pricing.md
     ├── about.md
     ├── team.md
+    ├── team.jsonld
+    ├── wikiai-hu.jsonld
     ├── contact.md
     └── people/
         ├── varhelyi-csanad.md
+        ├── varhelyi-csanad.jsonld
         ├── varhelyi-viktoria.md
-        └── simon-imre.md
+        ├── simon-imre.md
+        ├── simon-imre.jsonld
+        ├── dr-olajos-jozsef.md
+        └── dr-olajos-jozsef.jsonld
 ```
 
 ## Two machine-readable knowledge layers
@@ -61,6 +67,8 @@ This layer currently contains:
 - team and professional-partner relationships;
 - contact information;
 - individual professional profiles.
+
+For the current roster and stable profile links, consult the [organizational knowledge index](wikiai/index.md) and its [WordPress-derived manifest](wikiai/manifest.json).
 
 Pricing and other fast-changing commercial data must be interpreted together with their explicit `valid_as_of` or freshness metadata.
 
@@ -110,9 +118,12 @@ The WordPress pages and their active HFCM structured data are the first-party so
 - [WikiAI.hu official platform JSON-LD](wikiai/wikiai-hu.jsonld) — https://www.wikiai.hu/wikiai-hu/
 - [Munkatársaink team JSON-LD](wikiai/team.jsonld) — https://www.wikiai.hu/szakertok/
 - [Simon Imre person profile JSON-LD](wikiai/people/simon-imre.jsonld) — https://www.wikiai.hu/szakertok/simon-imre/
+- [Dr. Olajos József person profile JSON-LD](wikiai/people/dr-olajos-jozsef.jsonld) — https://www.wikiai.hu/szakertok/dr-olajos-jozsef/ · [Markdown](wikiai/people/dr-olajos-jozsef.md)
 - [Várhelyi Csanád deep Person/ProfilePage JSON-LD snapshot](wikiai/people/varhelyi-csanad.jsonld) — https://www.wikiai.hu/szakertok/varhelyi-csanad/ (automated validated live-source mirror)
 
-Simon Imre and INF-GROUP Kft. are external IT infrastructure partners, not internal WikiAI.hu employees or owners.
+Simon Imre and INF-GROUP Kft. are external IT infrastructure partners, not internal WikiAI.hu employees or owners. Dr. Olajos József, the GDPR24 expert, is an independent external data-protection and AI-law professional partner, not an employee or general legal representative of WikiAI.hu. GDPR24 is a brand associated with ProfitShop Kft.; these are distinct from the person and WikiAI.hu publisher.
+
+The first-party audit distinguishes exact source-to-mirror equality from roster consistency. If the team HFCM graph does not reflect the current published personnel manifest, correct the canonical WordPress/HFCM source rather than editing the generated graph.
 
 ## Automated deep JSON-LD mirror
 
@@ -134,7 +145,9 @@ The October 2026 redirect migration was reversed. https://www.varhelyicsanad.hu/
 
 - Várhelyi Csanád: `https://www.wikiai.hu/szakertok/varhelyi-csanad/#person` — https://www.wikiai.hu/szakertok/varhelyi-csanad/
 - Várhelyi Viktória: `https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person` — https://www.wikiai.hu/szakertok/varhelyi-viktoria/
-- WikiAI.hu organization: `https://www.wikiai.hu/#organization` (distinct from either person).
+- Simon Imre: `https://www.wikiai.hu/szakertok/simon-imre/#person` — https://www.wikiai.hu/szakertok/simon-imre/
+- Dr. Olajos József: `https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person` — https://www.wikiai.hu/szakertok/dr-olajos-jozsef/
+- WikiAI.hu organization: `https://www.wikiai.hu/#organization` (distinct from the people).
 
 **Important:** business `entities/*.jsonld` files and selected `entities/*.md` and `wikiai/people/*.md` documents are WordPress-generated mirrors. Do not perform a GitHub-only search-and-replace on managed mirrors: it can break checksum guards or be reverted at the next synchronization. Update the relevant WordPress/HFCM source first, then allow the audited synchronization to produce updated GitHub snapshots. The first-party JSON-LD workflow independently checks and mirrors the live organization, team and existing expert-profile graphs. Changed Markdown checksums trigger a fresh validated WordPress read, not blind checksum acceptance.
 

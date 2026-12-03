@@ -56,6 +56,18 @@ The legacy plugin was **not** deactivated by the repository migration; this runb
 
 The shared `.github/scripts/validate-wikiai-knowledge.py` guard verifies all five core page mappings, unique WordPress IDs and Markdown paths, canonical URL and source ID parity, expert-role and index consistency, and the published phone priority. It runs after the first sync and after each retry from a new main-branch head; failed checks prevent a push. Unknown profile roles default to `professional_profile` unless the published source explicitly documents a partnership. This does not change the existing verified staff or partner identities.
 
+## Current expert mirror enrollment (2026-12-03)
+
+Dr. Olajos József (#2388) is now included in the published personnel inventory, with an external-professional-partner role derived from the WordPress profile. The canonical profile, Markdown mirror and validated first-party HFCM JSON-LD mirror are distinct representations of the same published profile:
+
+- https://www.wikiai.hu/szakertok/dr-olajos-jozsef/
+- [Markdown](../wikiai/people/dr-olajos-jozsef.md)
+- [JSON-LD](../wikiai/people/dr-olajos-jozsef.jsonld)
+
+The current knowledge synchronization includes five core pages and four published people. Internal profiles precede external profiles; stable WordPress page-ID order follows for the remaining profiles. Non-published profiles are excluded even if an unexpected REST response contains them.
+
+**Source parity:** a successful mirror run proves the graph was copied from the validated public HFCM source. It does not prove that the team HFCM source includes every current professional partner. The first-party audit reports roster coverage separately; missing persons, role differences or legacy identifiers require review of the canonical team graph. A warning must never be repaired by rewriting the generated mirror alone.
+
 ## Monitoring
 
 - [Actions](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/sync-wikiai-knowledge.yml)

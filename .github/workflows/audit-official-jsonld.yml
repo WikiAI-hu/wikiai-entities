@@ -58,3 +58,5 @@ jobs:
           done
           echo 'Could not publish validated first-party mirrors after three attempts' >&2
           exit 1
+      - name: Report team roster consistency independently of source mirroring
+        run: python .github/scripts/audit-wikiai-office-jsonld.py --roster-only

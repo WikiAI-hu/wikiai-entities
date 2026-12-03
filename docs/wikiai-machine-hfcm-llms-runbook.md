@@ -89,4 +89,6 @@ The old `wikiai_ed2_last_sync` date and `llms:false` are historical records of a
 
 ## Remaining separate tasks
 
-The JSON-LD mirror status currently includes **eight nonblocking quality warnings** in three companies (Hajdúszoboszlói Ásványvíz, Porvadászok and Vargánya Étterem). They concern source Schema.org editorial relationships and mirror references. They were **not** cleared merely to make an audit green. Verify source facts and correct the HFCM only when grounded. Distinguish crawl/indexing outcomes in Google Search Console from machine mirror health.
+The earlier eight nonblocking quality warnings in three companies (Hajdúszoboszlói Ásványvíz, Porvadászok and Vargánya Étterem) were historical findings. The repository report checked on 2026-12-03 contains 17 successful business mirrors, zero errors and zero warnings. Use [the current synchronization report](../jsonld-sync-status.json) for later state; never clear warnings merely to make an audit green.
+
+The new Dr. Olajos József profile is present in the personnel Markdown manifest and its own verified HFCM mirror. At the 2026-12-03 review, the team HFCM snapshot still listed only Simon Imre as an external partner and used older personal-domain identifiers for the two internal persons. This is a source-level discrepancy, not a failed GitHub copy. Review the canonical team HFCM source before regenerating its mirror. The roster parity report surfaces this independently of source-to-mirror synchronization. Distinguish crawl/indexing outcomes in Google Search Console from machine mirror health.
