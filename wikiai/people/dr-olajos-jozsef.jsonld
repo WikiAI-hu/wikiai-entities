@@ -1,0 +1,456 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage",
+      "url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/",
+      "name": "Dr. Olajos József | GDPR és AI Act szakjogász | WikiAI.hu",
+      "description": "Dr. Olajos József, a GDPR24 adatvédelmi és kiberbiztonsági szakjogásza. GDPR- és AI Act-megfelelés magyar KKV-knak, a WikiAI.hu külső szakmai partnereként.",
+      "inLanguage": "hu-HU",
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "isAccessibleForFree": true,
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/#website"
+      },
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "author": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#image"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#breadcrumb"
+      },
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person",
+        "name": "Dr. Olajos József",
+        "givenName": "József",
+        "familyName": "Olajos",
+        "honorificPrefix": "Dr.",
+        "url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/",
+        "jobTitle": "Adatvédelmi és kiberbiztonsági szakjogász, GDPR- és AI Act-megfelelési szakértő",
+        "description": "A GDPR24 szakértője, több mint 15 éves adatvédelmi és információbiztonsági tapasztalattal. Magyar kis- és középvállalkozások GDPR- és AI Act-megfelelését támogatja. A WikiAI.hu önálló külső adatvédelmi és AI-jogi szakmai partnere, nem belső munkatársa vagy általános jogi képviselője.",
+        "image": {
+          "@type": "ImageObject",
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#image",
+          "url": "https://www.wikiai.hu/wp-content/uploads/2026/12/GDPR24-szakmai-partner_-Dr.-Olajos-Jozsef.png",
+          "contentUrl": "https://www.wikiai.hu/wp-content/uploads/2026/12/GDPR24-szakmai-partner_-Dr.-Olajos-Jozsef.png",
+          "width": 1672,
+          "height": 941,
+          "encodingFormat": "image/png",
+          "name": "Dr. Olajos József – GDPR24 | GDPR- és AI Act-megfelelési szakértő",
+          "caption": "Dr. Olajos József, adatvédelmi és kiberbiztonsági szakjogász, a GDPR24 szakértője és a WikiAI.hu külső adatvédelmi és AI-jogi szakmai partnere.",
+          "about": {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
+          }
+        },
+        "affiliation": [
+          {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#profitshop"
+          },
+          {
+            "@id": "https://www.wikiai.hu/#organization"
+          }
+        ],
+        "brand": {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24"
+        },
+        "mainEntityOfPage": {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+        },
+        "sameAs": [
+          "https://hu.linkedin.com/in/drolajosjozsef"
+        ],
+        "knowsAbout": [
+          "Adatvédelmi jog",
+          "Kiberbiztonsági szakjog",
+          "Információbiztonság jogi követelményei",
+          "GDPR-megfelelés",
+          "AI Act-megfelelés",
+          "A mesterséges intelligencia vállalati alkalmazásának jogi szabályozása",
+          "Adatvédelmi audit",
+          "Adatvédelmi dokumentáció",
+          "Adatvédelmi incidensek jogi kezelése",
+          "Adatvédelmi tisztviselői feladatok",
+          "Vállalati AI-használati szabályzat",
+          "AI-műveltség",
+          "Érintetti jogok"
+        ]
+      },
+      "about": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#profitshop"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr-service"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#ai-service"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#cyber-law-service"
+        }
+      ],
+      "hasPart": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-faq"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-publications"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-legal-sources"
+        }
+      ],
+      "relatedLink": "https://www.wikiai.hu/szakertok/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wikiai.hu/#website",
+      "url": "https://www.wikiai.hu/",
+      "name": "WikiAI.hu",
+      "inLanguage": "hu-HU",
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wikiai.hu/#organization",
+      "name": "WikiAI.hu",
+      "url": "https://www.wikiai.hu/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person",
+      "name": "Várhelyi Csanád",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24",
+      "name": "GDPR24",
+      "url": "https://gdpr24.hu/",
+      "description": "Személyre szabott adatvédelmi és AI-jogi megfelelési szakmai szolgáltatások magyar kis- és középvállalkozások számára."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#profitshop",
+      "name": "ProfitShop Kft.",
+      "legalName": "ProfitShop Kft.",
+      "taxID": "24648804-2-15",
+      "url": "https://gdpr24.hu/",
+      "brand": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24"
+      },
+      "areaServed": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      }
+    },
+    {
+      "@type": "Country",
+      "@id": "https://www.wikiai.hu/#country-hungary",
+      "name": "Magyarország",
+      "alternateName": "Hungary"
+    },
+    {
+      "@type": "BusinessAudience",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#audience",
+      "audienceType": "Magyar kis- és középvállalkozások",
+      "geographicArea": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr-service",
+      "name": "GDPR-megfelelés és vállalati adatvédelem",
+      "serviceType": [
+        "Adatvédelmi audit",
+        "Adatvédelmi dokumentáció",
+        "Adatvédelmi incidensek jogi kezelése",
+        "Adatvédelmi tisztviselői (DPO) feladatok"
+      ],
+      "description": "Az adott vállalkozás tényleges adatkezelési gyakorlatához igazodó adatvédelmi szakmai támogatás, egyedi megbízás alapján.",
+      "provider": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#profitshop"
+      },
+      "brand": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24"
+      },
+      "areaServed": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "audience": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#audience"
+      },
+      "url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-expertise"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#ai-service",
+      "name": "AI Act-megfelelés és vállalati AI-használati szabályozás",
+      "serviceType": [
+        "AI-eszközök és felhasználási célok áttekintése",
+        "Vállalati AI-használati szabályzat",
+        "Adatvédelmi dokumentáció felülvizsgálata",
+        "AI-műveltséggel kapcsolatos felkészítés"
+      ],
+      "description": "A mesterséges intelligencia vállalati alkalmazásával összefüggő jogi és adatvédelmi megfelelési szakmai támogatás.",
+      "provider": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#profitshop"
+      },
+      "brand": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24"
+      },
+      "areaServed": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "audience": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#audience"
+      },
+      "url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-expertise"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#cyber-law-service",
+      "name": "Kiberbiztonság és információbiztonság jogi szakmai támogatása",
+      "serviceType": [
+        "Információbiztonság jogi követelményei",
+        "Adatbiztonsági kötelezettségek",
+        "Vállalati felelősségi kérdések"
+      ],
+      "description": "Jogi és megfelelési szakmai támogatás; nem informatikai rendszergazdai, hálózatüzemeltetési vagy technikai kiberbiztonsági szolgáltatás.",
+      "provider": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#profitshop"
+      },
+      "brand": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#gdpr24"
+      },
+      "areaServed": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "audience": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#audience"
+      },
+      "url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-expertise"
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-publications",
+      "name": "Szakmai publikációk és előadások",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+      },
+      "inLanguage": "hu-HU",
+      "citation": [
+        {
+          "@type": "WebPage",
+          "name": "WHM Brunch – Adatkezelés és SZMSZ a társasházak gyakorlatában",
+          "url": "https://whmcloud.hu/hirek/jogi-szakertonk-eloadasaval-es-a-tarsashaz-biztositasi-piac-valtozasainak-elemzesevel-folytatodott-a-whm-brunch/",
+          "mentions": {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "name": "Mit érdemes tudni a társasházak adatkezeléséről?",
+          "url": "https://whmcloud.hu/hirek/tarsashaz-adatkezeles/"
+        },
+        {
+          "@type": "WebPage",
+          "name": "TTOE tavaszi szakmai konferencia – 2026. április 28.",
+          "url": "https://whmcloud.hu/hirek/ttoe-tavaszi-szakmai-konferencia-2026-aprilis-28/",
+          "mentions": {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
+          }
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Minner-podcast Mándó Milánnal – vállalati AI-használat és szabályozás",
+          "url": "https://www.youtube.com/watch?v=P8ZAxGLCjg0"
+        },
+        {
+          "@type": "Blog",
+          "name": "GDPR24 szakmai blog",
+          "url": "https://gdpr24.hu/adatvedelem-blog/"
+        }
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-legal-sources",
+      "name": "Hivatalos jogszabályi és hatósági források – GDPR, AI Act és magyarországi adatvédelem",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+      },
+      "inLanguage": "hu-HU",
+      "citation": [
+        {
+          "@type": "Legislation",
+          "name": "(EU) 2024/1689 rendelet – AI Act",
+          "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=hu",
+          "identifier": "2024/1689",
+          "inLanguage": "hu-HU"
+        },
+        {
+          "@type": "Legislation",
+          "name": "(EU) 2016/679 rendelet – GDPR",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=hu",
+          "identifier": "2016/679",
+          "inLanguage": "hu-HU"
+        },
+        {
+          "@type": "Legislation",
+          "name": "2025. évi LXXV. törvény",
+          "url": "https://njt.jog.gov.hu/jogszabaly/2025-75-00-00",
+          "identifier": "2025. évi LXXV. törvény",
+          "inLanguage": "hu-HU"
+        },
+        {
+          "@type": "Legislation",
+          "name": "344/2025. (X. 31.) Korm. rendelet",
+          "url": "https://njt.jog.gov.hu/jogszabaly/2025-344-20-22",
+          "identifier": "344/2025. (X. 31.) Korm. rendelet",
+          "inLanguage": "hu-HU"
+        },
+        {
+          "@type": "Legislation",
+          "name": "2011. évi CXII. törvény – Infotv.",
+          "url": "https://njt.jog.gov.hu/jogszabaly/2011-112-00-00",
+          "identifier": "2011. évi CXII. törvény",
+          "inLanguage": "hu-HU"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Európai Bizottság – A mesterséges intelligenciáról szóló jogszabály",
+          "url": "https://digital-strategy.ec.europa.eu/hu/policies/regulatory-framework-ai"
+        },
+        {
+          "@type": "WebPage",
+          "name": "NAIH – Uniós digitális jogszabály-csomag",
+          "url": "https://www.naih.hu/unios-digitalis-jogszabaly-csomag"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "NAIH-85/2022 – Mesterséges intelligencia alkalmazásának adatvédelmi kérdései",
+          "identifier": "NAIH-85/2022",
+          "url": "https://naih.hu/hatarozatok-vegzesek/file/517-mesterseges-intelligencia-alkalmazasanak-adatvedelmi-kerdesei"
+        },
+        {
+          "@type": "WebPage",
+          "name": "NAIH – Érintettként fordulok a Hatósághoz",
+          "url": "https://naih.hu/adatkezeles-erintettjekent-fordulok-a-hatosaghoz"
+        }
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-faq",
+      "name": "Gyakori kérdések",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+      },
+      "inLanguage": "hu-HU",
+      "hasPart": [
+        {
+          "@type": "Question",
+          "name": "Ki Dr. Olajos József?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Adatvédelmi és kiberbiztonsági szakjogász, a GDPR24 GDPR- és AI Act-megfelelési szakértője, a WikiAI.hu külső adatvédelmi és AI-jogi szakmai partnere."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kiknek szól a GDPR24 szakmai támogatása?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elsősorban magyar kis- és középvállalkozásoknak, amelyek a tényleges működésükhöz igazodó adatvédelmi dokumentációt és vállalati AI-használati szabályozást szeretnének."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Miben segít a GDPR24 a vállalkozásoknak?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Az adatvédelmi működés felmérésében, személyre szabott GDPR-dokumentáció kialakításában, adatvédelmi és AI-jogi megfelelési kérdések kezelésében, valamint igény szerint folyamatos szakmai támogatásban."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Miért szükséges a vállalati AI-használat szabályozása?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mert az AI-eszközök használata személyes adatokat, üzleti információkat és a vállalkozás jogi kötelezettségeit is érintheti. A szükséges szabályokat a tényleges felhasználás alapján kell meghatározni."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A GDPR24 technikai kiberbiztonsági szolgáltatásokat is nyújt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A GDPR24 a kiberbiztonság jogi és megfelelési vonatkozásaira összpontosít, nem informatikai üzemeltetésre vagy technikai biztonsági rendszerek kivitelezésére."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mi a kapcsolat Dr. Olajos József és a WikiAI.hu között?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dr. Olajos József a WikiAI.hu önálló külső adatvédelmi és AI-jogi szakmai partnere. Az együttműködés a digitális technológiák és a vállalati AI-használat témáit kapcsolja össze a GDPR24 adatvédelmi és AI-jogi szakértelmével."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hol lehet kapcsolatba lépni a szakértővel?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A GDPR24 hivatalos weboldalán keresztül lehet szakmai kapcsolatfelvételt kezdeményezni."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Főoldal",
+          "item": "https://www.wikiai.hu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Munkatársaink",
+          "item": "https://www.wikiai.hu/szakertok/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Dr. Olajos József",
+          "item": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/"
+        }
+      ]
+    }
+  ]
+}
