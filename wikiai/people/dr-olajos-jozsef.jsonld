@@ -119,7 +119,33 @@
           "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#olajos-jozsef-legal-sources"
         }
       ],
-      "relatedLink": "https://www.wikiai.hu/szakertok/"
+      "relatedLink": "https://www.wikiai.hu/szakertok/",
+      "encoding": [
+        {
+          "@type": "MediaObject",
+          "@id": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/dr-olajos-jozsef.md#media",
+          "name": "Dr. Olajos József – WikiAI.hu GitHub Markdown-tükör",
+          "url": "https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/people/dr-olajos-jozsef.md",
+          "contentUrl": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/dr-olajos-jozsef.md",
+          "encodingFormat": "text/markdown",
+          "inLanguage": "hu-HU",
+          "encodesCreativeWork": {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+          }
+        },
+        {
+          "@type": "MediaObject",
+          "@id": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/dr-olajos-jozsef.jsonld#media",
+          "name": "Dr. Olajos József – WikiAI.hu GitHub JSON-LD-tükör",
+          "url": "https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/people/dr-olajos-jozsef.jsonld",
+          "contentUrl": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/dr-olajos-jozsef.jsonld",
+          "encodingFormat": "application/ld+json",
+          "inLanguage": "hu-HU",
+          "encodesCreativeWork": {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+          }
+        }
+      ]
     },
     {
       "@type": "WebSite",
