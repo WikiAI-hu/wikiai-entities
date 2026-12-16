@@ -10,6 +10,8 @@ on:
       - 'wordpress/snippets/wikiai-virtual-llms-txt.php'
       - 'wordpress/snippets/wikiai-hfcm-readonly-adapter.php'
       - '.github/workflows/audit-wikiai-machine-chain.yml'
+      - '.github/scripts/audit_llms_documents.py'
+      - '.github/scripts/test_audit_llms_documents.py'
 
 permissions:
   contents: read
@@ -23,6 +25,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Test full machine context validation
+        run: python -m unittest discover -s .github/scripts -p 'test_audit_llms_documents.py' -v
       - name: Check actual public responses from the production site
         shell: bash
         run: |
@@ -37,9 +41,18 @@ jobs:
           from urllib.error import HTTPError, URLError
 
           BASE = "https://www.wikiai.hu"
+          sys.path.insert(0, str(Path(".github/scripts")))
+          from audit_llms_documents import full_document_issues
           manifest = json.loads(Path("manifest.json").read_text(encoding="utf-8"))
-          business = [e for e in manifest["entities"] if e.get("status") == "published"
-                      and e.get("canonical_url") != BASE + "/wikiai-hu/"]
+          knowledge = json.loads(Path("wikiai/manifest.json").read_text(encoding="utf-8"))
+          published = [e for e in manifest["entities"] if e.get("status") == "published"]
+          business = [e for e in published if e.get("canonical_url") != BASE + "/wikiai-hu/"]
+          knowledge_paths = {e["path"] for e in knowledge["documents"] + knowledge["people"]}
+          full_paths = {"manifest.json", "wikiai/manifest.json", "README.md",
+                        "entities.md", "wikiai/index.md"} | knowledge_paths
+          full_paths.update(e["machine_record"] for e in published)
+          full_paths.update("entities/" + e["canonical_url"].rstrip("/").split("/")[-1] + ".jsonld"
+                            for e in business)
 
           def request(path, max_bytes=4000000):
               url = BASE + path
@@ -85,9 +98,9 @@ jobs:
               verify(llms.count("WikiAI Machine Entity HTML index") == 1,
                      "Exactly one explicit /entity/ directory link in llms.txt")
               verify("https://www.wikiai.hu/entity/" in llms, "Entity index URL present")
-              verify("wikiai/people/simon-imre.md" in llms, "Current published Simon Imre profile present")
-              verify("wikiai/people/varhelyi-csanad.md" in llms, "Current Várhelyi Csanád profile present")
-              verify("wikiai/people/varhelyi-viktoria.md" in llms, "Current Várhelyi Viktória profile present")
+              verify(BASE + "/llms-full.txt" in llms, "Full machine context URL present")
+              for source_path in sorted(knowledge_paths):
+                  verify(source_path in llms, f"Current published knowledge link in llms.txt: {source_path}")
               verify("molnar-andras" not in llms.lower() and "molnár andrás" not in llms.lower(),
                      "Retired profile is absent")
               for entry in business:
@@ -99,6 +112,21 @@ jobs:
           except Exception as exc:
               problems.append("Virtual llms.txt request failed: "+str(exc))
               print("FAIL",problems[-1],file=sys.stderr)
+
+          try:
+              full, full_headers = request("/llms-full.txt", max_bytes=16000000)
+              verify("text/plain" in full_headers.get("Content-Type","").lower(),
+                     "Virtual llms-full.txt is plain text")
+              verify(BASE + "/llms.txt" in full, "Full machine context links back to short index")
+              issues = full_document_issues(full, full_paths)
+              for issue in issues:
+                  verify(False, "llms-full.txt: " + issue)
+              verify(not issues, f"Full machine context has all {len(full_paths)} required source blocks")
+              if "Fatal error:" in full:
+                  verify(False, "PHP fatal error must not appear in llms-full.txt")
+          except Exception as exc:
+              problems.append("Virtual llms-full.txt request failed: " + str(exc))
+              print("FAIL", problems[-1], file=sys.stderr)
 
           try:
               directory, headers = request("/entity/",max_bytes=2000000)

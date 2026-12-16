@@ -202,6 +202,7 @@ function wikiai_llms_build_document() {
     $lines[] = '- GitHub RAW base: https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/';
     $lines[] = '- Sitemap: https://www.wikiai.hu/sitemap_index.xml';
     $lines[] = '- Robots policy: https://www.wikiai.hu/robots.txt';
+    $lines[] = '- Full machine context: https://www.wikiai.hu/llms-full.txt';
 
     if ( ! empty( $manifest['last_updated'] ) ) {
         $lines[] = '- Entity manifest last updated: ' . $manifest['last_updated'];

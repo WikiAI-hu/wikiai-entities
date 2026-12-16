@@ -36,6 +36,10 @@ FOUNDER = "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
 LEGACY_FOUNDER = "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
 
 
+class MissingExpectedGraph(ValueError):
+    """HTML arrived, but the expected first-party HFCM graph was absent."""
+
+
 class HeadJsonLd(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=False)
@@ -142,6 +146,8 @@ def validate(path, minimum, mirrored_graph=None):
             isinstance(n, dict) and n.get("@id") == PLACE for n in nodes
         ):
             candidates.append(doc)
+    if not candidates:
+        raise MissingExpectedGraph("Expected exactly one editorial-office graph; found 0")
     if len(candidates) != 1:
         raise ValueError("Expected exactly one editorial-office graph; found " + str(len(candidates)))
     document = candidates[0]
@@ -193,6 +199,8 @@ def validate_directory_or_profile(path):
                  and n.get("@id") in (canonical, canonical + "#webpage")]
         if len(pages) == 1:
             candidates.append((document, pages[0]))
+    if not candidates:
+        raise MissingExpectedGraph("Expected one canonical " + kind + "; found 0")
     if len(candidates) != 1:
         raise ValueError("Expected one canonical " + kind + "; found " + str(len(candidates)))
     document, page = candidates[0]
@@ -316,6 +324,21 @@ def report_roster(root=Path("."), strict=False):
     return 0
 
 
+def validate_live_with_retry(path):
+    """Retry only an absent graph on otherwise parseable HTML, never accept invalid data."""
+    for attempt in range(3):
+        try:
+            return (validate(path, PAGES[path]) if path in PAGES
+                    else validate_directory_or_profile(path))
+        except MissingExpectedGraph as exc:
+            if attempt == 2:
+                raise
+            delay = 3 * (2 ** attempt)
+            print("RETRY", path, str(exc), f"; retrying in {delay}s",
+                  file=sys.stderr, flush=True)
+            time.sleep(delay)
+
+
 def main(argv=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--sync", action="store_true", help="Regenerate known mirrors from validated live HFCM graphs")
@@ -329,8 +352,7 @@ def main(argv=None):
     documents = {}
     for path in list(PAGES) + [p for p in MIRRORS if p not in PAGES]:
         try:
-            doc = (validate(path, PAGES[path]) if path in PAGES
-                   else validate_directory_or_profile(path))
+            doc = validate_live_with_retry(path)
             if path in MIRRORS:
                 target = MIRRORS[path]
                 # A newly enrolled mirror may not exist yet. Only --sync may

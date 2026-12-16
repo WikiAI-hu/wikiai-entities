@@ -81,6 +81,10 @@ The old `wikiai_ed2_last_sync` date and `llms:false` are historical records of a
 
 ## Continuous verification
 
+The live audit checks both virtual TXT endpoints. The short index must link to the long context and every current document/person in the published knowledge manifest. The long context must return plain text, include its end marker, and contain exactly one complete, correctly paired source block for each published entity Markdown record, external business JSON-LD record, organizational document and person plus the repository indexes and structured manifests. Structured blocks must contain valid JSON; a missing, duplicated or truncated block fails the audit. The long-context response is bounded at 16 MB for audit safety. Neither endpoint audit rewrites the live data.
+
+The first-party HFCM audit retries a parseable HTML response that temporarily omits the expected graph up to twice (3 and 6 seconds). Persistent omissions, malformed or conflicting graphs, failed identity checks and source/mirror differences remain failures; the last validated mirror is not overwritten on an unsuccessful sync.
+
 - [Daily machine/llms security and discovery audit](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-wikiai-machine-chain.yml)
 - [PHP syntax lint](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/lint-wikiai-php.yml)
 - [JSON-LD mirror health](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-status.json)

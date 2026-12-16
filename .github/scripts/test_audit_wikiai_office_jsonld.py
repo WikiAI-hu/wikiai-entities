@@ -50,6 +50,39 @@ class OfficialMirrorTests(unittest.TestCase):
         with patch.object(mod, "fetch", return_value=html(graph)):
             self.assertEqual(mod.validate("/", mod.PAGES["/"]), graph)
 
+    def test_missing_graph_retry_recovers(self):
+        graph = office_graph(31)
+        missing = "<html><head></head><body></body></html>"
+        with patch.object(mod, "fetch", side_effect=[missing, html(graph)]) as fetch:
+            with patch.object(mod.time, "sleep") as sleep:
+                self.assertEqual(mod.validate_live_with_retry("/"), graph)
+                self.assertEqual(fetch.call_count, 2)
+                sleep.assert_called_once_with(3)
+
+    def test_persistent_missing_graph_fails_without_replacing_mirror(self):
+        path = "/wikiai-hu/"
+        original = office_graph(31)
+        missing = "<html><head></head><body></body></html>"
+        with tempfile.TemporaryDirectory() as td:
+            target = Path(td) / "wikiai-hu.jsonld"
+            target.write_text(json.dumps(original), encoding="utf-8")
+            with patch.object(mod, "PAGES", {path: 27}), patch.object(mod, "MIRRORS", {path: target}):
+                with patch.object(mod, "fetch", return_value=missing) as fetch:
+                    with patch.object(mod.time, "sleep"):
+                        self.assertEqual(mod.main(["--sync"]), 1)
+                    self.assertEqual(fetch.call_count, 3)
+                self.assertEqual(json.loads(target.read_text(encoding="utf-8")), original)
+
+    def test_invalid_identity_is_not_retried(self):
+        graph = office_graph(31)
+        graph["@graph"][0]["founder"] = {"@id": "https://example.org/wrong"}
+        with patch.object(mod, "fetch", return_value=html(graph)) as fetch:
+            with patch.object(mod.time, "sleep") as sleep:
+                with self.assertRaisesRegex(ValueError, "founder mismatch"):
+                    mod.validate_live_with_retry("/")
+                fetch.assert_called_once()
+                sleep.assert_not_called()
+
     def test_identity_mismatch_still_fails(self):
         graph = office_graph(31)
         graph["@graph"][0]["founder"] = {"@id": "https://example.org/wrong"}
