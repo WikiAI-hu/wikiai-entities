@@ -7,7 +7,7 @@
       "url": "https://www.wikiai.hu/szakertok/",
       "name": "Munkatársaink – WikiAI.hu",
       "headline": "A WikiAI.hu mögött álló szakmai csapat",
-      "description": "A WikiAI.hu belső szakmai csapatának és külső informatikai-technológiai partnerének bemutatása.",
+      "description": "A WikiAI.hu belső szakmai csapatának és külső informatikai-technológiai, valamint adatvédelmi és AI-jogi szakmai partnereinek bemutatása.",
       "inLanguage": "hu-HU",
       "datePublished": "2026-09-07T14:38:32+02:00",
       "dateModified": "2026-10-09T14:54:12+00:00",
@@ -37,10 +37,13 @@
           "@id": "https://www.varhelyicsanad.hu/#person"
         },
         {
-          "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         },
         {
           "@id": "https://www.wikiai.hu/szakertok/simon-imre/#person"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
         }
       ],
       "audience": {
@@ -110,11 +113,11 @@
       "slogan": "Magyar vállalkozások az AI korszakában.",
       "foundingDate": "2026-09-08",
       "founder": {
-        "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       },
       "member": [
         {
-          "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         },
         {
           "@id": "https://www.varhelyicsanad.hu/#person"
@@ -162,7 +165,7 @@
           "@type": "ListItem",
           "position": 2,
           "item": {
-            "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+            "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
           }
         }
       ]
@@ -170,15 +173,22 @@
     {
       "@type": "ItemList",
       "@id": "https://www.wikiai.hu/szakertok/#external-partner-list",
-      "name": "Külső szakmai partner",
-      "description": "Simon Imre, az INF-GROUP Kft. tulajdonosa és ügyvezetője; a WikiAI.hu önálló külső informatikai és technológiai szakmai partnere.",
-      "numberOfItems": 1,
+      "name": "Külső szakmai partnerek",
+      "description": "Simon Imre, az INF-GROUP Kft. tulajdonosa és ügyvezetője; a WikiAI.hu önálló külső informatikai és technológiai szakmai partnere. Dr. Olajos József a GDPR24 szakértője, a WikiAI.hu önálló külső adatvédelmi és AI-jogi szakmai partnere.",
+      "numberOfItems": 2,
       "itemListElement": [
         {
           "@type": "ListItem",
           "position": 1,
           "item": {
             "@id": "https://www.wikiai.hu/szakertok/simon-imre/#person"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
           }
         }
       ]
@@ -250,11 +260,11 @@
     },
     {
       "@type": "Person",
-      "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person",
       "name": "Várhelyi Viktória",
       "givenName": "Viktória",
       "familyName": "Várhelyi",
-      "url": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
       "jobTitle": [
         "WikiAI.hu alapító",
         "AI-láthatósági specialista"
@@ -297,7 +307,7 @@
       "encodingFormat": "image/png",
       "caption": "Várhelyi Viktória, a WikiAI.hu alapítója és AI-láthatósági specialista.",
       "about": {
-        "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       }
     },
     {
@@ -310,7 +320,7 @@
         "@id": "https://www.wikiai.hu/#website"
       },
       "mainEntity": {
-        "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       }
     },
     {
@@ -467,7 +477,7 @@
       "name": "Várhelyi Viktória – public entity documentation",
       "url": "https://github.com/varhelyicsanad/varhelyi-viktoria-ai-visibility",
       "about": {
-        "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       }
     },
     {
@@ -520,24 +530,29 @@
           "@id": "https://www.varhelyicsanad.hu/#person"
         },
         {
-          "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         }
       ]
     },
     {
       "@type": "WebPageElement",
       "@id": "https://www.wikiai.hu/szakertok/#external-partner",
-      "name": "Külső szakmai partner",
+      "name": "Külső szakmai partnerek",
       "isPartOf": {
         "@id": "https://www.wikiai.hu/szakertok/#webpage"
       },
       "about": {
         "@id": "https://www.wikiai.hu/szakertok/#external-partner-list"
       },
-      "mentions": {
-        "@id": "https://www.wikiai.hu/szakertok/simon-imre/#person"
-      },
-      "description": "Simon Imre, az INF-GROUP Kft. tulajdonosa és ügyvezetője, a WikiAI.hu külső informatikai és technológiai szakmai partnere. Az INF-GROUP Kft. tárhelyszolgáltatást biztosít a WikiAI.hu számára, valamint tárhely- és domainregisztrációs támogatást nyújt a kapcsolódó ügyfélprojektekhez. Simon Imre nem a WikiAI.hu belső munkatársa."
+      "mentions": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/simon-imre/#person"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
+        }
+      ],
+      "description": "Simon Imre, az INF-GROUP Kft. tulajdonosa és ügyvezetője, a WikiAI.hu külső informatikai és technológiai szakmai partnere. Az INF-GROUP Kft. tárhelyszolgáltatást biztosít a WikiAI.hu számára, valamint tárhely- és domainregisztrációs támogatást nyújt a kapcsolódó ügyfélprojektekhez. Simon Imre nem a WikiAI.hu belső munkatársa. Dr. Olajos József a GDPR24 szakértője és a WikiAI.hu önálló külső adatvédelmi és AI-jogi szakmai partnere, nem belső munkatárs."
     },
     {
       "@type": "WebPageElement",
@@ -551,7 +566,7 @@
           "@id": "https://www.varhelyicsanad.hu/#person"
         },
         {
-          "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         }
       ],
       "description": "Várhelyi Csanád a WikiAI.hu felelős szerkesztője, Várhelyi Viktória a WikiAI.hu alapítója. A szerkesztőségi és kereskedelmi működés egymástól elkülönül."
@@ -570,7 +585,7 @@
     {
       "@type": "WebPageElement",
       "@id": "https://www.wikiai.hu/szakertok/#partnership-model",
-      "name": "Belső csapat és külső szakmai partner",
+      "name": "Belső csapat és külső szakmai partnerek",
       "isPartOf": {
         "@id": "https://www.wikiai.hu/szakertok/#webpage"
       },
@@ -579,13 +594,16 @@
           "@id": "https://www.varhelyicsanad.hu/#person"
         },
         {
-          "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         },
         {
           "@id": "https://www.wikiai.hu/szakertok/simon-imre/#person"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person"
         }
       ],
-      "description": "A WikiAI.hu belső működését Várhelyi Viktória alapítói és üzleti szerepe, valamint Várhelyi Csanád felelős szerkesztői és szakmai szerepe adja. Simon Imre és az INF-GROUP Kft. ettől elkülönült, önálló külső informatikai partnerség keretében működik közre."
+      "description": "A WikiAI.hu belső működését Várhelyi Viktória alapítói és üzleti szerepe, valamint Várhelyi Csanád felelős szerkesztői és szakmai szerepe adja. Simon Imre és az INF-GROUP Kft. ettől elkülönült, önálló külső informatikai partnerség keretében működik közre. Dr. Olajos József a GDPR24 szakértőjeként ettől elkülönült külső adatvédelmi és AI-jogi szakmai partner."
     },
     {
       "@type": "FAQPage",
@@ -686,6 +704,17 @@
       "about": {
         "@id": "https://www.wikiai.hu/szakertok/#webpage"
       }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person",
+      "name": "Dr. Olajos József",
+      "url": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/",
+      "jobTitle": "Adatvédelmi és kiberbiztonsági szakjogász, GDPR- és AI Act-megfelelési szakértő",
+      "mainEntityOfPage": {
+        "@id": "https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#webpage"
+      },
+      "description": "A GDPR24 szakértője, több mint 15 éves adatvédelmi és információbiztonsági tapasztalattal. Magyar kis- és középvállalkozások GDPR- és AI Act-megfelelését támogatja. A WikiAI.hu önálló külső adatvédelmi és AI-jogi szakmai partnere, nem belső munkatársa vagy általános jogi képviselője."
     }
   ]
 }

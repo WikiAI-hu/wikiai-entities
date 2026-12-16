@@ -138,7 +138,7 @@
           "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#bni-4208"
         },
         "colleague": {
-          "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#varhelyi-viktoria"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         },
         "hasCredential": {
           "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#ruander-credential"
@@ -843,7 +843,7 @@
       "foundingDate": "2026-09-08",
       "description": "Magyar vállalkozások AI-láthatósági platformja és magyar nyelvű szakmai tudásplatform. A WikiAI.hu alapítója és jogi üzemeltetője Várhelyi Viktória. Várhelyi Csanád a felelős szerkesztő és vezető szerkesztőségi szerző.",
       "founder": {
-        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#varhelyi-viktoria"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       },
       "publishingPrinciples": "https://www.wikiai.hu/ai-atlathatosag-szerzoi-jogok/",
       "logo": {
@@ -870,7 +870,7 @@
     },
     {
       "@type": "Person",
-      "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#varhelyi-viktoria",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person",
       "name": "Várhelyi Viktória",
       "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
       "jobTitle": [

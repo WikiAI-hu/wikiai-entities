@@ -12,7 +12,7 @@
       "slogan": "Magyar vállalkozások az AI korszakában.",
       "foundingDate": "2026-09-08",
       "founder": {
-        "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       },
       "brand": {
         "@id": "https://www.wikiai.hu/#brand"
@@ -157,7 +157,7 @@
       "url": "https://www.wikiai.hu/",
       "description": "A WikiAI.hu szolgáltatója és üzemeltetője, valamint a platform kereskedelmi, partneri és fizetett együttműködéseinek elsődleges szolgáltatói oldala.",
       "founder": {
-        "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       },
       "address": {
         "@id": "https://www.wikiai.hu/wikiai-hu/#deryne-address"
@@ -222,7 +222,7 @@
     },
     {
       "@type": "Person",
-      "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person",
       "name": "Várhelyi Viktória",
       "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
       "jobTitle": "alapító és AI-láthatósági specialista",
@@ -411,7 +411,7 @@
       ],
       "mentions": [
         {
-          "@id": "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         },
         {
           "@id": "https://www.varhelyicsanad.hu/#person"

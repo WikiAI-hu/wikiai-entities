@@ -1,0 +1,681 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
+      "name": "Várhelyi Viktória – AI-láthatósági specialista | WikiAI.hu",
+      "headline": "Várhelyi Viktória – AI-láthatósági specialista és a WikiAI.hu alapítója",
+      "description": "Várhelyi Viktória AI-láthatósági specialista, egyéni vállalkozó és a WikiAI.hu alapítója. Szakmai területei közé tartozik az AI-láthatóság, az üzleti kommunikáció, az online reputáció, a szakmai tartalom, a partnerkapcsolatok és a hosszú távú digitális jelenlét.",
+      "inLanguage": "hu-HU",
+      "datePublished": "2026-09-09T11:12:58+02:00",
+      "dateModified": "2026-09-25T09:54:38+02:00",
+      "isAccessibleForFree": true,
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "WordPress post ID",
+        "value": "144"
+      },
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      },
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "editor": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "audience": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business-audience"
+      },
+      "breadcrumb": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#breadcrumb"
+      },
+      "encoding": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria.md#media"
+        },
+        {
+          "@id": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/varhelyi-viktoria.md#media"
+        }
+      ],
+      "relatedLink": [
+        "https://www.wikiai.hu/szakertok/",
+        "https://www.wikiai.hu/szolgaltatasok/",
+        "https://www.wikiai.hu/kapcsolat/"
+      ],
+      "hasPart": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-intro"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-szemlelet"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-szakmai-teruletek"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-ai-lathatosag"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-munkafolyamat"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-bni"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-wikiai"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-kinek"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-forrasok"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-summary"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#faq"
+        }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person",
+      "name": "Várhelyi Viktória",
+      "givenName": "Viktória",
+      "familyName": "Várhelyi",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
+      "jobTitle": "AI-láthatósági specialista",
+      "description": "Várhelyi Viktória AI-láthatósági specialista, egyéni vállalkozó és a WikiAI.hu alapítója. A partneri és üzleti kapcsolatok, sponsored tartalmak, online reputáció, szakmai kommunikáció és hosszú távú digitális jelenlét területén dolgozik.",
+      "image": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#image"
+      },
+      "hasOccupation": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#occupation"
+      },
+      "affiliation": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "memberOf": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "worksFor": {
+        "@type": "ProfessionalService",
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business",
+        "name": "Várhelyi Viktória",
+        "legalName": "Várhelyi Viktória",
+        "iso6523Code": "0060:374801075",
+        "founder": {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/varhelyi-viktoria/",
+        "https://www.facebook.com/varhelyiviktoria"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+        },
+        {
+          "@id": "https://github.com/varhelyicsanad/varhelyi-viktoria-ai-visibility#entity-documentation"
+        }
+      ],
+      "knowsAbout": [
+        "AI-láthatóság",
+        "szakmai tartalom",
+        "tartalomstratégia",
+        "üzleti kommunikáció",
+        "online reputáció",
+        "digitális identitás",
+        "márkakonzisztencia",
+        "Google Cégprofil",
+        "helyi digitális jelenlét",
+        "partnerkapcsolatok",
+        "sponsored tartalom",
+        "hosszú távú digitális jelenlét"
+      ]
+    },
+    {
+      "@type": "Occupation",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#occupation",
+      "name": "AI-láthatósági specialista",
+      "description": "Vállalkozások nyilvános digitális jelenlétének, szakmai kommunikációjának, online reputációjának és információs következetességének fejlesztésével foglalkozó szakmai terület.",
+      "occupationLocation": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "skills": [
+        "AI-láthatóság",
+        "szakmai tartalomkészítés",
+        "tartalomstratégia",
+        "üzleti kommunikáció",
+        "online reputáció",
+        "digitális identitás",
+        "márkakonzisztencia",
+        "közösségi kommunikáció",
+        "Google Cégprofil tartalmi gondozása",
+        "partnerkapcsolatok",
+        "sponsored tartalmak",
+        "tartalomgondozás"
+      ]
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#image",
+      "url": "https://www.wikiai.hu/wp-content/uploads/2026/09/varhelyi-viktoria-ai-lathatosagi-specalista-wikiaihu.png",
+      "contentUrl": "https://www.wikiai.hu/wp-content/uploads/2026/09/varhelyi-viktoria-ai-lathatosagi-specalista-wikiaihu.png",
+      "width": 1672,
+      "height": 941,
+      "encodingFormat": "image/png",
+      "caption": "Várhelyi Viktória AI-láthatósági specialista és a WikiAI.hu alapítója",
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wikiai.hu/#organization",
+      "name": "WikiAI.hu",
+      "alternateName": "WikiAI",
+      "url": "https://www.wikiai.hu/",
+      "description": "Országos magyar, szerkesztett üzleti tudásplatform.",
+      "slogan": "Magyar vállalkozások az AI korszakában.",
+      "foundingDate": "2026-09-08",
+      "founder": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      },
+      "member": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+        },
+        {
+          "@id": "https://www.varhelyicsanad.hu/#person"
+        }
+      ],
+      "areaServed": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "sameAs": [
+        "https://github.com/WikiAI-hu"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.wikiai.hu/#website",
+      "url": "https://www.wikiai.hu/",
+      "name": "WikiAI.hu",
+      "alternateName": "WikiAI",
+      "inLanguage": "hu-HU",
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.varhelyicsanad.hu/#person",
+      "name": "Várhelyi Csanád",
+      "url": "https://www.varhelyicsanad.hu/",
+      "jobTitle": [
+        "WikiAI.hu felelős szerkesztő",
+        "vezető szerkesztőségi szerző"
+      ],
+      "affiliation": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#webpage"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#webpage",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-csanad/",
+      "name": "Várhelyi Csanád – szakmai profil | WikiAI.hu",
+      "inLanguage": "hu-HU",
+      "mainEntity": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      },
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/#website"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#service",
+      "name": "Digitális jelenlét és AI-láthatósági szakmai támogatás",
+      "serviceType": [
+        "AI-láthatóság",
+        "szakmai és üzleti kommunikáció",
+        "online reputáció",
+        "tartalomgondozás",
+        "digitális jelenlét",
+        "partneri kommunikáció"
+      ],
+      "description": "Vállalkozások nyilvános üzleti információinak, szakmai kommunikációjának, online reputációjának és hosszabb távú digitális jelenlétének fejlesztéséhez kapcsolódó szakmai támogatás.",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
+      "provider": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      },
+      "areaServed": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      },
+      "audience": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business-audience"
+      },
+      "slogan": "Nem elég jelen lenni. Jól kell jelen lenni.",
+      "disambiguatingDescription": "A szolgáltatás nem klasszikus PPC- vagy hirdetéskezelés, nem tömegposztolás, és nem garantál Google-helyezést vagy AI-ajánlást."
+    },
+    {
+      "@type": "BusinessAudience",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business-audience",
+      "name": "Magyar vállalkozások és szakmai szereplők",
+      "audienceType": "Magyarországi vállalkozások, szakértők és szolgáltatók, amelyek következetesebb szakmai kommunikációt, online reputációt és digitális jelenlétet szeretnének.",
+      "geographicArea": {
+        "@id": "https://www.wikiai.hu/#country-hungary"
+      }
+    },
+    {
+      "@type": "Country",
+      "@id": "https://www.wikiai.hu/#country-hungary",
+      "name": "Magyarország",
+      "alternateName": "Hungary",
+      "sameAs": "https://www.wikidata.org/wiki/Q28"
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise",
+      "name": "Várhelyi Viktória fő szakmai területei",
+      "inLanguage": "hu-HU",
+      "hasDefinedTerm": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#ai-visibility"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#content-strategy"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#online-reputation"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#digital-identity"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business-communication"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#local-search"
+        }
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#ai-visibility",
+      "name": "AI-láthatóság",
+      "alternateName": "AI visibility",
+      "description": "A vállalkozásról nyilvánosan elérhető digitális információ pontosságának, következetességének és értelmezhetőségének szakmai környezete.",
+      "inDefinedTermSet": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#content-strategy",
+      "name": "Tartalomstratégia",
+      "alternateName": "Content strategy",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q4353935",
+        "https://en.wikipedia.org/wiki/Content_strategy"
+      ],
+      "inDefinedTermSet": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#online-reputation",
+      "name": "Online reputációmenedzsment",
+      "alternateName": "Online reputation management",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q1975845",
+        "https://en.wikipedia.org/wiki/Online_reputation_management"
+      ],
+      "inDefinedTermSet": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#digital-identity",
+      "name": "Digitális identitás",
+      "alternateName": "Digital identity",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q528053",
+        "https://en.wikipedia.org/wiki/Digital_identity"
+      ],
+      "inDefinedTermSet": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business-communication",
+      "name": "Üzleti kommunikáció",
+      "alternateName": "Business communication",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q4115749",
+        "https://en.wikipedia.org/wiki/Business_communication"
+      ],
+      "inDefinedTermSet": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#local-search",
+      "name": "Helyi keresési jelenlét",
+      "alternateName": "Local search visibility",
+      "sameAs": "https://en.wikipedia.org/wiki/Local_search_engine_optimisation",
+      "inDefinedTermSet": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#bni-east-hungary",
+      "name": "BNI Északkelet-Magyarország",
+      "url": "https://bnieszakkelet.hu/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://github.com/varhelyicsanad/varhelyi-viktoria-ai-visibility#entity-documentation",
+      "name": "Várhelyi Viktória – public entity documentation",
+      "url": "https://github.com/varhelyicsanad/varhelyi-viktoria-ai-visibility",
+      "description": "Nyilvános GitHub entitásdokumentáció Várhelyi Viktória szakmai identitásáról és AI-láthatósági tevékenységéről.",
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      }
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria.md#media",
+      "name": "Várhelyi Viktória – WikiAI.hu Markdown-reprezentáció",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria.md",
+      "contentUrl": "https://www.wikiai.hu/szakertok/varhelyi-viktoria.md",
+      "encodingFormat": "text/markdown",
+      "inLanguage": "hu-HU",
+      "isAccessibleForFree": true,
+      "encodesCreativeWork": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "isBasedOn": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://github.com/WikiAI-hu/wikiai-entities#repository",
+      "name": "WikiAI.hu public machine-readable GitHub mirror",
+      "url": "https://github.com/WikiAI-hu/wikiai-entities",
+      "description": "A WikiAI.hu nyilvános, verziózott gépi reprezentációs rétege. A kanonikus forrás a WikiAI.hu HTML-publikációja.",
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "hasPart": {
+        "@id": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/varhelyi-viktoria.md#media"
+      }
+    },
+    {
+      "@type": "MediaObject",
+      "@id": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/varhelyi-viktoria.md#media",
+      "name": "Várhelyi Viktória – WikiAI.hu GitHub Markdown mirror",
+      "url": "https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/people/varhelyi-viktoria.md",
+      "contentUrl": "https://raw.githubusercontent.com/WikiAI-hu/wikiai-entities/main/wikiai/people/varhelyi-viktoria.md",
+      "encodingFormat": "text/markdown",
+      "inLanguage": "hu-HU",
+      "isAccessibleForFree": true,
+      "encodesCreativeWork": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "isBasedOn": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
+      "isPartOf": {
+        "@id": "https://github.com/WikiAI-hu/wikiai-entities#repository"
+      },
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-intro",
+      "name": "Várhelyi Viktória – AI-láthatósági specialista és a WikiAI.hu alapítója",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-szemlelet",
+      "name": "Nem elég jelen lenni. Jól kell jelen lenni.",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-szakmai-teruletek",
+      "name": "Várhelyi Viktória fő szakmai területei",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#expertise"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-ai-lathatosag",
+      "name": "Mit jelent Viktória munkájában az AI-láthatóság?",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#ai-visibility"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-munkafolyamat",
+      "name": "Mire épülhet az együttműködés?",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#service"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-bni",
+      "name": "Üzleti közösségekhez kapcsolódó kommunikáció",
+      "description": "Várhelyi Viktória szakmai és kommunikációs projektekben a BNI Északkelet-Magyarország és a Kelet-Pesti régió üzleti közösségeihez is kapcsolódik. Ezek projektalapú szakmai kapcsolatok, nem szervezeti vagy munkaviszonyt jelentő szerepek.",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "mentions": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#bni-east-hungary"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-wikiai",
+      "name": "Várhelyi Viktória szerepe a WikiAI.hu-ban",
+      "description": "Várhelyi Viktória a WikiAI.hu alapítója. A WikiAI név a rendezett tudás és a mesterséges intelligencia kapcsolatára utal, és személyes névjátékot is őriz: a „Viki + AI” hangzásából adódott a WikiAI név.",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+        },
+        {
+          "@id": "https://www.wikiai.hu/#organization"
+        }
+      ],
+      "mentions": {
+        "@id": "https://www.varhelyicsanad.hu/#person"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-kinek",
+      "name": "Kinek lehet releváns Várhelyi Viktória munkája?",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#service"
+        },
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#business-audience"
+        }
+      ]
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-forrasok",
+      "name": "Szakmai profilok és nyilvános források",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-summary",
+      "name": "A legfontosabb tudnivalók röviden",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#faq",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#varhelyi-viktoria-faq",
+      "name": "Gyakori kérdések Várhelyi Viktória munkájáról",
+      "inLanguage": "hu-HU",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#webpage"
+      },
+      "about": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Mivel foglalkozik Várhelyi Viktória?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Várhelyi Viktória AI-láthatósági specialista, aki vállalkozások szakmai tartalmait, közösségi és üzleti kommunikációját, online reputációját, profilinformációit és hosszú távú digitális jelenlétét gondozza."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Várhelyi Viktória a WikiAI.hu alapítója?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. Várhelyi Viktória a WikiAI.hu alapítója. A platform partneri és üzleti kapcsolataihoz, sponsored tartalmaihoz, online reputációjához és kereskedelmi együttműködéseihez kapcsolódó területeket képviseli."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ez hagyományos közösségimédia-kezelés?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nem. A közösségi felületek a teljes digitális jelenlét részei. A hangsúly nem a posztok mennyiségén, hanem a szakmailag következetes tartalmon, a pontos üzleti információkon és a hosszú távú reputáción van."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Foglalkozik Google Cégprofilhoz kapcsolódó tartalmakkal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. A vállalkozás bemutatkozása, szolgáltatásai, nyilvános üzleti információi és a Google Cégprofilhoz kapcsolódó tartalmi megjelenések összehangolása is része lehet a munkának."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Készít magyar és angol nyelvű tartalmat is?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. Az együttműködés céljától és célközönségétől függően magyar és angol nyelvű szakmai és üzleti tartalom is készülhet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hol érhető el a szolgáltatása?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Várhelyi Viktória országosan dolgozik magyar vállalkozásokkal és szakmai szereplőkkel; az együttműködés online is végezhető, személyes egyeztetés pedig előzetes megbeszélés alapján lehetséges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Garantálható Google-helyezés vagy AI-ajánlás?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nem. Külső keresők és AI-rendszerek döntése nem garantálható. A munka célja a vállalkozás pontosabb, hitelesebb, következetesebb és könnyebben értelmezhető digitális jelenléte."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "WikiAI.hu",
+          "item": "https://www.wikiai.hu/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Munkatársaink",
+          "item": "https://www.wikiai.hu/szakertok/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Várhelyi Viktória",
+          "item": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/"
+        }
+      ]
+    }
+  ]
+}
