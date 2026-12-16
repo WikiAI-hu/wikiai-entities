@@ -175,6 +175,31 @@ class OfficialMirrorTests(unittest.TestCase):
         person["url"] = "https://www.example.org/"
         self.assertTrue(any("noncanonical" in x for x in mod.roster_issues(graph, manifest)))
 
+    def test_retired_founder_is_rejected(self):
+        graph = office_graph(31)
+        graph["@graph"][0]["founder"] = {"@id": mod.LEGACY_FOUNDER}
+        with patch.object(mod, "fetch", return_value=html(graph)):
+            with self.assertRaisesRegex(ValueError, "retired founder"):
+                mod.validate("/", mod.PAGES["/"])
+
+    def test_founder_profile_identity_and_first_mirror(self):
+        path = "/szakertok/varhelyi-viktoria/"
+        canonical = mod.BASE + path
+        person = {"@type": "Person", "@id": mod.FOUNDER, "url": canonical,
+                  "name": "Várhelyi Viktória", "mainEntityOfPage": {"@id": canonical + "#webpage"}}
+        graph = {"@context": "https://schema.org", "@graph": [
+            {"@type": "ProfilePage", "@id": canonical + "#webpage", "url": canonical,
+             "mainEntity": {"@id": mod.FOUNDER}, "publisher": {"@id": mod.ORG}}, person,
+            {"@type": "Organization", "@id": mod.ORG, "name": "WikiAI.hu", "founder": {"@id": mod.FOUNDER}},
+        ] + [{"@type": "Thing", "@id": canonical + "#fixture-" + str(i)} for i in range(27)]}
+        self.assertEqual(mod.MIRRORS[path].as_posix(), "wikiai/people/varhelyi-viktoria.jsonld")
+        with patch.object(mod, "fetch", return_value=html(graph)):
+            self.assertEqual(mod.validate_directory_or_profile(path), graph)
+        person["url"] = mod.LEGACY_FOUNDER.split("#")[0]
+        with patch.object(mod, "fetch", return_value=html(graph)):
+            with self.assertRaisesRegex(ValueError, "Unexpected founder profile URL"):
+                mod.validate_directory_or_profile(path)
+
     def test_profile_enrollment_coverage(self):
         known = "/szakertok/simon-imre/"
         missing = "/szakertok/varhelyi-viktoria/"
@@ -187,6 +212,8 @@ class OfficialMirrorTests(unittest.TestCase):
             target.write_text("{}")
             self.assertEqual(mod.missing_profile_mirrors(manifest, root),
                              ["Published profile has no managed JSON-LD mirror: " + mod.BASE + missing])
+            (root / mod.MIRRORS[missing]).write_text("{}")
+            self.assertEqual(mod.missing_profile_mirrors(manifest, root), [])
 
 
 if __name__ == "__main__":

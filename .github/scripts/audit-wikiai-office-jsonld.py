@@ -19,11 +19,13 @@ MIRRORS = {
     "/szakertok/simon-imre/": Path("wikiai/people/simon-imre.jsonld"),
     "/szakertok/dr-olajos-jozsef/": Path("wikiai/people/dr-olajos-jozsef.jsonld"),
     "/szakertok/varhelyi-csanad/": Path("wikiai/people/varhelyi-csanad.jsonld"),
+    "/szakertok/varhelyi-viktoria/": Path("wikiai/people/varhelyi-viktoria.jsonld"),
 }
 PROFILE_NAMES = {
     "/szakertok/simon-imre/": "Simon Imre",
     "/szakertok/dr-olajos-jozsef/": "Dr. Olajos József",
     "/szakertok/varhelyi-csanad/": "Várhelyi Csanád",
+    "/szakertok/varhelyi-viktoria/": "Várhelyi Viktória",
 }
 ORG = BASE + "/#organization"
 PLACE = BASE + "/#editorial-office"
@@ -165,7 +167,7 @@ def validate(path, minimum, mirrored_graph=None):
         raise ValueError("Organization telephone mismatch")
     founder_id = org.get("founder", {}).get("@id")
     if founder_id == LEGACY_FOUNDER:
-        print("WARN", path, "uses retired founder Person ID; update the live WordPress/HFCM source to", FOUNDER, file=sys.stderr, flush=True)
+        raise ValueError("Organization uses retired founder Person ID; expected " + FOUNDER)
     elif founder_id != FOUNDER:
         raise ValueError("Organization founder mismatch")
     if org.get("location") != {"@id": PLACE}:
@@ -192,7 +194,7 @@ def validate(path, minimum, mirrored_graph=None):
 def validate_directory_or_profile(path):
     canonical = BASE + path
     kind = "CollectionPage" if path == "/szakertok/" else "ProfilePage"
-    minimum = 18 if kind == "CollectionPage" else (30 if path.endswith("/varhelyi-csanad/") else 12 if path.endswith("/dr-olajos-jozsef/") else 4)
+    minimum = 18 if kind == "CollectionPage" else (30 if path.endswith(("/varhelyi-csanad/", "/varhelyi-viktoria/")) else 12 if path.endswith("/dr-olajos-jozsef/") else 4)
     candidates = []
     for document in read_head(path):
         graph = document.get("@graph")
@@ -233,6 +235,17 @@ def validate_directory_or_profile(path):
                 raise ValueError("Incorrect WikiAI publisher identity")
             if person.get("url") != canonical:
                 raise ValueError("Unexpected expert profile URL")
+        if path.endswith("/varhelyi-viktoria/"):
+            org = by_id.get(ORG, {})
+            if (not has_type(org, "Organization") or org.get("name") != "WikiAI.hu"
+                    or page.get("publisher") != {"@id": ORG}
+                    or org.get("founder") != {"@id": FOUNDER}):
+                raise ValueError("Incorrect WikiAI founder/publisher identity")
+            if (person.get("url") != canonical
+                    or person.get("mainEntityOfPage") != {"@id": page["@id"]}):
+                raise ValueError("Unexpected founder profile URL or primary page")
+            if "https://www.varhelyicsanad.hu/varhelyi-viktoria.html" in json.dumps(document, ensure_ascii=False):
+                raise ValueError("Founder profile contains a retired URL")
         if path.endswith("/varhelyi-csanad/"):
             business = by_id.get(canonical + "#professional-service", {})
             org = by_id.get(ORG, {})
