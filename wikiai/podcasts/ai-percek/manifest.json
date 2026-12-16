@@ -7,8 +7,8 @@
   "sync_direction": "wordpress-to-github",
   "wordpress_post_id": 1946,
   "canonical_url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/",
-  "wordpress_modified": "2026-11-29T12:01:33",
-  "html_sha256": "3361c247462d28ea6ae35a1e1cd0c39551b0b28f52c8f9fa41b810db4c649db8",
+  "wordpress_modified": "2026-12-16T10:20:40",
+  "html_sha256": "ba7d141c102ea1ded1118e42dc473104bf8d065c6aa0e70a12ab513a0bb4332b",
   "spotify_show_url": "https://open.spotify.com/show/0kBSFHE2qHO8xSzi7pB5BJ",
   "apple_podcasts_show_url": "https://podcasts.apple.com/podcast/id6834785544",
   "episodes": [
@@ -77,6 +77,17 @@
       "machine_record": "episodes/06.md",
       "transcript_mirror": "transcripts/06.md",
       "timestamped_paragraphs": 36
+    },
+    {
+      "number": 7,
+      "id": "epizod-07",
+      "name": "AI Percek #07 – Miért láthatatlan a céged az AI-nak? AI-láthatóság és ügyfélszerzés 2027",
+      "canonical_url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-07",
+      "transcript_url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#atirat-07",
+      "youtube_url": "https://www.youtube.com/watch?v=sjMV3yRIU_c",
+      "machine_record": "episodes/07.md",
+      "transcript_mirror": "transcripts/07.md",
+      "timestamped_paragraphs": 53
     }
   ]
 }

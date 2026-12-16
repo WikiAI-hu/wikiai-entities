@@ -32,6 +32,9 @@
         },
         {
           "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-06"
+        },
+        {
+          "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-07"
         }
       ]
     },
@@ -183,6 +186,31 @@
         "url": "https://www.youtube.com/watch?v=JKXgWxQRu0E",
         "embedUrl": "https://www.youtube.com/embed/JKXgWxQRu0E",
         "name": "AI Percek #06 – Mit tud a ChatGPT a cégedről? AI-láthatósági teszt 2026"
+      }
+    },
+    {
+      "@type": "PodcastEpisode",
+      "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-07",
+      "name": "AI Percek #07 – Miért láthatatlan a céged az AI-nak? AI-láthatóság és ügyfélszerzés 2027",
+      "episodeNumber": 7,
+      "description": "Ha vállalkozó vagy vagy céget vezetsz, ezt az epizódot neked készítettük. Mi történik, ha a következő potenciális ügyfeled már a ChatGPT-től, a Geminitől vagy a Copilottól kér ajánlást, és a vállalkozásod nem szerepel a válaszban? Az AI Percek hetedik, 20 perc 24 másodperces magyar nyelvű adása a digitális reputáció, az AI-láthatóság, az entitásmérnökség és az organikus ügyfélszerzés üzleti összefüggéseit járja körül a 2027-es év küszöbén. A tárcsázós modemek hangjától, a Pentium számítógépektől, a Windows 95 és 98, a Startlap, az AltaVizsla, a Freemail, a chat.hu, a Honfoglaló, a TeveClub, az iWiW és a myVIP korszakától jutunk el a generatív keresésig. A központi kérdés nem az, hogy eltűnik-e a Google, hanem az, hogyan változik a tájékozódás és a szolgáltatók kiválasztása, amikor egy AI-rendszer közvetlen választ vagy ajánlást is adhat. Mi a digitális reputációs rés (Digital Reputation Gap)? Várhelyi Csanád az adás alapjául szolgáló szakmai publikációiban ezzel a fogalmi megközelítéssel írja le a különbséget egy vállalkozás valós szakmai értéke, tapasztalata és kapcsolatrendszere, valamint az online elérhető és ellenőrizhető információk között. Ez nem szabványosított mérőszám. Egy húsz éve működő, jó hírű debreceni kivitelező példáján keresztül mutatjuk be, miként maradhat ki egy szakmailag megfelelő cég egy potenciális ügyfél előzetes tájékozódásából. Mit tudhatsz meg a hetedik epizódból? AI-láthatóság és organikus ügyfélszerzés: miért számíthat, hogy az ügyfél a vállalkozás nevét nem ismerve is megtalálja a számára megfelelő szolgáltatót? A digitális hírnév üzleti értéke: hogyan válhat a dokumentált szakmai múlt, a referenciák és a hiteles kapcsolatrendszer a vállalkozás digitális jelenlétének részévé? Entity Engineering – entitásmérnökség: a valós személyek, cégek, márkák, szolgáltatások és kapcsolataik következetes, bizonyítékokon alapuló digitális bemutatása; üzleti networking a digitális térben. Generációváltás Magyarországon: mit jeleznek a generatív AI használatáról szóló adatok a jövő ügyfeleinek információkereséséről? SEO, GEO, AEO és LLMO: a hagyományos keresőoptimalizálás mellett miért fontos a jól értelmezhető és ellenőrizhető információ? Három kérdés egy cégvezetőnek: megtalálható-e a céged, amikor a vevő csak a problémáját vagy a keresett szolgáltatást írja le? Pontosan mutatja-e be az AI a vállalkozásodat név szerinti kérdésnél? Tükrözi-e di",
+      "inLanguage": "hu-HU",
+      "url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#epizod-07",
+      "partOfSeries": {
+        "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#podcast"
+      },
+      "transcript": {
+        "@type": "CreativeWork",
+        "@id": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#atirat-07",
+        "inLanguage": "hu-HU",
+        "url": "https://www.wikiai.hu/ai-percek-wikiai-podcast/#atirat-07"
+      },
+      "associatedMedia": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=sjMV3yRIU_c",
+        "url": "https://www.youtube.com/watch?v=sjMV3yRIU_c",
+        "embedUrl": "https://www.youtube.com/embed/sjMV3yRIU_c",
+        "name": "AI Percek #07 – Miért láthatatlan a céged az AI-nak? AI-láthatóság és ügyfélszerzés 2027"
       }
     }
   ]

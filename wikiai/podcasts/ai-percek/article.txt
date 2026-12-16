@@ -11,7 +11,7 @@ Innen indult az AI Percek ötlete. A wikiAI.hu új szakmai podcast- és videóso
 
 Az AI Percek elsősorban embereknek készült – a hétköznapi tartalomfogyasztáshoz. Nem kell külön időpontot foglalni a tanulásra, és nem kell a monitor előtt ülni. Meghallgathatod a Spotify-on vagy az Apple Podcastson utazáskor, futás vagy edzés közben, egy séta alatt, házimunka mellett vagy akár csak kikapcsolódásként. Ha a képi világot is szeretnéd látni, a YouTube-on videóként nézheted meg az epizódokat.
 
-Már hat AI Percek-epizód elérhető! Az első részben a WikiAI.hu platformot ismerheted meg, a másodikban Várhelyi Csanád szakmai munkáját, a harmadikban az AI-láthatóság jelentőségét. A negyedik adás a SEO, Local SEO, AEO, GEO, LLMO és más fontos fogalmakat tisztázza, az ötödik az AI-hallucinációt és a digitális bizalmat járja körül. A hatodik epizód gyakorlati AI-láthatósági önellenőrzést mutat be: mit tud a ChatGPT és a Gemini a vállalkozásodról, és hogyan ismerheted fel a digitális identitás problémáit? Itt megtalálod mind a hat YouTube-videót, a podcastplatformok elérhetőségét és a beszélgetések teljes, időjelöléses magyar átiratait. Hallgasd, nézd vagy olvasd – ahogy neked a legkényelmesebb.
+Már hét AI Percek-epizód elérhető! Az első részben a WikiAI.hu platformot ismerheted meg, a másodikban Várhelyi Csanád szakmai munkáját, a harmadikban az AI-láthatóság jelentőségét. A negyedik adás a SEO, Local SEO, AEO, GEO, LLMO és más fontos fogalmakat tisztázza, az ötödik az AI-hallucinációt és a digitális bizalmat járja körül. A hatodik epizód gyakorlati AI-láthatósági önellenőrzést mutat be: mit tud a ChatGPT és a Gemini a vállalkozásodról, és hogyan ismerheted fel a digitális identitás problémáit? A hetedik epizód a digitális reputációs rést, az entitásmérnökség üzleti szerepét és a generatív keresés organikus ügyfélszerzési lehetőségeit mutatja be 2027 küszöbén. Itt megtalálod mind a hét YouTube-videót, a podcastplatformok elérhetőségét és a beszélgetések teljes, időjelöléses magyar átiratait. Hallgasd, nézd vagy olvasd – ahogy neked a legkényelmesebb.
 
 Miért indítottuk el az AI Percek podcastot?
 
@@ -29,7 +29,7 @@ A lényeg nem az, hogy minél több szakkifejezést jegyezz meg. Hanem hogy amik
 
 Rövid, lendületes beszélgetésekben gondolkodunk, felesleges körmondatok nélkül. Nem ígérünk mesterségesen sűrű megjelenést: olyan témákat hozunk, amelyek valóban segítenek eligazodni a gyorsan változó digitális világban.
 
-Az AI Percek epizódjai – a WikiAI.hu-tól az AI-láthatósági önellenőrzésig
+Az AI Percek epizódjai – a WikiAI.hu-tól a digitális reputációig
 
 AI Percek #01 – Bemutatkozik a wikiAI.hu
 
@@ -145,6 +145,64 @@ Nézd meg az AI Percek 6. epizódját a YouTube-on · Olvasd el a teljes, idője
 
 Az AI Percek podcastsorozatot a Spotify-on és az Apple Podcastson is követheted.
 
+AI Percek #07 – Miért láthatatlan a céged az AI-nak? AI-láthatóság és ügyfélszerzés 2027
+
+Ha vállalkozó vagy vagy céget vezetsz, ezt az epizódot neked készítettük. Mi történik, ha a következő potenciális ügyfeled már a ChatGPT-től, a Geminitől vagy a Copilottól kér ajánlást, és a vállalkozásod nem szerepel a válaszban? Az AI Percek hetedik, 20 perc 24 másodperces magyar nyelvű adása a digitális reputáció, az AI-láthatóság, az entitásmérnökség és az organikus ügyfélszerzés üzleti összefüggéseit járja körül a 2027-es év küszöbén.
+
+A tárcsázós modemek hangjától, a Pentium számítógépektől, a Windows 95 és 98, a Startlap, az AltaVizsla, a Freemail, a chat.hu, a Honfoglaló, a TeveClub, az iWiW és a myVIP korszakától jutunk el a generatív keresésig. A központi kérdés nem az, hogy eltűnik-e a Google, hanem az, hogyan változik a tájékozódás és a szolgáltatók kiválasztása, amikor egy AI-rendszer közvetlen választ vagy ajánlást is adhat.
+
+Mi a digitális reputációs rés (Digital Reputation Gap)? Várhelyi Csanád az adás alapjául szolgáló szakmai publikációiban ezzel a fogalmi megközelítéssel írja le a különbséget egy vállalkozás valós szakmai értéke, tapasztalata és kapcsolatrendszere, valamint az online elérhető és ellenőrizhető információk között. Ez nem szabványosított mérőszám. Egy húsz éve működő, jó hírű debreceni kivitelező példáján keresztül mutatjuk be, miként maradhat ki egy szakmailag megfelelő cég egy potenciális ügyfél előzetes tájékozódásából.
+
+Mit tudhatsz meg a hetedik epizódból?
+
+AI-láthatóság és organikus ügyfélszerzés: miért számíthat, hogy az ügyfél a vállalkozás nevét nem ismerve is megtalálja a számára megfelelő szolgáltatót?
+
+A digitális hírnév üzleti értéke: hogyan válhat a dokumentált szakmai múlt, a referenciák és a hiteles kapcsolatrendszer a vállalkozás digitális jelenlétének részévé?
+
+Entity Engineering – entitásmérnökség: a valós személyek, cégek, márkák, szolgáltatások és kapcsolataik következetes, bizonyítékokon alapuló digitális bemutatása; üzleti networking a digitális térben.
+
+Generációváltás Magyarországon: mit jeleznek a generatív AI használatáról szóló adatok a jövő ügyfeleinek információkereséséről?
+
+SEO, GEO, AEO és LLMO: a hagyományos keresőoptimalizálás mellett miért fontos a jól értelmezhető és ellenőrizhető információ?
+
+Három kérdés egy cégvezetőnek: megtalálható-e a céged, amikor a vevő csak a problémáját vagy a keresett szolgáltatást írja le? Pontosan mutatja-e be az AI a vállalkozásodat név szerinti kérdésnél? Tükrözi-e digitális jelenléted az évek alatt létrehozott valós szakmai értékedet?
+
+A szakmai háttér Várhelyi Csanád AI-láthatósági szakértő és szaktanácsadó, Entity Engineering specialista publikációihoz kapcsolódik. Az entitásmérnökség célja nem mesterséges tekintély vagy ajánlások manipulálása, hanem a tényleges szakértelem és a valós bizonyítékok világos, következetes online megjelenítése. A keresési és AI-ajánlási eredmények, valamint az ebből származó bevétel nem garantálhatók.
+
+Nézd meg az AI Percek 7. epizódját a YouTube-on · Hallgasd meg a 7. epizódot a Spotify-on · Olvasd el a teljes, időjelöléses magyar átiratot · Az előző epizód.
+
+A teljes AI Percek sorozat Spotify-on és Apple Podcastson is követhető.
+
+Az epizód szakmai háttere és kapcsolódó publikációi
+
+Az alábbi magyar és angol nyelvű írások Várhelyi Csanád szerzői publikációi; különböző közönségeknek mutatják be ugyanazt a szakmai témakört, nem egymástól független bizonyítékok.
+
+LinkedIn – A vevő már kérdez. A vállalkozásod benne van a válaszban? (magyar, üzleti nézőpont)
+
+Medium – The Customer Is Already Asking. Is Your Business in the Answer? (angol, üzleti nézőpont)
+
+Substack – Your Reputation Is Your Capital. But Can Artificial Intelligence Find It? (angol, digitális reputáció)
+
+DEV Community – Beyond SEO: Entity Engineering and LLM-First Architecture for the Generative Search Era (angol, technikai szakmai esszé)
+
+Hashnode – A keresőoptimalizáláson túl: Entity Engineering és LLM-first architektúra a generatív keresés korszakában (magyar, technikai szakmai esszé)
+
+Kapcsolódó kutatás: Várhelyi Csanád 182 megfigyelésen és hét AI-rendszeren alapuló feltáró vizsgálatának szakmai összefoglalója (2026. november 30.; DOI: 10.5281/zenodo.24680066). A vizsgálat nem reprezentatív rangsor és nem oksági bizonyíték.
+
+Közösségi megosztások: X · Reddit.
+
+Adatforrások és szerkesztői pontosítás
+
+Eurostat – 64% of 16–24-year-olds used AI in 2025 (2026. február 10.) és az isoc_ai_iaiu adatbázis. A 2025-ös adatfelvétel szerint az EU-ban a 16–24 évesek 63,8%-a, a 16–74 évesek 32,7%-a használt generatív AI-eszközt a megelőző három hónapban. Magyarországon a megfelelő arány 62,9%, illetve 29,6%. Ez nem a napi használat gyakorisága, és nem kizárólag keresési vagy vásárlási célú használat.
+
+NMHH – Lakossági MI-használat Magyarországon, Médiapiaci Jelentés 2026. A 2025-ös vizsgálat szerint a 15 évesnél idősebb internetező lakosság 22%-a napi rendszerességgel használt MI-alapú szolgáltatásokat.
+
+Pew Research Center – Google users are less likely to click on links when an AI summary appears in the results (2025. július 22.). Az amerikai mintában a hagyományos találatra kattintással járó látogatások aránya AI-összefoglaló jelenlétében 8%, nélküle 15% volt. Ez nem bizonyít magyarországi forgalomfeleződést, globális változást vagy közvetlen oksági hatást.
+
+Google Search Central – AI features and your website: a Google AI-keresési funkciói a keresési alapokra épülnek; a SEO továbbra is fontos.
+
+Szerkesztői megjegyzés: a párbeszéd AI-generált, a debreceni vállalkozási és bevételi helyzetek szemléltető példák. Az AI-rendszerek nem egységes, emberi értelemben vett bizalmi döntéseket hoznak; a források, a keresési mód, a lekérdezés és az adott rendszer is befolyásolhatja a válaszokat. Az adásban elhangzó erősebb kijelentések üzleti lehetőségeket és kockázatokat szemléltetnek, nem előrejelzések, bizonyított rangsorolási mechanizmusok vagy eredménygaranciák.
+
 Mitől lesz igazán jó egy weboldal az AI korszakában?
 
 Attól, hogy nemcsak látványos, hanem egyértelmű is. A látogató gyorsan megtalálja, amit keres; a keresőrobot fel tudja térképezni a fontos oldalakat; az információt feldolgozó rendszerek pedig következetes, pontos szöveget találnak a vállalkozásról.
@@ -203,13 +261,13 @@ Miért tettük közzé a podcastok teljes szövegét is?
 
 Mert egy jó gondolatot nemcsak meghallgatni lehet, hanem később megkeresni, újraolvasni és továbbgondolni is. Ha például az LLM-first vagy a Knowledge Graph jelentése érdekel, nem kell végigpörgetned az egész videót: az átiratban közvetlenül is megtalálhatod a beszélgetés adott részét.
 
-Mind a hat epizódhoz magyar SRT-alapú, időjelöléses átirat tartozik. Ezek a szövegek segítik a hozzáférhetőséget, az olvasói tájékozódást, a témák visszakeresését és azt is, hogy a weboldal ne csak videóként, hanem szöveges szakmai forrásként legyen értelmezhető. Egy RAG-alapú rendszer számára is a hozzáférhető, világos, pontos szöveg jelenthet jó kiindulópontot.
+Mind a hét epizódhoz magyar SRT-alapú, időjelöléses átirat tartozik. Ezek a szövegek segítik a hozzáférhetőséget, az olvasói tájékozódást, a témák visszakeresését és azt is, hogy a weboldal ne csak videóként, hanem szöveges szakmai forrásként legyen értelmezhető. Egy RAG-alapú rendszer számára is a hozzáférhető, világos, pontos szöveg jelenthet jó kiindulópontot.
 
 Így az AI Percek egyszerre lehet videó, podcast és olvasható tudásanyag – három különböző felhasználási mód, egy közös szakmai tartalommal.
 
-Az AI Percek első hat epizódjának teljes magyar átirata
+Az AI Percek hét epizódjának magyar átirata
 
-Mind a hat epizód teljes magyar szövege külön lenyitható, időjelölésekkel ellátott átiratként olvasható. Az SRT-feliratokból készült változatokban könnyen visszakeresheted a szakmai fogalmakat és példákat, vagy a hanganyag meghallgatása nélkül is elolvashatod a beszélgetéseket.
+Mind a hét epizód magyar szövege külön lenyitható, időjelölésekkel ellátott átiratként olvasható. Az SRT-feliratokból készült változatokban könnyen visszakeresheted a szakmai fogalmakat és példákat, vagy a hanganyag meghallgatása nélkül is elolvashatod a beszélgetéseket.
 
 ▾ 1. epizód – Bemutatkozik a wikiAI.hu (teljes, időjelöléses átirat)
 
@@ -635,6 +693,116 @@ Az átirat a hatodik epizódhoz átadott Transcript.srt felirat alapján készü
 
 [14:58] Így van. Ha egy mesterséges intelligencia ma este csak az interneten fellelhető digitális nyomaid alapján ítélné meg a cégedet, vajon téged alkalmazna holnap reggel? A vállalkozásod digitális jelenléte akkor igazán értékes, ha nem csak megtalálható, hanem az emberek és a mesterséges intelligencia számára is pontosan értelmezhető. AI Percek, érthető technológia, használható tudás néhány percben
 
+▾ 7. epizód – Miért láthatatlan a céged az AI-nak? AI-láthatóság és ügyfélszerzés 2027 (időjelöléses magyar átirat)
+
+Az átirat a 7. epizódhoz készült, felhasználó által átadott 443 SRT-feliratblokk alapján, 00:00 és 20:23 között készült. A feliratokat rövid bekezdésekbe rendeztük, és néhány nyilvánvaló helyesírási, névalak- és átírási hibát javítottunk. Az automatikus átirat időzítése és szövege nem teljes körűen hanggal ellenőrzött; előfordulhatnak benne pontatlanságok. A statisztikák, következtetések és fogalmak értelmezéséhez lásd az epizód szerkesztői forrásjegyzékét és pontosításait.
+
+[00:00] Hát képzeld el a következőt a következő nagy ügyfeled már egyáltalán nem a Google-ben keresgél. Szóval egyszerűen megkéri a mesterséges intelligenciát, hogy, hogy ajánljon neki valakit a te szakterületeden. És ez egy elég éles váltás. Igen, és a kérdés az, hogy vajon a te céged rajta lesz-e ezen a listán? Szóval üdvözlünk mindenkit az AI Percek hetedik epizódjában.
+
+[00:21] Sziasztok! Tudod, a legutóbbi, a hatodik epizódban megnéztük, hogyan végezhettek el egy ilyen gyors AI-láthatósági önellenőrzést a vállalkozásotoknál. Igen, az nagyon hasznos volt. Ma viszont, hát ma azt fejtjük meg, hogy miért válnak hirtelen teljesen láthatatlanná a hagyományos, a valóságban amúgy kiválóan működő cégek az algoritmusok számára. Úgymond eltűnnek a radarról.
+
+[00:42] Pontosan. És ez a jelenség alapjaiban írja át a digitális ügyfélszerzést. Szóval ha vállalkozó vagy, ez most nagyon húsbavágó lesz. Hát igen. És ha meg akarjuk érteni ezt az egész tektonikus mozgást az információkeresésben, akkor érdemes egy kicsit a digitális történelem archívumaiba tekintenünk. Ó, jöhet egy kis nosztalgia. Igen, szóval elemzőként is lenyűgöző látni azokat a rögzített adatokat, amik megmutatják, hogy honnan indultunk.
+
+[01:09] Emlékszel a hálózat hajnalára? Hát persze. Azok a betárcsázós modemek, az a jellegzetes visító, kattogó hanghullám, amikor felcsatlakoztál a netre. Istenem! Igen, az a hang azonnal beugrik. És hát a zúgó, nehézkes Pentium számítógépek. Pontosan. Meg a Windows 95 vagy a 98 korszaka, amikor már maga a csatlakozás is, szóval ez egy egész rituálé volt.
+
+[01:35] És ha belegondolsz abba az adathalmazba, amit, amit az emberiség akkori viselkedéséről őrzünk, hát lenyűgöző és döbbenetes, milyen magas volt a kognitív teher egyetlen, egyetlen egyszerű válasz megtalálásánál. Igen, az emberek felmentek a Startlapra, hogy egyáltalán. Hogy legyen egy kiindulópont. Igen, hogy el tudjanak indulni valamerre.
+
+[01:57] Ott volt az AltaVizsla a hazai keresés hőskorában. Aha, és a Freemail. Persze használták a Freemailt, majd jöttek az első hazai digitális közösségi terek, mint a chat.hu, a Honfoglaló. A Honfoglaló. Vagy éppen a TeveClub. Érted? Ahol virtuális tevéket etettek tömegek. Igen, ez zseniális volt. És persze ne felejtsük el a közösségi hálózatok ősatyjait sem, az iWiW meg a myVIP.
+
+[02:21] Ha emlezzük ezeket, látszik, hogy az információ megszerzése az egy elképesztően töredezett, lassú valami volt. Hát pontosan ezt mutatják a mintázatok. Beírtál egy kifejezést, kaptál egy listát, és utána. Egyesével rá kellett kattintani. Így van. Manuálisan át kellett nyálaznod öt-tíz weboldalt vagy fórumot, mire a fejedben egyáltalán összeállt a válasz.
+
+[02:43] A technológia konkrétan rákényszerítette a felhasználót erre az analitikus munkára. Ühüm. Ma viszont eljutottunk hát a virtuális tevéket etetésétől oda, hogy a ChatGPT, a Gemini vagy éppen a Copilot tökéletes, természetes emberi nyelven ad komplex üzleti ajánlásokat. pillanatok alatt. Pillanatok alatt, anélkül, hogy a felhasználónak akár csak egyetlen weboldalt is meg kellene nyitnia.
+
+[03:08] A fókusz a hol találom megkérdésről teljesen áthelyeződött a mi a válasz kérdésre. De várj, álljunk meg itt egy pillanatra. Persze. Mert szerintem sok cégvezető valószínűleg most pont azt gondolja, hogy jó, hát a diákok játszanak a ChatGPT-vel, meg íratják vele a leckét, de az én B2B ügyfeleim, az én komoly beszerzőim azért továbbra is a hagyományos utat járják.
+
+[03:30] Hát aha. Ugye ez egy óriási tévedés. Ez több mint tévedés. Ez, ez egy kifejezetten veszélyes üzleti vakfolt. Na mesélj! Nézzük meg a tényeket, szóval a számokat, mert a generációváltás az gyakorlatilag már megtörtént a háttérben. Hoztam az Eurostat 2025-ös legfrissebb adatait, és hát ezek egészen elképesztő képet festenek.
+
+[03:52] Az Európai Unióban a tizenhat és huszonnégy év közötti fiatalok hatvanhárom egész nyolctized százaléka használt generatív AI eszközöket az elmúlt három hónapban. Ó wow! Hatvanhárom egész nyolc? Igen. És Magyarországon a helyzet gyakorlatilag hajszálra ugyanez. Tényleg? Igen, a magyar fiatalok hatvan kettő egész kilenc tized százaléka használja rutinszerűen ezeket a rendszereket.
+
+[04:15] Bár tegyük ezt egy kicsit kontextusba. Mennyi ez mondjuk a teljes lakosságra vetítve? Hogy lásd a kontrasztot. A teljes tizenhat és hetvennégy év közötti lakosságnál az EU-ban ez az arány csak harminckettő egész hét tized százalék. Majdnem a fele. Igen, itthon pedig huszonkilenc egész hat tized százalék a teljes lakosságra nézve.
+
+[04:35] Tehát a fiatalok körében több mint kétszeres a penetráció. Ez durva. És van itt még egy nagyon fontos adat a Nemzeti Média és Hírközlési Hatóságtól, az NMHH-tól szintén idénről, 2025-ből. Mit mondanak? A tizenöt év feletti magyar internetezők huszonkettő százaléka már konkrétan napi szinten rutinszerűen használ valamilyen AI szolgáltatást.
+
+[04:57] Huszonkét százalék napi szinten? Szóval minden ötödik magyar internetező a mindennapjai részévé tette ezt az egészet. Így van. És tudod, felmerül a kérdés, hogy miért kellene, hogy ez egy negyvenéves cégvezetőt ma érdekeljen? Hát azért, mert ezek a tizenhat meg huszonnégy éves fiatalok, akiknek az AI-val való beszélgetés már teljesen alapértelmezett és természetes.
+
+[05:18] Ők a jövő. Ők lesznek a holnap vásárlói. Szó szerint a gyerekeink lesznek a következő ügyfeleink. Bizony. Pár éven belül ők ülnek majd a beszerzési osztályokon, ők lesznek a középvezetők, a döntéshozók. És ők hidd el, már biztosan nem fognak tíz különböző weboldalt megnyitogatni. Ez szűk hágban sem lesz. Hogy ajánlatokat hasonlítsanak össze, amikor hát az AI másodpercek alatt megteszi ezt helyettük.
+
+[05:40] Pontosan. De itt azért azonnal be is kell hoznunk egy e-egyensúlyozó gondolatot. Mire gondolsz? Szóval a statisztikák drámaiak, ez tény. De ez egyáltalán nem jelenti azt, hogy mondjuk a hagyományos Google-keresés az holnapra teljesen eltűnik a süllyesztőben. Hála az égnek sokan megnyugodtak most. Igen, mert a generatív keresési funkciók még magánál a Google-nél is a meglévő hagyományos keresési és minőségi rendszerekre épülnek.
+
+[06:04] Az indexált webre, ugye? Pontosan. Az indexált webre. Szóval nem arról van szó, hogy a weblapok megszűnnek létezni, hanem maga a piac alakul át. Egy teljesen új, rendkívül erős szűrőréteg épül fel a felhasználó és a cégek weboldalai közé. És érted? Pontosan ez az a szűrőréteg, ami láthatatlanná teheti az amúgy kifejezetten sikeres cégeket.
+
+[06:26] Képzeljünk el egy helyzetet, mert ez szerintem kiválóan megmutatja a probléma gyökerét. Mondjuk adott egy debreceni vállalkozás, egy speciális gépészeti cég vagy egy kivitelező. Aha, egy erős helyi szereplő. Igen, ami már mondjuk húsz éve a piacon van. Húsz év. A valós világban kiváló szakemberekkel dolgoznak, a hírnevük teljesen makulátlan, tele vannak nagyon elégedett ügyfelekkel, szóval szájról szájra terjed a jó hírük.
+
+[06:50] Ühüm. Mint klasszikus, stabil, értékteremtő hazai KKV, aminek hát komoly súlya van ott a fizikai térben. Egy igazi sikersztori. És akkor egyszer csak megjelenik egy új megrendelő, mondjuk egy külföldi befektető, vagy csak egy új cég a régióban. Aha. Ez az új megrendelő viszont már a modern eszközökhöz nyúl, és azt mondja a mesterséges intelligenciának, hogy figyelj, ajánlj nekem három megbízható helyi kivitelező partnert a debreceni térségben, akiknek van tapasztalatuk ipari létesítményekkel.
+
+[07:19] És itt jön a pofon. Igen, mi történik? A mi húsz éve kiválóan működő szuper debreceni cégünk egyáltalán nem szerepel az AI-válaszában. Miközben a valóságban fizikailag talán ők lennének a legeslegalkalmasabbak arra a feladatra. Na de várj, mert ezt az egyet sokan nem értik teljesen. Szóval ha egy cég húsz éve jelen van, van egy jó weboldaluk, a Google évek óta tudja róluk, hogy léteznek.
+
+[07:43] Igen. Akkor miért vak rájuk hirtelen az AI? Miért hagyja ki őket ebből a felsorolásból? Hát mert a nagy nyelvi modellek, az úgynevezett LLM-ek, azok teljesen máshogy működnek, mint egy hagyományos keresőmotor. Más a logikájuk. Teljesen. Egy klasszikus keresőmotort egyszerűen csak feltérképezi a weboldalad szövegét és hát ha a felhasználó beírja, hogy ipari kivitelező Debrecen, akkor a gép összeköti a kulcsszavakat és kidobja a linkedet.
+
+[08:09] Aha, ez a hagyományos módszer. Az AI viszont egyáltalán nem így gondolkodik. Ő nem linkeket akar mutatni neked, hanem… szóval értelmezni próbálja a valóságot. Szintetizál. Megérti a kontextust. Pontosan. Keresi a megerősítéseket, az úgynevezett strukturált adatokat. Ha a debreceni cégedről csakis és kizárólag a saját weboldalad állítja, hogy kiváló.
+
+[08:33] Ami azért lássuk be, elég gyakori. Nagyon gyakori, szóval ha csak te állítod magadról, de az AI nem talál rólad említéseket más független adatbázisokban, szakmai cikkekben, térképes rendszerekben vagy megbízható hírportálokon. Akkor gyanús vagy neki. Akkor az AI szemében te egyszerűen nem vagy elég stabil entitás ahhoz, hogy ő ajánljon téged. Kvázi biztonsági játékot játszik.
+
+[08:54] Értem. Inkább ajánl majd egy ötéves, de digitálisan nagyon jól dokumentált céget, mint egy húszéves, de digitálisan csendes vállalatot. Úristen, ez egészen félelmetes, főleg ha belegondolsz a konkrét üzleti következményekbe. Hiszen ha kimaradsz ebből az AI-összefoglalóból, mi is a dráma? Nem fogják tudni, hogy létezel. Így van. A cégvezető nem kap egy elutasító e-mailt a beszerzőtől.
+
+[09:16] Nem. Nem hívják fel telefonon, hogy „Ne haragudjon, tisztelt Kovács úr, de most nem önöket választottuk.” Dehogy hívják. Az üzleti lehetőség már ott a szolgáltatók összehasonlításának a legeslegelején, szóval a nulladik lépésben elvész. A cég úgy veszít el egy ügyfelet, meg mondjuk több tízmillió forintos bevételt, hogy hogy a cégvezető soha nem is fog tudni arról, hogy ez a lehetőség egyáltalán valaha létezett.
+
+[09:38] Teljesen láthatatlanul vesztik el a piacot. Láthatatlan piacvesztés ez a tökéletes kifejezés rá. Igen, és az adatok is abba az irányba mutatnak, hogy ez a jelenség már most aktívan formálja a kattintási hajlandóságot. A Pew Research Center 2025-ös kutatása ezt kiválóan meg is világítja. Mit vizsgáltak pontosan? Azt vizsgálták meg, hogy hogyan viselkednek az emberek, ha a keresési találatoknak rögtön a tetején ott van egy AI által generált kész összefoglaló válasz.
+
+[10:05] És mik lettek a számok? Mennyien kattintanak tovább? Hát kapaszkodj meg! Amikor jelen van az AI-összefoglaló, a felhasználók csupán nyolc százaléka kattint tovább a hagyományos találatokra, vagyis magukra a weboldalakra. Nyolc százalék. Az semmi Igen, és ha viszont nincs ott ez az összefoglaló, akkor a kattintási arány tizenöt százalék.
+
+[10:25] Aha. Gyakorlatilag majdnem a felére esik vissza a hagyományos weboldalakra irányuló forgalom, ha, ha az AI már rögtön ott közvetlenül megadja a választ Wow, a felére esik a weboldal forgalma. Szóval ez egy óriási érvágás lehet egy cégnek. Igen, de itt azért álljunk meg egy picit, mert nagyon fontos, hogy szakmailag teljesen korrektek legyünk. Persze mondjad.
+
+[10:45] Kifejezetten hangsúlyoznom kell, hogy ez a Pew Research vizsgálat ez amerikai adatokon alapul. Aha, szóval ne húzzuk rá egy az egyben a magyar piacra. Pontosan. Szigorúan véve ebből mi most nem vonhatunk le olyan közvetlen ok okozati következtetést, hogy úristen, holnap a magyarországi weboldalak forgalma is pontosan a felére fog zuhanni. Világos.
+
+[11:06] Ezek az adatok nem bizonyítanak semmilyen közvetlen magyarországi forgalomcsökkenést. Értem. Szóval nem akarunk itt pánikot kelteni a hazai piacon, de azért az irányvonala, merre ez megy, az egyértelmű, nem? Az teljesen egyértelmű. Amit ez a kutatás cáfolhatatlanul megmutat, az maga az emberi viselkedés globális megváltozása.
+
+[11:27] Ühüm. A kognitív kényelem győzelme, ahogy mondani szokták. Ha a felhasználó azonnal megkapja az értelmes szintetizált választ a mesterséges intelligenciától, akkor drasztikusan lecsökken a hajlandósága arra, hogy, hogy tovább kattintson a te oldaladra és ott kezdjen el kutakodni. Logikus, hiszen miért fárasztaná magát? Ez a nulla kattintásos keresések, vagyis a zero click searches korszaka.
+
+[11:50] Oké, akkor rakjuk ezt egy kicsit tisztába, jó? Ühüm. Adott a mi kis debreceni cégünk húsz év tapasztalattal, ami mondom a fizikai világban fantasztikusan jól működik. Hogyan lehetséges mégis az, hogy miközben a valóságban ekkora értékük van, addig, addig a digitális térben az AI számára meg egyszerűen láthatatlanok? Hogy is hívjuk mi ezt a szakadékot? Hát itt kell behoznunk Várhelyi Csanád szakmai definícióit, amik megadják nekünk a keretrendszert ennek a megértéséhez.
+
+[12:16] Ühüm. Ő határozta meg a digitális reputációs rés, vagyis a digital reputation gap fogalmát. Digitális reputációs rés. Így van. Ez ez mit takar pontosan a gyakorlatban? Ez ez maga az űr, a fizikai valóság és a digitális igazság között. Szóval az egyik oldalon ott van a céged valós, a fizikai világban kőkemény munkával felépített értéke.
+
+[12:40] A tapasztalat, a szakértelem. Igen, a megoldott problémák, a sok tucat elégedett ügyfél. A másik oldalon pedig ott vannak a digitálisan hozzáférhető és ami még fontosabb, az AI által függetlenül ellenőrizhető bizonyítékok. Aha. A kettő közötti szakadék, na ez az a bizonyos rés. De itt gyorsan tisztázzuk is, hogy ez ez egy fogalmi megközelítés.
+
+[13:04] Nem egy mutató. Nem. Szóval ezt ne úgy képzeld el, mint egy konkrét mérőszámot, vagy valami matematikai képletet, amit mondjuk kiszámolhatsz egy Excel táblában. Ez egy állapot. Egy státusz. Ha a valós értékeid nincsenek megfelelően a gépek számára is olvashatóan leképezve a weben, akkor ez a rés hatalmas. És hát az AI átesik rajta. Vagyis nem talál meg téged.
+
+[13:25] Tehát hiába vagy te a legjobb a városban- Nem számít. Ha ezt nem fordítod le az algoritmusok nyelvére, akkor véged. Pontosan. Erre a problémára ad egyfajta választ az úgynevezett Entity Engineering, öh, vagyis az entitásmérnökség, ugye? Így van, ez a megoldás kulcsa. És ahogy ezen gondolkodtam a felkészülés közben eszembe jutott valami.
+
+[13:47] Olyan ez az egész folyamat, mintha… Bocsánat, szóval mintha. Mintha mi? Mire gondolsz? Hát mintha a digitális térben mi is pontosan ugyanazt csinálnánk, mint mondjuk a személyes üzleti networking során a valóságban. Jó, aha, értem, mire gondolsz. Képzeld el, hogy elmész egy nagy szakmai konferenciára. Odamész a többi cégvezetőhöz, szépen bemutatkozol, átadod a névjegykártyádat.
+
+[14:11] Igen, kapcsolatot építesz. Mesélsz a referenciáidról, elmondod, kivel dolgoztál már együtt, ők meg bólogatnak, mert mondjuk ismerik a partnereidet. Gyakorlatilag te hitelesíted magadat a szakmai hálózatban. Ühüm. És nekem ez az Entity Engineering ez pontosan ilyennek tűnik, csak itt az algoritmusokkal meg a tudásgráfokkal, a mesterséges intelligenciával networkingelsz.
+
+[14:33] Szisztematikusan megmutatod nekik a független bizonyítékokat, hogy hát hitelesen igazold a létezésedet és a szakértelmedet. Hát ez egy nagyon nagyon szemléletes és teljesen pontos párhuzam. Valóban arról van szó, hogy a valós személyek, márkák, szolgáltatások és az ezek közötti kapcsolatok következetes digitális reprezentációját kell kialakítani.
+
+[14:53] Aha. Hálózatot építesz te is, csak most, hát strukturált adatokból, említésekből és digitális lábnyomokból. És ahogy a konferenciás példádban is felhoztad, a cél az sosem a manipuláció. Na de várj, ez egy technikai kérdés. Ha én cégvezetőként most felmegyek a netre és elkezdek magamról írni tíz új blogposztot a saját weboldalamon- Aha.
+
+[15:15] – hogy hát én vagyok a világ legjobb ipari kivitelezője, akkor azzal kipipáltam, megoldottam ezt a problémát? Hiszen így is növelem a digitális lábnyomomat, nem igaz? Hát egyáltalán nem. És tudod, ez a legeslegnagyobb csapda, amibe bele lehet esni. Miért? Mert több saját poszt az nem egyenlő több független bizonyítékkal. Ahogy egy konferencián sem hiszik el neked, hogy te vagy a szakma csúcsa csak azért, mert egy hangos beszélőn ezt kiabálod magadról a sarokba.
+
+[15:40] Igen, ez igaz. Az AI a konszenzust keresi. Ha a saját weboldalad állít valamit, de mondjuk az iparági kamara listája, ha a helyi üzleti címtárak, a független hírportálok vagy a partnereid weboldalai nem erősítik ezt meg, akkor a te saját állításod teljesen súlytalan marad az entitásépítés szempontjából. Elszáll a szélben.
+
+[16:01] Így van. Szóval nem egy manipulált kamu reputációt kell felépíteni, hanem a valós, már eleve létező értékeidet kell valahogy láthatóvá és ellenőrizhetővé tenni ezeken a különböző digitális csomópontokon keresztül. Világos. Röviden ez az Entity Engineering lényege. Nagyon jó. Tehát ez egy sokkal komplexebb hitelesítési folyamat, ami messze túlmutat azon, hogy a saját weboldalamat pofozgatom.
+
+[16:26] Igen, messze túl. Nézzük meg akkor egy picit ennek a gazdasági, üzleti oldalát, mert az is nagyon fontos. Ha visszatérünk a korábbi példánkhoz, mondjuk a debreceni és hajdú-bihari régió KKV szektorára, vagy hát igazából bármilyen magyar kis és középvállalkozásra. Ez valójában egy elképesztő organikus ügyfélszerzési lehetőség is lehet nekik, igaz? Hát egy hatalmas lehetőség.
+
+[16:47] Bár a hagyományos SEO az továbbra is marad a porondon és rendkívül fontos. Hiszen arra épül a generatív keresés is, ahogy mondtad. Pontosan a Google minőségi rendszereire épül az is, szóval az marad. De az AI által vezérelt ajánlás az egy vadonatúj csatorna. Egy új pálya. Igen, és persze itt sem garantálhat senki biztos helyezést.
+
+[17:09] Szóval nincs olyan, hogy jön valaki és megígéri neked, hogy figyelj, holnaptól fixen mindig téged ajánl majd a ChatGPT, és emiatt azonnal megduplázódik a bevételed. Hát persze, ez felelőtlenség is lenne. Igen, ilyen garancia egyszerűen nem létezik az algoritmusoknál. De! Az entitásod megfelelő szakszerű felépítése az esélyt ad. Bekerülsz végre abba a kalapba, ahonnan az AI válogat.
+
+[17:32] És ez a kulcs. Igen, mert ha bent vagy a kalapban, onnantól a valós szakmai értéked az már el tudja végezni a munka nehezét. Pontosan. És tudod, ahhoz, hogy ellenőrizni tudd, hogy egyáltalán benne vagy-e te ebben a bizonyos kalapban. A mai szakmai forrásanyagunk alapján, hát van három kritikus kérdés, amit minden cégvezetőnek fel kell tennie saját magának.
+
+[17:53] Mik ezek? Ha most hallgatsz minket, kérlek, tényleg gondold át ezeket a saját vállalkozásodra vetítve, jó? Szóval az első kérdés: megtalálható-e a vállalkozásom akkor is, ha a potenciális ügyfél nem ismeri a nevemet, csupán a problémáját írja le az AI-nak? Igen, ez gyakorlatilag a felfedezhetőség alapja. A második kérdés: pontosan a valóságnak megfelelően mutatja-e be az AI a tevékenységemet, ha ha mondjuk konkrétan rákérdeznek a cégemre?
+
+[18:21] Ez is nagyon fontos. És végül a harmadik, ami talán a legfontosabb az egészben. A digitális jelenlétem valóban képviseli-e azt a szakmai értéket, amelyet a valós világban évek kemény munkájával már létrehoztam? És tudod mit? Ha bármelyik kérdésre az a válasz, hogy nem. Vagy mondjuk az, hogy hát nem tudom- Akkor bajban Akkor ott bizony egy digitális reputációs rés tátong, ami, ami épp most nyeri el a potenciális ügyfeleidet.
+
+[18:51] És ha már, hát ha már ilyen mélységben tárgyaljuk ezeket a koncepciókat, mindenképp helyénvaló megemlíteni magát a források mögötti szakmai hátteret is. Persze Ezen a nagyon specifikus, úttörő területen dolgozik Várhelyi Csanád, méghozzá független AI-láthatósági szakértőként, szaktanácsadóként és Entity Engineering specialistaként.
+
+[19:11] Igen, és ha szeretnétek kicsit mélyebben megérteni ezeket a fogalmakat, vagy érintettek vagytok, akkor érdemes felkeresni a WikiAI.hu szakmai tudásplatformot, amelynek Várhelyi Csanád a felelős szerkesztője, illetve a varhelyicsanad.hu weboldalt, ahol hát rengeteg további iránymutatást találhattok a digitális láthatóság felépítéséhez. Igen, ezek az erőforrások nagyon sokat segíthetnek az első lépésekben, meg az orientációban.
+
+[19:35] De mielőtt ma lezárnánk, van egy gondolat a forrásanyagunkból, amit, hát amit mindenképpen szeretnék kiemelni neked. Mondjad, hallgatlak Mert ez adja meg igazán a végső keretet annak, amiről ma végigbeszéltünk. Ez szó szerint így hangzik: „A cél nem az, hogy a mesterséges intelligencia minden esetben minket ajánljon. A cél az, hogy amikor valóban mi jelentjük a megfelelő megoldást, ne az információ hiánya legyen az oka annak, hogy az ügyfél nem talál ránk.”
+
+[20:03] Fú, ezt ezt tényleg nem is látna jobban összefoglalni. Az információ hiánya egyszerűen nem lehet akadály, ha te vagy a legjobb a piacon. Nem, nem szabad, hogy az legyen. AI Percek. Érthető technológia, használható tudás néhány percben. Köszönjük szépen, hogy ma is velünk tartottál. Reméljük, hogy hasznos volt, és hamarosan újra találkozunk.
+
 Hogyan készül az AI Percek?
 
 A podcast témáit a wikiAI.hu szakmai érdeklődése és a vállalkozások digitális kérdései adják. A beszélgetésekhez forrásanyagokat készítünk elő, amelyekből az AI segítségével magyar nyelvű, két műsorvezetős hanganyag születik. A videós változatokhoz AI-alapú vizuális elemek és szerkesztett hang társulnak.
@@ -685,7 +853,7 @@ Az AI Percek hatodik epizódja egyszerű, körülbelül 15 perces önellenőrzé
 
 Miért hasznos a teljes szöveges átirat?
 
-Mert gyorsan visszakereshetővé és olvashatóvá teszi a beszélgetésekben elhangzott fogalmakat, példákat és megállapításokat. A cikk mind a hat epizód teljes magyar, időjelöléses átiratát tartalmazza, így a podcast szakmai tartalma szövegesen is elérhető.
+Mert gyorsan visszakereshetővé és olvashatóvá teszi a beszélgetésekben elhangzott fogalmakat, példákat és megállapításokat. A cikk mind a hét epizód magyar, időjelöléses átiratát tartalmazza, így a podcast szakmai tartalma szövegesen is elérhető.
 
 Az AI Percek innen folytatódik
 
