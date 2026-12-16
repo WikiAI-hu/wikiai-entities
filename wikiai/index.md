@@ -44,6 +44,12 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 
 [Várhelyi Csanád – teljes személyes JSON-LD gráf](people/varhelyi-csanad.jsonld) · az élő [WikiAI.hu szakmai profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) ellenőrzött HFCM JSON-LD tükre. A JSON-LD és a Markdown külön, automatikus WordPress-forrású szinkronfolyamatban frissül. A saját [magyar](https://www.varhelyicsanad.hu/) és [angol](https://www.varhelyicsanad.hu/en/) referenciaoldal önálló LLM-first szakmai információforrás.
 
+## AI Percek podcast
+
+- [Epizódok és átiratok](podcasts/ai-percek/README.md)
+- [Manifest](podcasts/ai-percek/manifest.json) · [JSON-LD](podcasts/ai-percek/knowledge-graph.jsonld)
+- [Elsődleges WordPress-forrás](https://www.wikiai.hu/ai-percek-wikiai-podcast/)
+
 ## Entitáshatár
 
 A `wikiai/` könyvtár a WikiAI.hu saját szervezetét és szolgáltatásait mutatja be. A portálon szereplő külső vállalkozások külön, az `entities/` könyvtárban találhatók.

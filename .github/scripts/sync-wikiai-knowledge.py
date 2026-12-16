@@ -86,10 +86,16 @@ def get_json(path, query):
                 if not isinstance(result, (dict, list)):
                     raise RuntimeError("Unexpected JSON root")
                 return result
-        except (HTTPError, URLError, TimeoutError, RuntimeError, json.JSONDecodeError) as exc:
+        except HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504):
+                raise RuntimeError("WordPress REST denied or unavailable: " + path + ": " + str(exc)) from exc
             error = exc
-            if attempt < 2:
-                time.sleep(attempt + 1)
+        except (URLError, TimeoutError, RuntimeError, json.JSONDecodeError) as exc:
+            error = exc
+        if attempt < 2:
+            delay = 3 * (2 ** attempt)
+            print("RETRY WordPress REST", path, type(error).__name__, f"in {delay}s", file=sys.stderr)
+            time.sleep(delay)
     raise RuntimeError("WordPress REST unavailable: " + path + ": " + str(error))
 
 

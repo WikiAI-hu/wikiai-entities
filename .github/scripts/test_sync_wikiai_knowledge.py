@@ -264,5 +264,20 @@ class KnowledgeTests(unittest.TestCase):
         self.assertEqual(mod.profile_role(record,'<div data-entity-role="external-professional-partner">'),"external_professional_partner")
 
 
+class RestRetryTests(unittest.TestCase):
+    def test_forbidden_is_not_retried(self):
+        with patch.object(mod, "urlopen", side_effect=mod.HTTPError(mod.BASE, 403, "forbidden", {}, None)) as fetch, patch.object(mod.time, "sleep") as sleep:
+            with self.assertRaisesRegex(RuntimeError, "403"):
+                mod.get_json("pages", {})
+            fetch.assert_called_once()
+            sleep.assert_not_called()
+
+    def test_transient_failure_is_bounded(self):
+        with patch.object(mod, "urlopen", side_effect=mod.HTTPError(mod.BASE, 503, "unavailable", {}, None)) as fetch, patch.object(mod.time, "sleep") as sleep:
+            with self.assertRaisesRegex(RuntimeError, "503"):
+                mod.get_json("pages", {})
+            self.assertEqual(fetch.call_count, 3)
+            self.assertEqual([x.args for x in sleep.call_args_list], [(3,), (6,)])
+
 if __name__ == "__main__":
     unittest.main()

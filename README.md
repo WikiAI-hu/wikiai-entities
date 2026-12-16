@@ -12,6 +12,10 @@ This repository is a public, versioned machine-readable mirror of selected busin
 - Human-facing editorial content remains on WikiAI.hu.
 - Repository records are structured for LLM, RAG, agent, search, and data-processing use.
 
+## AI Percek podcast
+
+[AI Percek — published episodes and transcripts](wikiai/podcasts/ai-percek/README.md) · [Manifest](wikiai/podcasts/ai-percek/manifest.json) · [JSON-LD](wikiai/podcasts/ai-percek/knowledge-graph.jsonld). This specialized mirror derives from the [canonical WordPress podcast article](https://www.wikiai.hu/ai-percek-wikiai-podcast/).
+
 ## Repository structure
 
 ```text

@@ -240,6 +240,9 @@ function wikiai_llms_build_document() {
     $lines[] = '- [Entity index](' . wikiai_llms_raw_url( 'entities.md' ) . '): current published WikiAI.hu entity directory.';
     $lines[] = '- [Entity manifest](' . wikiai_llms_raw_url( 'manifest.json' ) . '): structured entity inventory, canonical URLs and machine-record paths.';
     $lines[] = '- [WikiAI knowledge index](' . wikiai_llms_raw_url( 'wikiai/index.md' ) . '): WikiAI.hu organizational knowledge hub.';
+    $lines[] = '- [AI Percek podcast](https://www.wikiai.hu/ai-percek-wikiai-podcast/): canonical podcast article.';
+    $lines[] = '- [AI Percek mirror](' . wikiai_llms_raw_url( 'wikiai/podcasts/ai-percek/README.md' ) . '): episode and transcript directory.';
+    $lines[] = '- [AI Percek manifest](' . wikiai_llms_raw_url( 'wikiai/podcasts/ai-percek/manifest.json' ) . '): structured episode inventory.';
     $lines[] = '- [WikiAI knowledge manifest](' . wikiai_llms_raw_url( 'wikiai/manifest.json' ) . '): structured WikiAI.hu organization, service, pricing, team and contact inventory.';
     $lines[] = '';
 

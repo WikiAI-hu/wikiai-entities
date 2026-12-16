@@ -138,5 +138,26 @@ class ParseTests(unittest.TestCase):
         self.assertIn("**[00:28]**", s)
 
 
+class FetchRetryTests(unittest.TestCase):
+    def test_transient_failure_retries_but_validates_identity(self):
+        post = {"id": sync.POST_ID, "status": "publish", "slug": "ai-percek-wikiai-podcast",
+                "link": sync.CANONICAL, "content": {"rendered": "x"*10000}}
+        response = mock.MagicMock()
+        response.__enter__.return_value = response
+        response.geturl.return_value = sync.REST_BASE
+        response.status = 200
+        response.read.return_value = json.dumps(post).encode()
+        with mock.patch.object(sync.urllib.request, "urlopen", side_effect=[sync.HTTPError(sync.REST_BASE, 503, "temporary", {}, None), response]) as fetch, mock.patch.object(sync.time, "sleep") as sleep:
+            self.assertEqual(sync.fetch_public_post(), post)
+            self.assertEqual(fetch.call_count, 2)
+            sleep.assert_called_once_with(3)
+
+    def test_forbidden_stops_without_retry(self):
+        with mock.patch.object(sync.urllib.request, "urlopen", side_effect=sync.HTTPError(sync.REST_BASE, 403, "forbidden", {}, None)) as fetch, mock.patch.object(sync.time, "sleep") as sleep:
+            with self.assertRaises(sync.HTTPError):
+                sync.fetch_public_post()
+            fetch.assert_called_once()
+            sleep.assert_not_called()
+
 if __name__ == "__main__":
     unittest.main()

@@ -11,7 +11,9 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.request
+from urllib.error import HTTPError, URLError
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlencode, urlparse
@@ -71,15 +73,27 @@ def fetch_public_post() -> dict:
         "Accept": "application/json",
         "User-Agent": "WikiAI-Podcast-Mirror/1.0 (public single-post reader)",
     })
-    with urllib.request.urlopen(req, timeout=35) as response:
-        final = urlparse(response.geturl())
-        if final.scheme != "https" or final.hostname != "www.wikiai.hu":
-            raise ValueError("Unexpected redirect outside canonical WordPress host")
-        if response.status != 200:
-            raise ValueError(f"Unexpected HTTP status: {response.status}")
-        payload = response.read(4_000_001)
-        if len(payload) > 4_000_000:
-            raise ValueError("Unusually large WP response; refusing to mirror")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=35) as response:
+                final = urlparse(response.geturl())
+                if final.scheme != "https" or final.hostname != "www.wikiai.hu":
+                    raise ValueError("Unexpected redirect outside canonical WordPress host")
+                if response.status != 200:
+                    raise ValueError(f"Unexpected HTTP status: {response.status}")
+                payload = response.read(4_000_001)
+                if len(payload) > 4_000_000:
+                    raise ValueError("Unusually large WP response; refusing to mirror")
+            break
+        except HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+        delay = 3 * (2 ** attempt)
+        print(f"RETRY public podcast REST after transient failure: {delay}s", file=sys.stderr)
+        time.sleep(delay)
     data = json.loads(payload.decode("utf-8"))
     if (data.get("id") != POST_ID or data.get("status") != "publish"
             or data.get("slug") != "ai-percek-wikiai-podcast"

@@ -96,3 +96,12 @@ The first-party HFCM audit retries a parseable HTML response that temporarily om
 The earlier eight nonblocking quality warnings in three companies (Hajdúszoboszlói Ásványvíz, Porvadászok and Vargánya Étterem) were historical findings. The repository report checked on 2026-12-03 contains 17 successful business mirrors, zero errors and zero warnings. Use [the current synchronization report](../jsonld-sync-status.json) for later state; never clear warnings merely to make an audit green.
 
 The new Dr. Olajos József profile is present in the personnel Markdown manifest and its own verified HFCM mirror. At the 2026-12-03 review, the team HFCM snapshot still listed only Simon Imre as an external partner and used older personal-domain identifiers for the two internal persons. This is a source-level discrepancy, not a failed GitHub copy. Review the canonical team HFCM source before regenerating its mirror. The roster parity report surfaces this independently of source-to-mirror synchronization. Distinguish crawl/indexing outcomes in Google Search Console from machine mirror health.
+
+
+## 2026-12-16 — source diagnostics and discovery
+
+The podcast mirror is discoverable in the root and organizational indexes. The virtual short llms.txt source snippet includes the canonical podcast and mirror links; deployment and cache verification must happen on WordPress. The full-document renderer remains a separate production snippet; do not copy all transcripts into it just for discovery.
+
+WordPress REST and HTML audits remain fail-closed. HTTP 403 (authorization/WAF denial) is not retried as a transient transport failure, and no WAF bypass or crawler impersonation is used. Record timestamp, request path, status, response content type and origin/CDN log event; a server administrator must diagnose recurring 403s or 200 responses with absent head graphs. Preserve the last verified mirror on failed reads.
+
+The first-party team audit reports missing published expert records and unresolved legacy identifiers. Fix those in the verified live HFCM source, not generated mirrors. The active personal-domain Person ID is not a retired domain; the specific historical Viktória founder URL is a legacy alias.
