@@ -45,6 +45,27 @@ class FullDocumentTests(unittest.TestCase):
         self.assertTrue(any("Unclosed source" in issue for issue in issues))
         self.assertTrue(any("Retired person" in issue for issue in issues))
 
+    def test_exact_payload_parity(self):
+        expected = {"wikiai/people/current.md": "# Published person\n\nVerified profile.\n",
+                    "manifest.json": '{ "entities": [] }'}
+        self.assertEqual(full_document_issues(self.full(self.md, self.js), self.paths, expected), [])
+
+    def test_valid_but_stale_content_is_reported(self):
+        expected = {"wikiai/people/current.md": "# Updated profile",
+                    "manifest.json": '{"entities":[{"name":"new"}]}'}
+        issues = full_document_issues(self.full(self.md, self.js), self.paths, expected)
+        self.assertEqual(sum("Source snapshot mismatch" in x for x in issues), 2)
+
+    def test_invalid_nonstandard_json_and_duplicate_keys(self):
+        for bad in ['{"entities":NaN}', '{"entities":[],"entities":[]}']:
+            with self.subTest(bad=bad):
+                issues = full_document_issues(self.full(self.md, block("manifest.json", bad, True)), self.paths)
+                self.assertTrue(any("Invalid structured source" in issue for issue in issues))
+
+    def test_inventory_must_be_complete(self):
+        with self.assertRaisesRegex(ValueError, "inventory"):
+            full_document_issues(self.full(self.md, self.js), self.paths, {"manifest.json":"{}"})
+
 
 if __name__ == "__main__":
     unittest.main()

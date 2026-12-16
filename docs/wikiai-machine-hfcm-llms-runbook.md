@@ -105,3 +105,15 @@ The podcast mirror is discoverable in the root and organizational indexes. The v
 WordPress REST and HTML audits remain fail-closed. HTTP 403 (authorization/WAF denial) is not retried as a transient transport failure, and no WAF bypass or crawler impersonation is used. Record timestamp, request path, status, response content type and origin/CDN log event; a server administrator must diagnose recurring 403s or 200 responses with absent head graphs. Preserve the last verified mirror on failed reads.
 
 The first-party team audit reports missing published expert records and unresolved legacy identifiers. Fix those in the verified live HFCM source, not generated mirrors. The active personal-domain Person ID is not a retired domain; the specific historical Viktória founder URL is a legacy alias.
+
+
+### Full-context payload parity (2026-12-16)
+
+The live machine-chain audit now compares every required embedded payload with
+the source file in the exact workflow checkout. Markdown is normalized only for
+line endings and outer whitespace; JSON and JSON-LD are parsed without duplicate
+keys or nonstandard constants, then serialized with sorted object keys.
+SHA-256 fingerprints detect valid-but-stale payloads. A mismatch is an explicit
+snapshot-parity failure and can mean WordPress or GitHub cache lag or a concurrent
+main update; it does not by itself prove data corruption. Recheck once the source
+and aggregate cache converge. Do not edit the generated mirrors to make the check pass.

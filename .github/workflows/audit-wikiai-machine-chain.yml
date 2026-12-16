@@ -118,10 +118,15 @@ jobs:
               verify("text/plain" in full_headers.get("Content-Type","").lower(),
                      "Virtual llms-full.txt is plain text")
               verify(BASE + "/llms.txt" in full, "Full machine context links back to short index")
-              issues = full_document_issues(full, full_paths)
+              # Compare exact checked-out Markdown and canonicalized JSON payloads,
+              # not just path markers. A cache or concurrent main update is reported
+              # as version lag, never interpreted as proven source corruption.
+              source_payloads = {path: Path(path).read_text(encoding="utf-8")
+                                 for path in sorted(full_paths)}
+              issues = full_document_issues(full, full_paths, source_payloads)
               for issue in issues:
                   verify(False, "llms-full.txt: " + issue)
-              verify(not issues, f"Full machine context has all {len(full_paths)} required source blocks")
+              verify(not issues, f"Full machine context matches all {len(full_paths)} required source payloads")
               if "Fatal error:" in full:
                   verify(False, "PHP fatal error must not appear in llms-full.txt")
           except Exception as exc:
