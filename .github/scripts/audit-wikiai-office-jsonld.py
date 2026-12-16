@@ -34,6 +34,10 @@ DIRECTORIES = {
 }
 FOUNDER = "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
 LEGACY_FOUNDER = "https://www.varhelyicsanad.hu/varhelyi-viktoria.html#person"
+# The restored personal-domain Person is valid only for this exact individual.
+# It is not a general exemption for former identifiers or other profiles.
+EDITOR_PROFILE = BASE + "/szakertok/varhelyi-csanad/"
+EDITOR_ENTITY_HOME = "https://www.varhelyicsanad.hu/#person"
 
 
 class MissingExpectedGraph(ValueError):
@@ -304,17 +308,42 @@ def roster_issues(team, manifest):
         wanted_role = "external" if role == "external_professional_partner" else "internal"
         if actual_role != wanted_role or person.get("name") != entry.get("name"):
             issues.append("Team role or person name differs from manifest: " + url)
-        if identity != url + "#person":
+        active_entity_home = (
+            url == EDITOR_PROFILE
+            and entry.get("name") == person.get("name") == "Várhelyi Csanád"
+            and role == "responsible_editor"
+            and wanted_role == actual_role == "internal"
+            and identity == EDITOR_ENTITY_HOME
+            and person.get("url") == "https://www.varhelyicsanad.hu/"
+        )
+        if identity == LEGACY_FOUNDER:
+            issues.append("Team Person uses retired founder identifier: " + identity)
+        elif identity != url + "#person" and not active_entity_home:
             issues.append("Team Person uses noncanonical WikiAI identifier: " + identity)
     for url in sorted(set(observed) - set(expected)):
         issues.append("Team-listed profile not in published staff/partner manifest: " + url)
     return issues
 
 
+def missing_profile_mirrors(manifest, root):
+    """Report published profiles not yet covered by a validated JSON-LD mirror."""
+    issues = []
+    for entry in manifest.get("people", []):
+        url = entry.get("canonical_url", "")
+        path = urlsplit(url).path
+        if not url.startswith(BASE + "/szakertok/") or not path.endswith("/"):
+            issues.append("Unexpected published profile URL: " + url)
+            continue
+        target = MIRRORS.get(path)
+        if target is None or not (root / target).is_file():
+            issues.append("Published profile has no managed JSON-LD mirror: " + url)
+    return issues
+
+
 def report_roster(root=Path("."), strict=False):
     team = json.loads((root / "wikiai/team.jsonld").read_text(encoding="utf-8"))
     manifest = json.loads((root / "wikiai/manifest.json").read_text(encoding="utf-8"))
-    issues = roster_issues(team, manifest)
+    issues = roster_issues(team, manifest) + missing_profile_mirrors(manifest, root)
     if issues:
         print("SOURCE_ROSTER_MISMATCH:", len(issues), "findings; review the canonical HFCM source.")
         for issue in issues:

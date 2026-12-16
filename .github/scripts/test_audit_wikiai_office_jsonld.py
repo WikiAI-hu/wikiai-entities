@@ -157,6 +157,37 @@ class OfficialMirrorTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "identity mismatch"):
                 mod.validate_directory_or_profile(path)
 
+    def test_active_editor_entity_home_is_not_a_legacy_id(self):
+        base = mod.BASE + "/szakertok/"
+        profile = mod.EDITOR_PROFILE
+        person = {"@type": "Person", "@id": mod.EDITOR_ENTITY_HOME,
+                  "name": "Várhelyi Csanád", "url": "https://www.varhelyicsanad.hu/",
+                  "mainEntityOfPage": {"@id": profile + "#webpage"}}
+        graph = {"@graph": [
+            {"@type": "ProfilePage", "@id": profile + "#webpage", "url": profile},
+            {"@type": "ItemList", "@id": base + "#internal-team-list", "numberOfItems": 1,
+             "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@id": person["@id"]}}]},
+            {"@type": "ItemList", "@id": base + "#external-partner-list", "numberOfItems": 0,
+             "itemListElement": []}, person]}
+        manifest = {"people": [{"name": "Várhelyi Csanád", "canonical_url": profile,
+                                "relationship_to_wikiai": "responsible_editor"}]}
+        self.assertEqual(mod.roster_issues(graph, manifest), [])
+        person["url"] = "https://www.example.org/"
+        self.assertTrue(any("noncanonical" in x for x in mod.roster_issues(graph, manifest)))
+
+    def test_profile_enrollment_coverage(self):
+        known = "/szakertok/simon-imre/"
+        missing = "/szakertok/varhelyi-viktoria/"
+        manifest = {"people": [{"canonical_url":mod.BASE + known},
+                                {"canonical_url":mod.BASE + missing}]}
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            target = root / mod.MIRRORS[known]
+            target.parent.mkdir(parents=True)
+            target.write_text("{}")
+            self.assertEqual(mod.missing_profile_mirrors(manifest, root),
+                             ["Published profile has no managed JSON-LD mirror: " + mod.BASE + missing])
+
 
 if __name__ == "__main__":
     unittest.main()

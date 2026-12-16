@@ -117,3 +117,16 @@ SHA-256 fingerprints detect valid-but-stale payloads. A mismatch is an explicit
 snapshot-parity failure and can mean WordPress or GitHub cache lag or a concurrent
 main update; it does not by itself prove data corruption. Recheck once the source
 and aggregate cache converge. Do not edit the generated mirrors to make the check pass.
+
+### Profile roster coverage and active editor identity
+
+The team directory can reference the active Várhelyi Csanád Entity Home
+(`https://www.varhelyicsanad.hu/#person`) when the verified name, editor role,
+personal URL and WikiAI profile match. This narrow exception avoids treating the
+valid active domain as a retired identifier. It is not a general exemption.
+On 2026-12-16 the legacy Viktória HTML URL returned a 404 page in a normal
+browser, and the live team graph exposed three Person nodes while its visible
+directory linked to four published profiles. Viktória's own profile still used the
+legacy identifier. The roster audit additionally reports any published profile
+with no managed JSON-LD mirror. The source must be corrected and validated before
+enrolling the missing mirror; do not generate or edit an inferred graph.
