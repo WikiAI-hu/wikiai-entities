@@ -13,7 +13,7 @@ entity_id: "https://www.debrecentakaritas.hu/#business"
 publisher: "WikiAI.hu"
 publisher_url: "https://www.wikiai.hu/"
 wordpress_post_id: 2405
-last_updated: "2026-12-20T12:52:14+01:00"
+last_updated: "2026-12-20T12:52:22+01:00"
 location:
   country: "HU"
 machine_attributes:
