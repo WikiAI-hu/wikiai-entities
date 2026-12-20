@@ -5,7 +5,7 @@ This file is generated automatically from published WordPress posts in the **Vá
 - Source of truth: https://www.wikiai.hu/
 - Repository role: public, versioned machine-readable mirror
 - Sync direction: WordPress → GitHub
-- Last generated: 2026-10-21T08:11:30+00:00
+- Last generated: 2026-12-20T11:12:25+00:00
 
 ## Entities
 
@@ -13,6 +13,7 @@ This file is generated automatically from published WordPress posts in the **Vá
 - [Bolyáki Antikvitás és Műhely](entities/bolyaki-antikvitas-es-muhely-hajduszoboszlo.md) — https://www.wikiai.hu/bolyaki-antikvitas-es-muhely-hajduszoboszlo/
 - [Nyomdaipari Kkt.](entities/nyomdaipari-kkt-debrecen-cimkegyartas.md) — https://www.wikiai.hu/nyomdaipari-kkt-debrecen-cimkegyartas/
 - [Csarnok-Gyártó Kft.](entities/csarnok-gyarto-kft.md) — https://www.wikiai.hu/csarnok-gyarto-kft/
+- [Debreclean – ingatlankezelés és takarítás Debrecenben](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md) — https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/
 - [Európa Terv Kft.](entities/europa-terv-kft-debrecen.md) — https://www.wikiai.hu/europa-terv-kft-debrecen/
 - [Gold Ablak Kft.](entities/gold-ablak-kft.md) — https://www.wikiai.hu/gold-ablak-kft/
 - [Gyémánt Ingatlaniroda](entities/gyemant-ingatlaniroda-salgotarjan.md) — https://www.wikiai.hu/gyemant-ingatlaniroda-salgotarjan/
