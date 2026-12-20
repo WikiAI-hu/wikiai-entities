@@ -6,6 +6,9 @@
     },
     "source_of_truth": "https://www.wikiai.hu/",
     "sync_direction": "wordpress-to-github",
+    "publication_mode": "manual",
+    "publication_policy_effective": "2026-12-20",
+    "last_manual_publication_at": "2026-12-20T12:06:16.792Z",
     "language_default": "hu-HU",
     "last_updated": "2026-12-20T11:52:25Z",
     "generator": "WikiAI GitHub Entity Sync 0.1.2",
@@ -80,6 +83,8 @@
             "status": "published",
             "canonical_url": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/",
             "machine_record": "entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md",
+            "jsonld_record": "entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld",
+            "jsonld_source_verified_on": "2026-12-20",
             "wordpress_post_id": 2405,
             "country": "HU"
         },

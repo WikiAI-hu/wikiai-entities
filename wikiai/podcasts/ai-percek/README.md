@@ -13,9 +13,9 @@ Az **AI Percek** a wikiAI.hu rövid, közérthető, magyar nyelvű szakmai podca
 - **Apple Podcasts:** [AI Percek](https://podcasts.apple.com/podcast/id6834785544)
 - **Ember számára hiteles forrás:** https://www.wikiai.hu/ai-percek-wikiai-podcast/
 
-## Automatikusan előállított fájlok
+## Publikált gépi fájlok
 
-Az első sikeres futás után a következő fájlok készülnek:
+2026. december 20-tól ezeket a fájlokat kézi, forrásellenőrzött publikációval tartjuk karban:
 
 | Fájl | Rendeltetés |
 |---|---|
@@ -32,11 +32,11 @@ A gépi adatok **nem** jelentenek hivatalos Google- vagy AI-rangsorolási jóvá
 
 1. A szerkesztő előbb **a WordPress #1946-es AI Percek cikkébe** teszi be az új részt, annak YouTube-videóját és teljes `<details id="atirat-XX">` átiratát.
 2. A `<h3 id="epizod-XX">` cím és a `<details id="atirat-XX">` azonosító ugyanazt a kétjegyű epizódsorszámot tartalmazza.
-3. A [külön GitHub Actions feladat](../../../.github/workflows/sync-ai-percek.yml) körülbelül háromóránként, illetve kézi indításkor elolvassa **csak** a nyilvános WordPress REST API `/wp-json/wp/v2/posts/1946` válaszát.
-4. A kód ellenőrzi a cikkazonosítót, a közzétett állapotot, a kanonikus URL-t, az egymást követő epizódszámokat, az egyértelmű YouTube-videókat és az átiratok épségét.
-5. Sikeres ellenőrzés után **csak** a `wikiai/podcasts/ai-percek/` mappa változó fájljait írja be a repóba. Változatlan tartalom nem generál új commitot.
+3. A szerkesztő kézzel ellenőrzi a nyilvános WordPress REST API `/wp-json/wp/v2/posts/1946` válaszát és a közzétett kanonikus oldalt.
+4. Ellenőrzi a cikkazonosítót, a közzétett állapotot, a kanonikus URL-t, az egymást követő epizódszámokat, az egyértelmű YouTube-videókat és az átiratok épségét.
+5. Sikeres ellenőrzés után **csak** a `wikiai/podcasts/ai-percek/` mappa érintett fájljait frissíti egy áttekintett GitHub-commitban, az epizódmanifest és a JSON-LD egyezőségét is ellenőrizve. Változatlan tartalomhoz nem készül új commit.
 
-**Műveletileg fontos:** ha csak a YouTube-ra vagy Spotify-ra töltesz fel új epizódot, de a WordPress-bejegyzésben még nincs róla teljes adatlap és időjelöléses átirat, a szinkron **nem** talál ki vagy publikál helyette új részt. Ilyenkor előbb frissíteni kell a WordPress-cikket.
+**Műveletileg fontos:** ha csak a YouTube-ra vagy Spotify-ra töltesz fel új epizódot, de a WordPress-bejegyzésben még nincs róla teljes adatlap és időjelöléses átirat, a szerkesztő **nem** talál ki vagy publikál helyette új részt. Ilyenkor előbb frissíteni kell a WordPress-cikket.
 
 ## Biztonsági korlátok
 
@@ -46,6 +46,6 @@ A gépi adatok **nem** jelentenek hivatalos Google- vagy AI-rangsorolási jóvá
 - Nem találunk ki megjelenési dátumot, lejátszási számot, értékelést, szerzői szerepet, AI-ajánlási garanciát vagy nem publikált műszaki know-how-t.
 - Az `entities/`, `wikiai/people/`, `wikiai/manifest.json` és a meglévő HFCM JSON-LD szinkronizáló fájlok változatlanok.
 
-**Manuális indítás:** GitHub → Actions → **Mirror AI Percek single WordPress article** → **Run workflow**.
+**Kézi publikációs mód (2026-12-20):** a [korábbi GitHub Actions feladat](../../../.github/workflows/sync-ai-percek.yml) le van tiltva; az ütemezett és gombnyomásra indított szinkron helyett a szerkesztő ellenőrzött fájlokat commitol. Lásd a [közös kézi publikációs útmutatót](../../../docs/jsonld-sync-system.md).
 
 **Technikai forrás:** `.github/scripts/sync-ai-percek.py` · **tesztek:** `.github/scripts/test_sync_ai_percek.py`.

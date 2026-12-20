@@ -1,69 +1,46 @@
-# WikiAI.hu – automatic HFCM JSON-LD mirror (v2)
+# WikiAI.hu — manual source-first publication runbook
 
-**Source of truth:** publicly rendered Schema.org JSON-LD in the live WordPress business profile's HEAD, configured through HFCM. GitHub is a mirror, not a separate authority.
+**Effective: 2026-12-20.** The previous automated HFCM JSON-LD mirror (v2) has been retired from scheduled publication. WordPress/WikiAI.hu is the primary source of truth; GitHub is a secondary, versioned snapshot. Do not enable a writing workflow for normal updates.
 
-**Scope:** all published business profiles in **manifest.json**, including new profiles. The WikiAI.hu first-party publisher profile at /wikiai-hu/ is excluded because it follows a separate publisher schema.
+## Current publication scope
 
-## Components
+- Business profiles in the published WordPress Vállalkozások category: `entities/SLUG.md`, `entities/SLUG.jsonld`, `manifest.json`, `entities.md`.
+- WikiAI.hu first-party publisher profile (/wikiai-hu/) is excluded from the external-business JSON-LD registry; see `wikiai/wikiai-hu.jsonld` and the [organizational runbook](wikiai-knowledge-mirror.md).
+- Organizational pages, team and individual expert profiles: `wikiai/`.
+- AI Percek episodes and transcripts: [podcast publication guide](../wikiai/podcasts/ai-percek/README.md).
 
-- **.github/scripts/sync-deep-jsonld.py** – validation and one-way synchronization
-- **.github/scripts/test_sync_deep_jsonld.py** – automated regression tests
-- **.github/workflows/sync-deep-jsonld.yml** – recurring runner
-- **manifest.json** – published company inventory from WordPress
-- **entities/SLUG.md** – existing Markdown mirror published by the WordPress plugin
-- **entities/SLUG.jsonld** – exact deep graph mirrored from live HFCM HTML
-- **jsonld-sync-manifest.json** – tracked mirror checksums and migration history
-- **jsonld-sync-status.json** – per-company health report and warnings
+The WordPress WikiAI GitHub Entity Sync plugin is inactive. The writing workflows `sync-deep-jsonld.yml`, `audit-official-jsonld.yml`, `sync-wikiai-knowledge.yml` and `sync-ai-percek.yml` are manually disabled. Their YAML, validation scripts, historical runs and commit history are retained. The former hourly and push-triggered schedules no longer publish content. Read-only discovery, machine-chain, lint and security audits may remain enabled.
 
-## Scheduling
+## Manual update checklist
 
-- Every hour, at approximately minute 17.
-- Immediately following main-branch pushes updating the WordPress manifest, company Markdown files, sync script, tests, or workflow.
-- On demand: GitHub → Actions → Mirror all WikiAI business HFCM JSON-LD → Run workflow.
+1. Edit/publish the canonical WordPress page and its scoped HFCM data first. Verify the published HTTPS canonical URL, status and rendered HEAD, not just the admin editor.
+2. Select the affected published record(s). Update Markdown from the actual public source; keep stable WordPress post IDs, canonical URLs, roles, explicit boundaries and verified provenance. Do not publish drafts or private information.
+3. For JSON-LD, parse the relevant public HFCM scripts, check their contexts, Article/business or Person/organization relationships, unique node IDs, references, graph depth and publisher identity. When a page uses separate compatible @graph blocks, a single JSON-LD snapshot may combine them only if every source node is preserved and IDs do not conflict. Do not normalize away valid legacy identifiers or invent data. External @id references can be intentional.
+4. Compare the candidate with the previous snapshot and the live source. Keep all source nodes, verify the expected changes, and use an appropriate Rich Results Test or Schema.org validator when needed. A syntactically valid graph is not proof of Google eligibility or ranking.
+5. Update only the affected files and indexes. For a business JSON-LD record, update its exact UTF-8 byte SHA-256, canonical source URL, graph node count and verification date in `jsonld-sync-manifest.json`; this registry is read by the virtual llms.txt machine discovery layer. Record the manual publication mode and source script IDs where available. Do not add a checksum until the candidate has been verified against the source. Keep the existing Markdown-based inventory structure and stable paths.
+6. Review a diff, validate JSON syntax and source-node parity, then publish the coherent changes together in a non-destructive commit. Re-read the committed files from GitHub and verify the checksums; confirm canonical links and public machine discovery after caches converge. Use Google Search Console for the canonical WikiAI URL when appropriate, not the GitHub copy.
+7. For an unavailable source, a conflicting identity, inexplicable graph shrinkage, incomplete source or unexpected changed hash: stop and retain the last verified snapshot. Flag withdrawn records for review, not silent deletion.
 
-**HFCM-only edits do not dispatch an immediate webhook:** they are detected on the next hourly check or manual run. No WordPress credentials are needed to read public website content. GitHub Actions writes with its scoped repository token.
+## Inventory, checksums and historical reports
 
-## Publishing a new company
+- `manifest.json` is the published entity inventory; `publication_mode: manual` explicitly describes the current policy. Its previous `generator` and `last_updated` describe the last automated source inventory, not current freshness. `last_manual_publication_at` records the subsequent editorial publication.
+- `jsonld-sync-manifest.json` is the verified JSON-LD registry; despite its historical filename, it is maintained manually from the effective date. Older entries retain their original hashes and verification dates until actually reverified and republished.
+- `jsonld-sync-status.json`, `wikiai/knowledge-sync-status.json` and other previous automation reports are historical last-successful-run evidence, not current coverage or freshness guarantees. Do not rewrite these reports to fabricate a new successful job.
+- WordPress-side HFCM/LLM Markdown/machine HTML generation and virtual llms.txt discovery are separate from GitHub writing; preserve these services. See [production machine layer](wikiai-machine-hfcm-llms-runbook.md).
+- The old validators and their test suites may be consulted or used offline against a read-only candidate; do not activate their writing workflows.
 
-1. Publish a post in the **Vállalkozások** WordPress category using its stable canonical HTTPS URL.
-2. Allow WikiAI GitHub Entity Sync to create the company Markdown file and add it to **manifest.json**.
-3. Activate one company-specific HFCM deep JSON-LD script in the WordPress HEAD, restricted to that post.
-4. The automatic job reads the **rendered public WordPress page**, validates the deep graph and creates or updates the JSON-LD mirror.
-5. Check **jsonld-sync-status.json**: the company should have status **ok**. Review its warnings if any.
-6. Submit the **canonical WikiAI.hu WordPress URL**, not GitHub mirror URLs, to Google Search Console when appropriate.
+## Identity rules
 
-Do not invent CID, KGMID, Place IDs, third-party authority, prices, ratings or certifications to pass checks.
+Keep source-defined canonical identities and valid compact JSON-LD prefixes. Older profiles may legitimately use own-domain IDs, WikiAI business IDs or restaurant IDs. Preserve the actual relationships: a legacy Article without a WebPage is acceptable only if the matching canonical mainEntityOfPage and its uniquely named business can be verified. Resolve real identity changes at the canonical source, not by global replacement of URLs in the repository. Never invent Google CID, KGMID, Place IDs, ratings, certifications, prices, authority or third-party evidence.
 
-## Old profiles and compatible identity formats
+The active personal domain is not retired. Preserve the stable WikiAI Person identifier and documented identity links to the active personal-domain Person. See [historical migration and current identity policy](retired-domain-migration.md). Maintain first-party expert and organizational boundaries and independently check roster completeness.
 
-Legacy graphs may use own-domain IDs, on-site business IDs, restaurant IDs, or short JSON-LD prefixes explicitly defined in their context. The validator follows actual Article → business relationships, expanding declared prefixes rather than assuming the Porvadászok schema is universal.
+## Manual publication — 2026-12-20: Debreclean
 
-A historical Article without a WebPage may be accepted only when it has the matching canonical mainEntityOfPage URL and its about field uniquely points to a named business. A one-time historic identity-ID change requires the **same business name**, a complete valid source graph, and no existing managed-state conflict.
+[Canonical live profile](https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/) (WordPress #2405) · [Markdown](../entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md) · [JSON-LD](../entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld)
 
-Existing mirrors are enrolled after checking the current live graph. Earlier versions remain in GitHub history. For managed files, unexpected edits or major content shrinkage fail closed.
+The published HEAD contained two source scripts: `wikiai-debreclean-rich-results` (2 nodes) and `wikiai-debreclean-entity-graph` (50 nodes). Both shared the Schema.org context. The new JSON-LD snapshot merges their @graph arrays without changing any source node, preserving 52 unique @id values, Article, BreadcrumbList, the Debreclean LocalBusiness and all 12 Service nodes. The source business ID is `https://www.debrecentakaritas.hu/#business`. The current registry records the exact SHA-256 and manual provenance. This is a source-copy verification, not a new Google validation result.
 
-## Safety and reporting
+## Historical configuration (retired)
 
-The script can prepare successful company updates and a per-company audit report in its local worktree. The GitHub Actions workflow fails closed if any company cannot be mirrored: it does not push a partial set of updates or a failed status report to main. The job summary and Actions logs are the evidence for a failed run; the repository report represents the last successfully published run. Problems never delete or overwrite an existing validated mirror.
-
-Checks: correct HTTPS canonical host, successful HTTP response, public rendered HEAD, valid JSON-LD, exactly one matching deep graph, consistency between Article and business entity, WikiAI publisher, unique node IDs, minimum graph depth, and checksum guard.
-
-- [Actions run history](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/sync-deep-jsonld.yml)
-- [Current per-company report](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-status.json)
-- [Tracked mirror state](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-manifest.json)
-
-Warnings can identify missing DigitalDocument mirror references, older editorial author/editor roles, legacy entity IDs, or problematic Article relationships. **Fix warnings at the WordPress/HFCM source**, not by making a disconnected GitHub-only edit.
-
-If a previously published company disappears from the manifest, the mirror is flagged for review, not silently deleted. The first-party WikiAI.hu publisher profile remains outside business-profile synchronization.
-
-## Initial deployment
-
-2026-10-17: all **17 published external business profiles** reached a mirrored state with **0 blocking synchronization errors**. Non-blocking source-quality warnings are shown independently in the audit report.
-
-## Historical personal-domain identity transition (2026-10-23)
-
-**Current scope (2026-11-25 onward):** the personal domain is active again. Preserve the stable WikiAI Person identifier and documented identity links to the personal-domain Person. Historical legacy-reference warnings are not evidence that the restored website is retired or represents another person. Resolve actual mismatches at the source, not through global URL rewriting.
-
-The preferred editor identity is `https://www.wikiai.hu/szakertok/varhelyi-csanad/#person`, replacing historical `https://www.varhelyicsanad.hu/#person`. The validator treats the old form as a **deprecated source warning**, not as a different person; it never silently rewrites authoritative WordPress/HFCM JSON-LD. Update active HFCM source graphs to use the current Person ID, then let the hourly audited mirror synchronize. For any graph with a compact `vc:person` reference, update both the prefix mapping and the actual source identifier, preserving Schema.org graph identity consistency.
-
-Do not directly patch checksum-managed `entities/*.jsonld` snapshots to hide source-level inconsistencies. The unchanged legacy URLs remaining in these mirrors represent WordPress-originated data awaiting an upstream update.
+The original automation consisted of `.github/scripts/sync-deep-jsonld.py`, its regression tests, `.github/workflows/sync-deep-jsonld.yml`, hourly checks and manifest-triggered updates. On 2026-10-17, 17 published external businesses were mirrored with zero blocking synchronization errors. The last successful automatic run remains separately recorded and its [Actions history](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/sync-deep-jsonld.yml) remains available. The earlier runbook and all past versions remain in Git history. Do not treat historical instructions, warnings or dates as live operational state.

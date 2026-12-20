@@ -1,4 +1,6 @@
-# WikiAI.hu - dynamic organizational knowledge mirror
+# WikiAI.hu — manual organizational knowledge mirror
+
+**Current policy since 2026-12-20:** [manual source-first publication](jsonld-sync-system.md). Both the organizational knowledge and first-party JSON-LD writing workflows are disabled. Earlier automation below is described only as historical implementation.
 
 **Source of truth:** published WordPress pages at https://www.wikiai.hu/.
 **GitHub:** secondary public Markdown and knowledge indexes.
@@ -7,7 +9,7 @@
 
 The older WordPress plugin **WikiAI GitHub Knowledge Sync 0.1.3** had an obsolete fixed staff mapping: former WordPress page #145 remained in its admin list and generated knowledge manifest after the page no longer existed. It did not dynamically add the published Simon Imre profile (#1334) to its person list.
 
-The replacement GitHub Actions job reads the public WordPress REST list of **published pages** and derives its roster from actual published /szakertok/SLUG/ person pages. Person IDs are not hardcoded as a permanent allow-list. New profiles appear when published; unpublished or deleted profiles disappear from index and manifest. It never invents nonpublic people.
+The former replacement GitHub Actions job read the public WordPress REST list of **published pages** and derived its roster from actual published /szakertok/SLUG/ person pages. For manual publication, review that same published roster; add new profiles and review withdrawn profiles in the index/manifest without silently deleting existing snapshots. Never invent nonpublic people.
 
 ## Mirrored content
 
@@ -19,32 +21,28 @@ Core organizational Markdown (5 published pages):
 - wikiai/team.md - WordPress #22
 - wikiai/contact.md - WordPress #23
 
-Dynamic people:
+Published people (manual review):
 
 - wikiai/people/SLUG.md for each published expert profile at /szakertok/SLUG/
-- wikiai/manifest.json - dynamically derived published pages/person list
-- wikiai/index.md - dynamically derived staff/partner links
-- wikiai/knowledge-sync-state.json - tracked SHA-256 checksums
-- wikiai/knowledge-sync-status.json - audit and orphan report
+- wikiai/manifest.json - manually reviewed published pages/person list
+- wikiai/index.md - manually maintained staff/partner links
+- wikiai/knowledge-sync-state.json - legacy tracked SHA-256 checksums from prior automation
+- wikiai/knowledge-sync-status.json - historical automation audit and orphan report
 
-Existing Markdown stays byte-for-byte if its WordPress modified timestamp is unchanged. Updated pages are converted from current rendered WordPress HTML, using a pinned HTML-to-Markdown library. Git history retains older versions. Out-of-band changes to an enrolled managed mirror force a fresh, validated WordPress read and regeneration. If the source cannot be validated, the existing mirror is not overwritten or re-enrolled.
+For manual publication, retain unchanged Markdown byte-for-byte. Convert only changed public rendered WordPress content, preserve source roles and identifiers, and review the diff. Git history retains earlier versions. An unexpected hash or identity change requires a fresh verified source read; if validation fails, keep the existing mirror.
 
-## Scheduling
+## Publication schedule
 
-- Every hour at approximately minute 15 (GitHub Actions timing may be delayed).
-- On pushes to main affecting the script, workflow, knowledge manifest/index, or person Markdown.
-- Manually via Actions -> Mirror WikiAI organizational knowledge from WordPress -> Run workflow.
-
-No WordPress-to-GitHub write token is stored in this job. GitHub Actions uses the scoped repository token.
+There is no automatic publishing schedule. The former hourly, push-triggered and manually dispatched writing workflow is disabled. Publish only source-checked changes initiated by the editor together with the affected manifest/index. The former GitHub job used a scoped repository token and did not store WordPress write credentials.
 
 ## Separation and safety
 
-- **Do not deactivate WikiAI GitHub Entity Sync**: it publishes the separate business Markdown records in entities/ and maintains the root business manifest used by JSON-LD automation.
+- **WikiAI GitHub Entity Sync is now inactive**; the separate business Markdown, JSON-LD and root inventory are maintained manually.
 - **WikiAI GitHub Knowledge Sync is a different plugin.** Its WordPress-side HTML/Markdown link discovery and root-manifest repair are not recreated by the GitHub-only job. Evaluate these features before deactivation.
-- The new job never modifies the business entities/ folder.
-- It does **not** overwrite wikiai/team.jsonld, wikiai/wikiai-hu.jsonld, or wikiai/people/*.jsonld. The separate first-party HFCM audit and mirror workflow manages its enrolled JSON-LD files.
-- Missing core WordPress pages and incomplete REST inventories cause an error rather than incomplete publication.
-- Unpublished/deleted people are removed from index/manifest; orphan Markdown is flagged instead of being deleted silently.
+- Keep organizational updates separate from the business entities/ folder.
+- First-party JSON-LD files are reviewed independently against their live HFCM sources; do not replace them with Markdown-derived inferred graphs.
+- Missing core WordPress pages and incomplete REST inventories block an incomplete publication.
+- Review unpublished/deleted people before changing index/manifest; flag orphan Markdown rather than deleting it silently.
 
 ## Verified migration (2026-10-17)
 
@@ -54,7 +52,7 @@ The legacy plugin was **not** deactivated by the repository migration; this runb
 
 ## Pre-publication validation
 
-The shared `.github/scripts/validate-wikiai-knowledge.py` guard verifies all five core page mappings, unique WordPress IDs and Markdown paths, canonical URL and source ID parity, expert-role and index consistency, and the published phone priority. It runs after the first sync and after each retry from a new main-branch head; failed checks prevent a push. Unknown profile roles default to `professional_profile` unless the published source explicitly documents a partnership. This does not change the existing verified staff or partner identities.
+The shared `.github/scripts/validate-wikiai-knowledge.py` guard verifies all five core page mappings, unique WordPress IDs and Markdown paths, canonical URL and source ID parity, expert-role and index consistency, and the published phone priority. Use those same source-parity checks before a manual commit; the former job ran them before its push. Unknown profile roles default to `professional_profile` unless the published source explicitly documents a partnership. This does not change the existing verified staff or partner identities.
 
 ## Current expert mirror enrollment (2026-12-03)
 
@@ -64,14 +62,14 @@ Dr. Olajos József (#2388) is now included in the published personnel inventory,
 - [Markdown](../wikiai/people/dr-olajos-jozsef.md)
 - [JSON-LD](../wikiai/people/dr-olajos-jozsef.jsonld)
 
-The current knowledge synchronization includes five core pages and four published people. Internal profiles precede external profiles; stable WordPress page-ID order follows for the remaining profiles. Non-published profiles are excluded even if an unexpected REST response contains them.
+The 2026-12-03 knowledge snapshot includes five core pages and four published people. Internal profiles precede external profiles; stable WordPress page-ID order follows for the remaining profiles. Non-published profiles are excluded even if an unexpected REST response contains them.
 
 **Source parity:** a successful mirror run proves the graph was copied from the validated public HFCM source. It does not prove that the team HFCM source includes every current professional partner. The first-party audit reports roster coverage separately; missing persons, role differences or legacy identifiers require review of the canonical team graph. A warning must never be repaired by rewriting the generated mirror alone.
 
 ## Monitoring
 
-- [Actions](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/sync-wikiai-knowledge.yml)
-- [Knowledge audit](https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/knowledge-sync-status.json)
+- [Historical writing workflow runs](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/sync-wikiai-knowledge.yml)
+- [Historical knowledge audit](https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/knowledge-sync-status.json)
 - [Knowledge manifest](https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/manifest.json)
 - [Knowledge index](https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/index.md)
 
@@ -91,4 +89,4 @@ After uninstalling the old Knowledge Sync WordPress plugin, the corresponding si
 
 **Verification:** GitHub Actions [Audit live WikiAI HTML Markdown links](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-markdown-discovery.yml) downloaded live public HTML and checked each linked GitHub Markdown alternate in the HEAD. The first clean audit passed **26 of 26 published pages** with exactly one matching per-page GitHub Markdown link; no duplicate same-destination alternates. A scheduled daily audit helps detect future regressions.
 
-WordPress HTML remains canonical, GitHub Markdown remains an alternate public mirror, and the GitHub-side file synchronization is controlled by the independent Knowledge Mirror and Entity Mirror workflows.
+WordPress HTML remains canonical and GitHub Markdown remains an alternate public mirror. As of 2026-12-20, updates to these GitHub files are manually published; WordPress-side alternate-link discovery and read-only audits remain separate.

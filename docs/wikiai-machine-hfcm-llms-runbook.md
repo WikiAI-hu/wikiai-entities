@@ -2,6 +2,8 @@
 
 Deployment: 2026-10-17. WordPress/Code Snippets remain canonical. GitHub is a secondary, version-controlled mirror. No physical `/llms.txt` file is required.
 
+**2026-12-20 publication policy:** GitHub content-writing automation is disabled in favor of [manual source-first publication](jsonld-sync-system.md). WordPress-side machine generation, HEAD discovery and virtual llms.txt are separate; keep the verified JSON-LD registry current with manual publications.
+
 ## Production components
 
 | Component | Active code | Job |
@@ -15,9 +17,9 @@ Deployment: 2026-10-17. WordPress/Code Snippets remain canonical. GitHub is a se
 | Scheduled source watchdog | Code Snippets #132 | Every ~15 min: fingerprint HFCM+post edits, refresh changed machines |
 | Entity discovery and status | Code Snippets #111 | Index and live virtual llms.txt status |
 | WikiAI Machine Delivery | Plugin v0.2.2 | Published first-party JSON/HTML machine catalog |
-| GitHub entity Markdown | WikiAI GitHub Entity Sync plugin | Business Markdown records and root manifest.json |
-| GitHub deep JSON-LD | GitHub Actions | Mirror validated current HFCM graphs from live business pages |
-| GitHub knowledge | GitHub Actions | Published WordPress organizational pages and expert Markdown |
+| GitHub entity Markdown | Manual publication (sync plugin inactive) | Business Markdown records and root manifest.json |
+| GitHub deep JSON-LD | Manual publication (writing workflow disabled) | Source-verified HFCM snapshots and checksum registry |
+| GitHub knowledge | Manual publication (writing workflows disabled) | Published organizational pages, expert Markdown and first-party JSON-LD |
 
 The deprecated #57 (temporary writable HFCM bridge), #61 (temporary HFCM audit helper), and #130 (temporary admin-only code inspector) must remain **inactive**. #112 (old llms.txt post-processor) is now **inactive** because #102 writes the entity link itself.
 
@@ -42,7 +44,7 @@ WordPress cron event: `wikiai_hfcm_watchdog_tick`, custom recurrence `wikiai_hfc
 - Non-destructive **first-run baseline**; no blanket overwrite.
 - On later source changes, regenerates only affected `/entity/SLUG.html` records and evicts the WordPress post cache where supported.
 - If the active HFCM source is absent or generated machine HTML shrinks unexpectedly, records an error and retains the previous good HTML where possible. Does not rewrite HFCM or business WordPress content.
-- Does not interfere with GitHub's hourly live JSON-LD mirror.
+- Regenerates WordPress-side machine HTML only; does not publish to GitHub.
 
 Admin-only endpoints:
 - GET `/wp-json/wikiai-hfcm-watchdog/v1/status`
@@ -60,7 +62,7 @@ The original Code Snippets #102 is backed up **inactive** as #131, for rollback.
 The virtual document reads:
 - GitHub root `manifest.json` (existing last-good cache, canonical entity inventory).
 - GitHub `wikiai/manifest.json` (dynamic WordPress expert profiles, no fixed retired-person list).
-- GitHub `jsonld-sync-manifest.json` (only SHA-verified managed JSON-LD mirrors, not a handwritten slug array).
+- GitHub `jsonld-sync-manifest.json` (SHA-256-registered JSON-LD mirrors, not a handwritten slug array). Despite its historical name, update the registry manually with the exact source-verified file checksum and canonical URL whenever a business JSON-LD is added or changed. The previous automated status report is historical.
 - Explicit `https://www.wikiai.hu/entity/` machine HTML directory.
 
 The new external manifests use 10-minute transients and last-known-good caches to remain available during a GitHub RAW outage. WordPress's published pages are canonical; GitHub is not a replacement.
@@ -83,17 +85,17 @@ The old `wikiai_ed2_last_sync` date and `llms:false` are historical records of a
 
 The live audit checks both virtual TXT endpoints. The short index must link to the long context and every current document/person in the published knowledge manifest. The long context must return plain text, include its end marker, and contain exactly one complete, correctly paired source block for each published entity Markdown record, external business JSON-LD record, organizational document and person plus the repository indexes and structured manifests. Structured blocks must contain valid JSON; a missing, duplicated or truncated block fails the audit. The long-context response is bounded at 16 MB for audit safety. Neither endpoint audit rewrites the live data.
 
-The first-party HFCM audit retries a parseable HTML response that temporarily omits the expected graph up to twice (3 and 6 seconds). Persistent omissions, malformed or conflicting graphs, failed identity checks and source/mirror differences remain failures; the last validated mirror is not overwritten on an unsuccessful sync.
+The former first-party HFCM writing audit retried a parseable HTML response that temporarily omitted the expected graph up to twice (3 and 6 seconds). It is disabled. For manual review, persistent omissions, malformed/conflicting graphs, failed identity checks and source/mirror differences block publication; retain the last verified mirror.
 
 - [Daily machine/llms security and discovery audit](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-wikiai-machine-chain.yml)
 - [PHP syntax lint](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/lint-wikiai-php.yml)
-- [JSON-LD mirror health](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-status.json)
-- [Current business mirror status](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-manifest.json)
+- [Historical automatic JSON-LD mirror health](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-status.json)
+- [Verified business mirror registry (manual updates)](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-manifest.json)
 - [Current knowledge mirror](https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/manifest.json)
 
 ## Remaining separate tasks
 
-The earlier eight nonblocking quality warnings in three companies (Hajdúszoboszlói Ásványvíz, Porvadászok and Vargánya Étterem) were historical findings. The repository report checked on 2026-12-03 contains 17 successful business mirrors, zero errors and zero warnings. Use [the current synchronization report](../jsonld-sync-status.json) for later state; never clear warnings merely to make an audit green.
+The earlier eight nonblocking quality warnings in three companies (Hajdúszoboszlói Ásványvíz, Porvadászok and Vargánya Étterem) were historical findings. The repository report checked on 2026-12-03 contains 17 successful business mirrors, zero errors and zero warnings. The [last successful automatic synchronization report](../jsonld-sync-status.json) is historical, not a current freshness check. Never clear warnings merely to make an audit green.
 
 The new Dr. Olajos József profile is present in the personnel Markdown manifest and its own verified HFCM mirror. At the 2026-12-03 review, the team HFCM snapshot still listed only Simon Imre as an external partner and used older personal-domain identifiers for the two internal persons. This is a source-level discrepancy, not a failed GitHub copy. Review the canonical team HFCM source before regenerating its mirror. The roster parity report surfaces this independently of source-to-mirror synchronization. Distinguish crawl/indexing outcomes in Google Search Console from machine mirror health.
 

@@ -6,6 +6,8 @@ status: "published"
 canonical_url: "https://www.wikiai.hu/"
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
+publication_mode: "manual"
+publication_policy_effective: "2026-12-20"
 synced_at: "2026-10-16T10:42:42+00:00"
 ---
 
@@ -13,7 +15,7 @@ synced_at: "2026-10-16T10:42:42+00:00"
 
 Ez a könyvtár a WikiAI.hu saját szervezeti, szolgáltatási, kereskedelmi, szakértői és kapcsolati információinak nyilvános, verziózott, géppel olvasható Markdown-tükre.
 
-A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, verziókövetett publikációs tükör.
+A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, verziókövetett publikációs tükör. 2026. december 20-tól a frissítések kézzel, forrásellenőrzéssel történnek; az egyes fájlok dátumai a legutóbbi tényleges forrásverziót jelölik.
 
 ## Fő dokumentumok
 
@@ -35,14 +37,14 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 - [WikiAI manifest](manifest.json)
 - [Szervezeti JSON-LD-tükör](wikiai-hu.jsonld)
 - [Munkatársaink JSON-LD-tükre](team.jsonld)
-- [Markdown-szinkronizálási állapot](knowledge-sync-status.json)
+- [Korábbi Markdown-szinkronizálás állapota (történeti)](knowledge-sync-status.json)
 
 ## Személyes JSON-LD-tükrök
 
 - [Simon Imre – személyes JSON-LD](people/simon-imre.jsonld)
 - [Dr. Olajos József – személyes JSON-LD](people/dr-olajos-jozsef.jsonld)
 
-[Várhelyi Csanád – teljes személyes JSON-LD gráf](people/varhelyi-csanad.jsonld) · az élő [WikiAI.hu szakmai profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) ellenőrzött HFCM JSON-LD tükre. A JSON-LD és a Markdown külön, automatikus WordPress-forrású szinkronfolyamatban frissül. A saját [magyar](https://www.varhelyicsanad.hu/) és [angol](https://www.varhelyicsanad.hu/en/) referenciaoldal önálló LLM-first szakmai információforrás.
+[Várhelyi Csanád – teljes személyes JSON-LD gráf](people/varhelyi-csanad.jsonld) · az élő [WikiAI.hu szakmai profil](https://www.wikiai.hu/szakertok/varhelyi-csanad/) ellenőrzött HFCM JSON-LD tükre. A JSON-LD és a Markdown külön fájlokban, kézi, ellenőrzött WordPress-forrású publikációval frissül; nincs folyamatos automatikus szinkron. A saját [magyar](https://www.varhelyicsanad.hu/) és [angol](https://www.varhelyicsanad.hu/en/) referenciaoldal önálló LLM-first szakmai információforrás.
 
 ## AI Percek podcast
 

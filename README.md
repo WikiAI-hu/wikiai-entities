@@ -8,7 +8,8 @@ This repository is a public, versioned machine-readable mirror of selected busin
 
 - **WordPress / WikiAI.hu is the primary source of truth.**
 - GitHub is a machine-readable publication and version-history layer.
-- Synchronization direction is intended to be **WikiAI.hu → GitHub**, not GitHub → WordPress.
+- Since 20 December 2026, updates are manually reviewed and published from **WikiAI.hu → GitHub**, never GitHub → WordPress.
+- GitHub contains dated, versioned snapshots, not a continuously refreshed or real-time feed. Consult the canonical site for current information.
 - Human-facing editorial content remains on WikiAI.hu.
 - Repository records are structured for LLM, RAG, agent, search, and data-processing use.
 
@@ -117,31 +118,30 @@ The benchmark repository is a separate, author-maintained research documentation
 
 ## Structured JSON-LD mirrors
 
-The WordPress pages and their active HFCM structured data are the first-party source of truth. The versioned first-party JSON-LD mirrors are maintained by the [first-party HFCM audit and mirror workflow](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-official-jsonld.yml), which validates the live canonical HTML before updating a snapshot. They are not replacements for the canonical pages.
+The WordPress pages and their active HFCM structured data are the first-party source of truth. First-party JSON-LD mirrors are manually reviewed against the live canonical HTML before publication. The former automated [first-party HFCM audit and mirror workflow](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-official-jsonld.yml) is disabled; its run history is retained. The snapshots are not replacements for the canonical pages.
 
 - [WikiAI.hu official platform JSON-LD](wikiai/wikiai-hu.jsonld) — https://www.wikiai.hu/wikiai-hu/
 - [Munkatársaink team JSON-LD](wikiai/team.jsonld) — https://www.wikiai.hu/szakertok/
 - [Simon Imre person profile JSON-LD](wikiai/people/simon-imre.jsonld) — https://www.wikiai.hu/szakertok/simon-imre/
 - [Dr. Olajos József person profile JSON-LD](wikiai/people/dr-olajos-jozsef.jsonld) — https://www.wikiai.hu/szakertok/dr-olajos-jozsef/ · [Markdown](wikiai/people/dr-olajos-jozsef.md)
-- [Várhelyi Csanád deep Person/ProfilePage JSON-LD snapshot](wikiai/people/varhelyi-csanad.jsonld) — https://www.wikiai.hu/szakertok/varhelyi-csanad/ (automated validated live-source mirror)
+- [Várhelyi Csanád deep Person/ProfilePage JSON-LD snapshot](wikiai/people/varhelyi-csanad.jsonld) — https://www.wikiai.hu/szakertok/varhelyi-csanad/ (validated live-source snapshot)
 
 Simon Imre and INF-GROUP Kft. are external IT infrastructure partners, not internal WikiAI.hu employees or owners. Dr. Olajos József, the GDPR24 expert, is an independent external data-protection and AI-law professional partner, not an employee or general legal representative of WikiAI.hu. GDPR24 is a brand associated with ProfitShop Kft.; these are distinct from the person and WikiAI.hu publisher.
 
-The first-party audit distinguishes exact source-to-mirror equality from roster consistency. If the team HFCM graph does not reflect the current published personnel manifest, correct the canonical WordPress/HFCM source rather than editing the generated graph.
+The manual review distinguishes exact source-to-mirror equality from roster consistency. If the team HFCM graph does not reflect the current published personnel manifest, correct the canonical WordPress/HFCM source rather than editing only the mirror.
 
-## Automated deep JSON-LD mirror
+## Manual publication of business, organizational and podcast mirrors
 
-The published business profiles in WordPress's **Vállalkozások** category are mirrored to GitHub in two formats:
+Effective **2026-12-20**, all content updates to this repository are editorial, source-first and manual. The WordPress GitHub Entity Sync plugin and the four data-writing GitHub Actions workflows are disabled. The former scripts and reports remain available as historical evidence and optional offline validation resources; they are not current publication instructions. Read-only discovery, machine-chain, lint and security audits may still run and report issues; they do not publish or rewrite mirror content.
 
-- Markdown by the existing WikiAI GitHub Entity Sync WordPress plugin.
-- Full Schema.org JSON-LD by a scheduled GitHub Actions job that validates the **publicly rendered HFCM source** before updating the GitHub mirror.
+- Published business profiles: [entity index](entities.md), [inventory](manifest.json), `entities/*.md` and `entities/*.jsonld`.
+- WikiAI first-party organizational records and professionals: [knowledge index](wikiai/index.md) and [manifest](wikiai/manifest.json).
+- AI Percek: [podcast publication guide](wikiai/podcasts/ai-percek/README.md).
+- [Manual publication runbook](docs/jsonld-sync-system.md).
+- [Verified business JSON-LD registry used by virtual llms.txt](jsonld-sync-manifest.json). Update the exact SHA-256, source URL and verification metadata for each manually published JSON-LD file.
+- [Last successful automatic synchronization report (historical)](jsonld-sync-status.json). It does not report current coverage or freshness.
 
-The JSON-LD job is monitored per business, supports historic Schema.org variants, runs hourly and after manifest updates, and refuses destructive or conflicting changes. The WikiAI.hu first-party platform profile is a separate exception.
-
-- [Operational runbook](docs/jsonld-sync-system.md)
-- [Per-business synchronization report](jsonld-sync-status.json)
-- [GitHub Actions history](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/sync-deep-jsonld.yml)
-
+The WikiAI.hu first-party publisher profile remains separate from the external-business JSON-LD inventory. Do not remove historical files, overwrite unrelated records, manufacture freshness dates, or re-enable a writing workflow as part of routine manual publication.
 
 ## Active personal reference domain (2026-11-25)
 
@@ -153,6 +153,6 @@ The October 2026 redirect migration was reversed. https://www.varhelyicsanad.hu/
 - Dr. Olajos József: `https://www.wikiai.hu/szakertok/dr-olajos-jozsef/#person` — https://www.wikiai.hu/szakertok/dr-olajos-jozsef/
 - WikiAI.hu organization: `https://www.wikiai.hu/#organization` (distinct from the people).
 
-**Important:** business `entities/*.jsonld` files and selected `entities/*.md` and `wikiai/people/*.md` documents are WordPress-generated mirrors. Do not perform a GitHub-only search-and-replace on managed mirrors: it can break checksum guards or be reverted at the next synchronization. Update the relevant WordPress/HFCM source first, then allow the audited synchronization to produce updated GitHub snapshots. The first-party JSON-LD workflow independently checks and mirrors the live organization, team and existing expert-profile graphs. Changed Markdown checksums trigger a fresh validated WordPress read, not blind checksum acceptance.
+**Important:** business `entities/*.jsonld` files and selected `entities/*.md` and `wikiai/people/*.md` documents are WordPress-derived snapshots. Do not perform GitHub-only search-and-replace on identities or accept a changed checksum blindly. Update and verify the relevant WordPress/HFCM source first; manually publish only the affected records, indexes and verified checksum entries in a reviewed commit. Preserve all stable identifiers and verify the final public GitHub files. Older reports retain their original scope and dates.
 
 See [the historical migration record and current identity policy](docs/retired-domain-migration.md) for scope.

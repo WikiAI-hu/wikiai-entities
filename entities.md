@@ -1,11 +1,12 @@
 # WikiAI.hu – Machine-readable entity index
 
-This file is generated automatically from published WordPress posts in the **Vállalkozások** category.
+This index lists published WordPress posts in the **Vállalkozások** category. Since 2026-12-20, it is maintained by manual, reviewed publication.
 
 - Source of truth: https://www.wikiai.hu/
 - Repository role: public, versioned machine-readable mirror
-- Sync direction: WordPress → GitHub
-- Last generated: 2026-12-20T11:52:28+00:00
+- Publication direction: WordPress → GitHub (manual, not continuous)
+- Last automatic inventory generation (historical): 2026-12-20T11:52:28+00:00
+- [Manual publication runbook](docs/jsonld-sync-system.md)
 
 ## Entities
 
@@ -13,7 +14,7 @@ This file is generated automatically from published WordPress posts in the **Vá
 - [Bolyáki Antikvitás és Műhely](entities/bolyaki-antikvitas-es-muhely-hajduszoboszlo.md) — https://www.wikiai.hu/bolyaki-antikvitas-es-muhely-hajduszoboszlo/
 - [Nyomdaipari Kkt.](entities/nyomdaipari-kkt-debrecen-cimkegyartas.md) — https://www.wikiai.hu/nyomdaipari-kkt-debrecen-cimkegyartas/
 - [Csarnok-Gyártó Kft.](entities/csarnok-gyarto-kft.md) — https://www.wikiai.hu/csarnok-gyarto-kft/
-- [Debreclean – ingatlankezelés és takarítás Debrecenben](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md) — https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/
+- [Debreclean – ingatlankezelés és takarítás Debrecenben](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md) · [JSON-LD](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld) — https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/
 - [Európa Terv Kft.](entities/europa-terv-kft-debrecen.md) — https://www.wikiai.hu/europa-terv-kft-debrecen/
 - [Gold Ablak Kft.](entities/gold-ablak-kft.md) — https://www.wikiai.hu/gold-ablak-kft/
 - [Gyémánt Ingatlaniroda](entities/gyemant-ingatlaniroda-salgotarjan.md) — https://www.wikiai.hu/gyemant-ingatlaniroda-salgotarjan/
