@@ -5,7 +5,7 @@ This file is generated automatically from published WordPress posts in the **Vá
 - Source of truth: https://www.wikiai.hu/
 - Repository role: public, versioned machine-readable mirror
 - Sync direction: WordPress → GitHub
-- Last generated: 2026-12-20T11:12:38+00:00
+- Last generated: 2026-12-20T11:52:20+00:00
 
 ## Entities
 
