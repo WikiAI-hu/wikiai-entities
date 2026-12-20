@@ -13,7 +13,7 @@ entity_id: "https://www.debrecentakaritas.hu/#business"
 publisher: "WikiAI.hu"
 publisher_url: "https://www.wikiai.hu/"
 wordpress_post_id: 2405
-last_updated: "2026-12-20T12:12:32+01:00"
+last_updated: "2026-12-20T12:52:14+01:00"
 location:
   country: "HU"
 machine_attributes:
@@ -287,5 +287,3 @@ A 2026. december 20-án egyeztetett tájékoztatás szerint a Debreclean az ajá
 **Bemutató:** WikiAI.hu · **Szerző és felelős szerkesztő:** [Várhelyi Csanád](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
 
 A WikiAI.hu Vállalkozások rovatának bemutatói szerkesztői döntés alapján készülnek; a rovatban való megjelenés nem vásárolható meg.
-
-Szerkesztői átláthatóság: Várhelyi Csanád közreműködött a Debreclean weboldalának elkészítésében.
