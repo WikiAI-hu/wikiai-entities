@@ -1,0 +1,1041 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@id": "https://www.wikiai.hu/#organization",
+      "@type": "Organization",
+      "logo": {
+        "@id": "https://www.wikiai.hu/#wikiai-logo-square"
+      },
+      "name": "WikiAI.hu",
+      "url": "https://www.wikiai.hu/"
+    },
+    {
+      "@id": "https://www.wikiai.hu/#wikiai-logo-square",
+      "@type": "ImageObject",
+      "caption": "WikiAI.hu",
+      "contentUrl": "https://www.wikiai.hu/wp-content/uploads/2026/09/wikiailogo2.png",
+      "encodingFormat": "image/png",
+      "height": 1254,
+      "name": "WikiAI.hu",
+      "url": "https://www.wikiai.hu/wp-content/uploads/2026/09/wikiailogo2.png",
+      "width": 1254
+    },
+    {
+      "@id": "https://www.wikiai.hu/#website",
+      "@type": "WebSite",
+      "inLanguage": "hu-HU",
+      "name": "WikiAI.hu",
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "url": "https://www.wikiai.hu/"
+    },
+    {
+      "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person",
+      "@type": "Person",
+      "affiliation": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "jobTitle": "A WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője",
+      "name": "Várhelyi Csanád",
+      "sameAs": "https://www.varhelyicsanad.hu/#person",
+      "url": "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
+    },
+    {
+      "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#webpage",
+      "@type": "WebPage",
+      "about": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#person"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#petangira"
+        }
+      ],
+      "breadcrumb": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#breadcrumb"
+      },
+      "dateModified": "2026-12-23T17:32:29+01:00",
+      "datePublished": "2026-12-23T17:32:25+01:00",
+      "description": "Dr. Kovács Péter debreceni biztosítási tanácsadó, a PETANGIRA Kft. képviseletében. Lakás-, nyugdíj-, élet-, gépjármű- és vállalkozói biztosítás.",
+      "hasPart": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#kovacs-peter-gyik"
+      },
+      "inLanguage": "hu-HU",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      },
+      "name": "Dr. Kovács Péter – biztosítási tanácsadó Debrecenben",
+      "primaryImageOfPage": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#primaryimage"
+      },
+      "url": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/"
+    },
+    {
+      "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article",
+      "@type": "Article",
+      "about": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#person"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#petangira"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#biztositaskozvetites"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service"
+        }
+      ],
+      "accountablePerson": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "alternativeHeadline": "Biztosítás Debrecen | Dr. Kovács Péter biztosítási tanácsadó",
+      "articleSection": "Vállalkozások",
+      "author": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "citation": [
+        "https://www.debrecenbiztosito.hu/",
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://www.debrecenbiztosito.hu/biztositasok/",
+        "https://www.debrecenbiztosito.hu/biztositaskozvetitoi-tajekoztato/",
+        "https://regiszter.mnb.hu/Person/History?id=241519",
+        "https://regiszter.mnb.hu/Company/History?id=262992",
+        "https://dea.lib.unideb.hu/items/ce9da370-6836-48ed-92a2-7bbe556b8678",
+        "https://unideb.hu/doktori-vedesek-2020",
+        "https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=authors10052564",
+        "https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD",
+        "https://www.agroinform.hu/partner/adatlap-57817"
+      ],
+      "dateModified": "2026-12-23T17:32:29+01:00",
+      "datePublished": "2026-12-23T17:32:25+01:00",
+      "description": "Dr. Kovács Péter debreceni biztosítási tanácsadó, a PETANGIRA Kft. képviseletében. Lakás-, nyugdíj-, élet-, gépjármű- és vállalkozói biztosítás.",
+      "editor": {
+        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
+      },
+      "headline": "Dr. Kovács Péter – biztosítási tanácsadó Debrecenben",
+      "image": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#primaryimage"
+      },
+      "inLanguage": "hu-HU",
+      "isBasedOn": [
+        "https://www.debrecenbiztosito.hu/rolam/",
+        "https://www.debrecenbiztosito.hu/biztositaskozvetitoi-tajekoztato/"
+      ],
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#webpage"
+      },
+      "keywords": [
+        "biztosítás",
+        "biztosítási tanácsadás",
+        "biztosításközvetítés",
+        "Debrecen",
+        "Dr. Kovács Péter",
+        "mezőgazdasági biztosítás",
+        "PETANGIRA Kft.",
+        "vállalkozói biztosítás"
+      ],
+      "mainEntity": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#webpage"
+      },
+      "publisher": {
+        "@id": "https://www.wikiai.hu/#organization"
+      },
+      "url": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/"
+    },
+    {
+      "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#primaryimage",
+      "@type": "ImageObject",
+      "about": {
+        "@id": "https://www.debrecenbiztosito.hu/#person"
+      },
+      "caption": "Dr. Kovács Péter debreceni biztosítási tanácsadó biztosítási dokumentumokat tekint át. MI által generált illusztráció.",
+      "contentUrl": "https://www.wikiai.hu/wp-content/uploads/2026/12/Biztositasi-tanacsado-dokumentumokat-tekint-at.png",
+      "creditText": "MI-generált",
+      "encodingFormat": "image/png",
+      "height": 941,
+      "name": "Dr. Kovács Péter – biztosítási tanácsadó Debrecenben",
+      "representativeOfPage": true,
+      "url": "https://www.wikiai.hu/wp-content/uploads/2026/12/Biztositasi-tanacsado-dokumentumokat-tekint-at.png",
+      "width": 1672
+    },
+    {
+      "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#breadcrumb",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "item": "https://www.wikiai.hu/",
+          "name": "Kezdőlap",
+          "position": 1
+        },
+        {
+          "@type": "ListItem",
+          "item": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/",
+          "name": "Dr. Kovács Péter – biztosítási tanácsadó Debrecenben",
+          "position": 2
+        }
+      ]
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#person",
+      "@type": "Person",
+      "affiliation": {
+        "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria"
+      },
+      "alumniOf": {
+        "@id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem"
+      },
+      "description": "Debreceni biztosítási tanácsadó, 2023 óta függő biztosításközvetítő. Tevékenységét a PETANGIRA Kft. keretében, az Allianz Hungária Zrt. megbízásából végzi; nem független alkusz. 2020-ban a Debreceni Egyetemen növénytermesztési tudományokból szerzett PhD-fokozatot.",
+      "email": "peter.dr.kovacs@allianztanacsado.hu",
+      "familyName": "Kovács",
+      "givenName": "Péter",
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Doktori fokozat (PhD)",
+        "description": "2020-ban, summa cum laude minősítéssel szerzett tudományos fokozat.",
+        "name": "PhD – növénytermesztési tudományok"
+      },
+      "honorificPrefix": "Dr.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "MNB biztosításközvetítői nyilvántartási szám",
+        "url": "https://regiszter.mnb.hu/Person/History?id=241519",
+        "value": "123011100098"
+      },
+      "jobTitle": [
+        "Biztosítási tanácsadó",
+        "Függő biztosításközvetítő"
+      ],
+      "knowsAbout": [
+        "Nyugdíjbiztosítás",
+        "Lakásbiztosítás",
+        "Gépjármű-biztosítás (KGFB és CASCO)",
+        "Vállalkozói biztosítás",
+        "Életbiztosítás",
+        "Egészség- és balesetbiztosítás",
+        "Mezőgazdasági biztosítás",
+        "Utasbiztosítás",
+        "Biztosítási szerződés felülvizsgálata",
+        "Biztosítási igényfelmérés"
+      ],
+      "knowsLanguage": "hu",
+      "name": "Dr. Kovács Péter",
+      "sameAs": [
+        "https://www.linkedin.com/in/dr-kov%C3%A1cs-p%C3%A9ter-950b0744a/",
+        "https://m2.mtmt.hu/gui2/?type=authors&mode=browse&sel=authors10052564"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+        },
+        {
+          "@type": "WebPage",
+          "name": "MNB – Dr. Kovács Péter közvetítői nyilvántartási adatlapja",
+          "publisher": {
+            "@id": "https://www.debrecenbiztosito.hu/#mnb"
+          },
+          "url": "https://regiszter.mnb.hu/Person/History?id=241519"
+        },
+        {
+          "@type": "WebPage",
+          "name": "BNI szakmai adatlap",
+          "url": "https://bni-hungary.com/hu-HU/memberdetails?encryptedMemberId=L4ZiUrMFBc%2FfiKZXaeFANg%3D%3D&name=P%C3%A9ter+Kov%C3%A1cs"
+        },
+        {
+          "@type": "WebPage",
+          "name": "Agroinform szakmai adatlap",
+          "url": "https://www.agroinform.hu/partner/adatlap-57817"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.facebook.com/drkovacs.biztositas/"
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://www.tiktok.com/@biztonsagosjovoszakerto"
+        }
+      ],
+      "telephone": "+36 70 453 7433",
+      "url": "https://www.debrecenbiztosito.hu/rolam/",
+      "workLocation": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      },
+      "worksFor": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      }
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#petangira",
+      "@type": "Organization",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "HU",
+        "addressLocality": "Debrecen",
+        "addressRegion": "Hajdú-Bihar",
+        "postalCode": "4032",
+        "streetAddress": "Görgey utca 11. földszint 2."
+      },
+      "contactPoint": {
+        "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+      },
+      "description": "Dr. Kovács Péter a PETANGIRA Kft. keretében végzi függő biztosításközvetítői tevékenységét az Allianz Hungária Zrt. megbízásából.",
+      "hasOfferCatalog": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "MNB biztosításközvetítői nyilvántartási szám",
+          "url": "https://regiszter.mnb.hu/Company/History?id=262992",
+          "value": "223090200042"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Cégjegyzékszám",
+          "value": "09-09-035312"
+        }
+      ],
+      "legalName": "PETANGIRA Korlátolt Felelősségű Társaság",
+      "location": {
+        "@id": "https://www.debrecenbiztosito.hu/#insurance-agency"
+      },
+      "name": "PETANGIRA Kft.",
+      "sameAs": [
+        "https://www.companywall.hu/v%C3%A1llalat/petangira-kft/MMKb4YpD"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+        },
+        {
+          "@type": "WebPage",
+          "name": "MNB – PETANGIRA Kft. közvetítői nyilvántartási adatlapja",
+          "publisher": {
+            "@id": "https://www.debrecenbiztosito.hu/#mnb"
+          },
+          "url": "https://regiszter.mnb.hu/Company/History?id=262992"
+        }
+      ],
+      "taxID": "32329021-2-09",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#insurance-agency",
+      "@type": [
+        "LocalBusiness",
+        "InsuranceAgency",
+        "FinancialService"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "HU",
+        "addressLocality": "Debrecen",
+        "addressRegion": "Hajdú-Bihar",
+        "postalCode": "4029",
+        "streetAddress": "Sarok utca 10."
+      },
+      "alternateName": "Dr. Kovács Péter – biztosítási tanácsadó Debrecenben",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "contactPoint": {
+        "@id": "https://www.debrecenbiztosito.hu/#contactpoint"
+      },
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+      },
+      "description": "A PETANGIRA Kft. keretében működő biztosításközvetítői ügyfélfogadási és konzultációs hely Debrecenben. Nem önálló jogi személy és nem független alkuszi iroda. Személyes ügyfélfogadás előzetesen egyeztetett időpontban.",
+      "email": "peter.dr.kovacs@allianztanacsado.hu",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 47.53807,
+        "longitude": 21.63304
+      },
+      "hasMap": [
+        "https://www.google.com/maps/search/?api=1&query=Dr.%20Kov%C3%A1cs%20P%C3%A9ter%20biztos%C3%ADt%C3%A1si%20tan%C3%A1csad%C3%B3&query_place_id=ChIJBUh6UZrwaw4RH8eU8Ru7isk",
+        "https://www.google.com/maps?cid=14522625677101156127",
+        "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902"
+      ],
+      "hasOfferCatalog": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google Place ID",
+          "value": "ChIJBUh6UZrwaw4RH8eU8Ru7isk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google CID",
+          "url": "https://www.google.com/maps?cid=14522625677101156127",
+          "value": "14522625677101156127"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Google KGMID",
+          "url": "https://www.google.hu/search?kgmid=%2Fg%2F11w839x9fr&hl=hu-HU&q=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3",
+          "value": "/g/11w839x9fr"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Apple Maps Place ID",
+          "url": "https://maps.apple.com/place?place-id=IEE6CDADE709314F9&address=4029+Debrecen%2C+Sarok+utca+10.%2C+Debreceni+j%C3%A1r%C3%A1s%2C+Magyarorsz%C3%A1g&coordinate=47.538068%2C21.633039&name=Dr.+Kov%C3%A1cs+P%C3%A9ter+biztos%C3%ADt%C3%A1si+tan%C3%A1csad%C3%B3&_provider=9902",
+          "value": "IEE6CDADE709314F9"
+        }
+      ],
+      "image": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#primaryimage"
+      },
+      "name": "Dr. Kovács Péter biztosítási tanácsadó",
+      "parentOrganization": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "priceRange": "0 Ft külön ügyféloldali közvetítői díj; a biztosítási díj szerződésfüggő.",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "telephone": "+36 70 453 7433",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#allianz-hungaria",
+      "@type": "Organization",
+      "description": "A weboldalon megnevezett megbízó biztosító, amelynek biztosítási termékeit a függő biztosításközvetítő közvetíti.",
+      "name": "Allianz Hungária Zrt.",
+      "url": "https://www.allianz.hu/hu_HU/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#mnb",
+      "@type": "Organization",
+      "name": "Magyar Nemzeti Bank",
+      "url": "https://www.mnb.hu/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#debreceni-egyetem",
+      "@type": "CollegeOrUniversity",
+      "name": "Debreceni Egyetem",
+      "url": "https://unideb.hu/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#contactpoint",
+      "@type": "ContactPoint",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "availableLanguage": "Hungarian",
+      "contactType": "Biztosítási tanácsadás és időpont-egyeztetés",
+      "email": "peter.dr.kovacs@allianztanacsado.hu",
+      "telephone": "+36 70 453 7433",
+      "url": "https://www.debrecenbiztosito.hu/kapcsolat/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#magyarorszag",
+      "@type": "Country",
+      "name": "Magyarország"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar",
+      "@type": "AdministrativeArea",
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+      },
+      "name": "Hajdú-Bihar megye"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#debrecen",
+      "@type": "City",
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      "name": "Debrecen"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo",
+      "@type": "City",
+      "containedInPlace": {
+        "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+      },
+      "name": "Hajdúszoboszló"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositaskozvetites",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "description": "Biztosítási igényfelmérés, a megbízó biztosító kínálatából elérhető biztosítási megoldások közérthető ismertetése, szerződések áttekintése és közvetítői ügyintézés. Személyes konzultáció Debrecenben és előzetes egyeztetéssel Hajdúszoboszlón, illetve Hajdú-Bihar megyében; online konzultáció Magyarország egész területéről.",
+      "hasOfferCatalog": {
+        "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus"
+      },
+      "name": "Biztosítási tanácsadás és függő biztosításközvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Biztosítási tanácsadás és biztosításközvetítés",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/#biztositasok-katalogus",
+      "@type": "OfferCatalog",
+      "itemListElement": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service"
+          },
+          "name": "Nyugdíjbiztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service"
+          },
+          "name": "Lakásbiztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service"
+          },
+          "name": "Gépjármű-biztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service"
+          },
+          "name": "Vállalkozói biztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service"
+          },
+          "name": "Életbiztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service"
+          },
+          "name": "Egészség- és balesetbiztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service"
+          },
+          "name": "Mezőgazdasági biztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#offer",
+          "@type": "Offer",
+          "itemOffered": {
+            "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service"
+          },
+          "name": "Utasbiztosítási tanácsadás és közvetítés",
+          "offeredBy": {
+            "@id": "https://www.debrecenbiztosito.hu/#petangira"
+          }
+        }
+      ],
+      "name": "Biztosítási szolgáltatások",
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Nyugdíjbiztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Nyugdíjbiztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/nyugdijbiztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Lakásbiztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Lakásbiztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/lakasbiztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Gépjármű-biztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Gépjármű-biztosítás (KGFB és CASCO)",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/gepjarmu-biztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Vállalkozói biztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Vállalkozói biztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/vallalkozoi-biztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Életbiztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Életbiztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/eletbiztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Egészség- és balesetbiztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Egészség- és balesetbiztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/egeszseg-es-balesetbiztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Mezőgazdasági biztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Mezőgazdasági biztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/mezogazdasagi-biztositas/"
+    },
+    {
+      "@id": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/#service",
+      "@type": "Service",
+      "areaServed": [
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#debrecen"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajduszoboszlo"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#hajdu-bihar"
+        },
+        {
+          "@id": "https://www.debrecenbiztosito.hu/#magyarorszag"
+        }
+      ],
+      "name": "Utasbiztosítási tanácsadás és közvetítés",
+      "provider": {
+        "@id": "https://www.debrecenbiztosito.hu/#petangira"
+      },
+      "serviceType": "Utasbiztosítás",
+      "subjectOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#article"
+      },
+      "url": "https://www.debrecenbiztosito.hu/biztositasok/utasbiztositas/"
+    },
+    {
+      "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#kovacs-peter-gyik",
+      "@type": "FAQPage",
+      "inLanguage": "hu-HU",
+      "isPartOf": {
+        "@id": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Debreceni biztosítási tanácsadó és függő biztosításközvetítő, aki 2023 óta a PETANGIRA Kft. keretében, az Allianz Hungária Zrt. megbízásából dolgozik. 2020-ban növénytermesztési tudományokból szerzett PhD-fokozatot."
+          },
+          "name": "Ki Dr. Kovács Péter?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A személyes ügyfélfogadás címe 4029 Debrecen, Sarok utca 10. Előzetes időpont-egyeztetés ajánlott; Hajdúszoboszlón és online is elérhető egyeztetés."
+          },
+          "name": "Hol érhető el személyesen Dr. Kovács Péter?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Függő biztosításközvetítő. Az Allianz Hungária Zrt. termékeit közvetíti, nem végez teljes biztosítási piacra kiterjedő független alkuszi összehasonlítást."
+          },
+          "name": "Független biztosítási alkusz vagy biztosítási ügynök?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A személyhez tartozó MNB-nyilvántartási szám 123011100098; a PETANGIRA Kft. közvetítői nyilvántartási száma 223090200042. Az aktuális státusz a Magyar Nemzeti Bank nyilvántartásában ellenőrizhető."
+          },
+          "name": "Hogyan ellenőrizhető a közvetítői jogállása?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nyugdíj-, lakás-, KGFB- és CASCO-, vállalkozói, élet-, egészség-, baleset-, mezőgazdasági és utasbiztosítást, a megbízó aktuális kínálatában elérhető feltételekkel."
+          },
+          "name": "Milyen biztosításokat közvetít?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saját tájékoztatása szerint az első konzultáció díjmentes, a közvetítő díjazását a biztosító biztosítja. A megkötött biztosítás szerződés szerinti díja és költségei ettől függetlenül fizetendők."
+          },
+          "name": "Mennyibe kerül az első biztosítási konzultáció?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, a meglévő kötvények alapján áttekinti a biztosítási összegeket, fedezeteket és hiányosságokat. A felülvizsgálat nem jár automatikus szerződésváltással."
+          },
+          "name": "Máshol kötött biztosításokat is felülvizsgál?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, Magyarország területéről online is lehet időpontot egyeztetni. A távoli ügyintézés lehetősége a biztosítás típusától és az adott eljárástól függ."
+          },
+          "name": "Elérhető online biztosítási konzultáció?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Péter tapasztalata szerint rendszeresen, különösen költözés, felújítás, családi változás, autóvásárlás vagy vállalkozási bővítés után. A megtakarítási szerződések áttekintését saját ügyfélgyakorlatában évente kezdeményezi."
+          },
+          "name": "Mikor érdemes meglévő biztosítást felülvizsgálni?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A konkrét szerződés, díjértesítő és díjszámítás alapján állapítható meg. Szerepet játszhat az indexálás, a kockázati adatok változása vagy az adott biztosító díjfeltétele; Péter ezek értelmezésében segít."
+          },
+          "name": "Miért változhat a biztosítási díj?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A biztosítás kezdete, a felmondás lehetősége és határideje a konkrét szerződés, terméktípus és vonatkozó előírások szerint alakul. Ezeket az ügyféllel egyedileg tisztázza."
+          },
+          "name": "Mikortól él a biztosítás és mikor lehet felmondani?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A befektetési egységekhez kötött biztosításokhoz kapcsolódó befektetési lehetőség, amelynek összetételét, kockázatát és költségeit az adott termék dokumentumai ismertetik. Az értéke változhat."
+          },
+          "name": "Mi az a befektetési eszközalap?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A közvetítő segít a kárbejelentés és a dokumentáció előkészítésében. A kárigény elbírálása, a szemle szükségessége, a kifizetés összege és ideje a biztosító hatáskörébe tartozik."
+          },
+          "name": "Segít káresemény esetén, és ki dönt a kifizetésről?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. A vállalkozás tevékenysége, telephelye, eszközei, gépjárművei, munkavállalói és szerződéses kockázatai szerint vizsgálja a megbízó kínálatából a szóba jöhető fedezeteket."
+          },
+          "name": "Vállalkozói vagyon- és felelősségbiztosításban is segít?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, agrártudományi kutatói hátterével mezőgazdasági vállalkozások biztosítási igényeinek áttekintésében is közreműködik."
+          },
+          "name": "Foglalkozik mezőgazdasági biztosítással?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A hivatalos szakmai honlap a www.debrecenbiztosito.hu, amely bemutatja a szolgáltatásokat, a szakmai hátteret és az ügyfélfogadási lehetőségeket."
+          },
+          "name": "Hol található a hivatalos weboldala?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dr. Kovács Péter személyes igényfelméréssel, a fedezetek és kizárások magyarázatával, írásos tájékoztatással, illetve a szerződéskötés utáni ügyintézésben tud segítséget adni. A közvetített ajánlatok az Allianz aktuális kínálatából származnak."
+          },
+          "name": "Miért érdemes biztosítási kérdéssel közvetítőhöz fordulni?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A meglévő kötvények, díjértesítők és biztosítói nyilvántartási információk áttekintésével lehet megvizsgálni a szerződések helyzetét. A közvetítő a megbízó biztosító eljárásában támogatást adhat."
+          },
+          "name": "Honnan tudhatom, hogy minden biztosításom és díjfizetésem rendben van?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, ilyen igényekkel is lehet hozzá fordulni. A jármű pontos adatai és az aktuális biztosítói feltételek alapján derül ki, szükséges-e egyedi ajánlat."
+          },
+          "name": "Vállal-e nagy értékű vagy elektromos gépjármű biztosítását?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen, céges KGFB- és CASCO-flotta, valamint csoportos élet-, baleset- és egészségbiztosítás lehetőségét is vizsgálja. Az adott termék belépési feltételei és a vállalkozás adatai meghatározók."
+          },
+          "name": "Foglalkozik céges flottával és munkavállalói biztosítással?"
+        },
+        {
+          "@type": "Question",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Debreceni Egyetem növénytermesztési tudományokból 2020-ban szerzett PhD-fokozatához; nem jogi, orvosi vagy pénzügyi doktori végzettséghez."
+          },
+          "name": "Milyen végzettséghez kapcsolódik a Dr. cím?"
+        }
+      ],
+      "name": "Gyakori kérdések Dr. Kovács Péter biztosítási szolgáltatásairól",
+      "url": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/#kovacs-peter-gyik"
+    }
+  ]
+}

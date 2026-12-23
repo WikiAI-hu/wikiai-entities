@@ -8,7 +8,7 @@
     "sync_direction": "wordpress-to-github",
     "publication_mode": "manual",
     "publication_policy_effective": "2026-12-20",
-    "last_manual_publication_at": "2026-12-20T12:06:16.792Z",
+    "last_manual_publication_at": "2026-12-23T16:55:16.149Z",
     "language_default": "hu-HU",
     "last_updated": "2026-12-20T11:52:25Z",
     "generator": "WikiAI GitHub Entity Sync 0.1.2",
@@ -87,6 +87,25 @@
             "jsonld_source_verified_on": "2026-12-20",
             "wordpress_post_id": 2405,
             "country": "HU"
+        },
+        {
+            "entity_name": "Dr. Kovács Péter – biztosítási tanácsadó Debrecenben",
+            "entity_type": [
+                "LocalBusiness",
+                "InsuranceAgency",
+                "FinancialService"
+            ],
+            "language": "hu-HU",
+            "status": "published",
+            "canonical_url": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/",
+            "machine_record": "entities/biztositas-debrecen-dr-kovacs-peter.md",
+            "jsonld_record": "entities/biztositas-debrecen-dr-kovacs-peter.jsonld",
+            "jsonld_source_verified_on": "2026-12-23",
+            "wordpress_post_id": 2437,
+            "country": "HU",
+            "google_cid": "14522625677101156127",
+            "google_kgmid": "/g/11w839x9fr",
+            "google_place_id": "ChIJBUh6UZrwaw4RH8eU8Ru7isk"
         },
         {
             "entity_name": "Európa Terv Kft.",

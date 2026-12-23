@@ -148,6 +148,14 @@
         "wikiai-debreclean-rich-results",
         "wikiai-debreclean-entity-graph"
       ]
+    },
+    "biztositas-debrecen-dr-kovacs-peter": {
+      "file": "entities/biztositas-debrecen-dr-kovacs-peter.jsonld",
+      "source_url": "https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/",
+      "sha256": "073b03e82d335399b666055c363681db24d47c348762ab71857d8cd799a8aae2",
+      "nodes": 30,
+      "synced_at_utc": "2026-12-23T16:55:16.149Z",
+      "publication_mode": "manual"
     }
   },
   "publication_mode": "manual",
