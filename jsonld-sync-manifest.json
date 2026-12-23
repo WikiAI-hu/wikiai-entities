@@ -140,9 +140,9 @@
     "debreclean-ingatlankezeles-es-takaritas-debrecenben": {
       "file": "entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld",
       "source_url": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/",
-      "sha256": "34e3646ef336cc658fcc385953aba104f70ef5b91d2dfeee4a8abe4f955a8b9e",
+      "sha256": "2c4e0c7d4128aa0aa08b66e2d522947edb6526f354e9aa4ef1c896df2e10d4b7",
       "nodes": 52,
-      "synced_at_utc": "2026-12-20T12:06:16.792Z",
+      "synced_at_utc": "2026-12-23T17:23:59.356Z",
       "publication_mode": "manual",
       "source_script_ids": [
         "wikiai-debreclean-rich-results",

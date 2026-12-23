@@ -18,12 +18,6 @@
           "@id": "https://www.debrecentakaritas.hu/#hajdu-bihar"
         },
         {
-          "@id": "https://www.debrecentakaritas.hu/#berbeadott-ingatlanok"
-        },
-        {
-          "@id": "https://www.debrecentakaritas.hu/#dolgozoi-lakasok"
-        },
-        {
           "@id": "https://www.debrecentakaritas.hu/#irodatakaritas"
         },
         {
@@ -43,6 +37,12 @@
         },
         {
           "@id": "https://www.debrecentakaritas.hu/#mosoda"
+        },
+        {
+          "@id": "https://www.debrecentakaritas.hu/#berbeadott-ingatlanok"
+        },
+        {
+          "@id": "https://www.debrecentakaritas.hu/#dolgozoi-lakasok"
         },
         {
           "@id": "https://www.debrecentakaritas.hu/#magasnyomasu-mosas"
@@ -86,10 +86,10 @@
       "creator": {
         "@id": "https://www.varhelyicsanad.hu/#person"
       },
-      "creditText": "Szerző és felelős szerkesztő: Várhelyi Csanád. A szerző közreműködött a Debreclean weboldalának elkészítésében.",
-      "dateModified": "2026-12-20T12:12:32+01:00",
+      "creditText": "Szerző és felelős szerkesztő: Várhelyi Csanád.",
+      "dateModified": "2026-12-23T18:12:55+01:00",
       "datePublished": "2026-12-20T12:12:18+01:00",
-      "description": "Kozma Benjámin Zoltán egyéni vállalkozásának Debreclean márkanéven működő szolgáltatásai: ingatlankezelés, takarítás, felülettisztítás és tűzkár utáni helyreállítás Debrecenben és Hajdú-Bihar vármegye teljes területén.",
+      "description": "A Debreclean debreceni takarító vállalkozás: lakás- és irodatakarítás, apartmantakarítás, nagytakarítás, felújítás utáni takarítás és ingatlankezelés Debrecenben és Hajdú-Bihar megyében.",
       "editor": {
         "@id": "https://www.varhelyicsanad.hu/#person"
       },
@@ -97,7 +97,7 @@
       "hasPart": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#debreclean-gyik"
       },
-      "headline": "Debreclean – ingatlankezelés és takarítás Debrecenben",
+      "headline": "Takarítás Debrecenben – lakás- és irodatakarítás | Debreclean",
       "image": [
         "https://www.wikiai.hu/wp-content/uploads/2026/12/debreclean-wikiai-boritokep-ad48325f.webp"
       ],
@@ -117,18 +117,22 @@
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#webpage"
       },
       "keywords": [
-        "Debreclean",
-        "Debrecen Takarítás",
+        "takarítás Debrecenben",
+        "takarító vállalkozás Debrecen",
+        "lakástakarítás Debrecen",
+        "irodatakarítás Debrecen",
+        "nagytakarítás Debrecen",
+        "apartmantakarítás Debrecen",
+        "felújítás utáni takarítás",
+        "rendszeres takarítás",
         "ingatlankezelés Debrecen",
-        "takarítás Debrecen",
         "dolgozói lakások üzemeltetése",
-        "irodatakarítás",
-        "otthontakarítás",
-        "apartmantakarítás",
         "kárpittisztítás",
         "felülettisztítás",
         "tűzkár utáni helyreállítás",
-        "Hajdú-Bihar vármegye"
+        "Hajdú-Bihar megye",
+        "Debreclean",
+        "Debrecen Takarítás"
       ],
       "mainEntity": {
         "@id": "https://www.debrecentakaritas.hu/#business"
@@ -201,7 +205,7 @@
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Debreclean – ingatlankezelés és takarítás Debrecenben",
+          "name": "Takarítás Debrecenben – lakás- és irodatakarítás | Debreclean",
           "item": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/"
         }
       ]
@@ -247,9 +251,9 @@
       "about": {
         "@id": "https://www.debrecentakaritas.hu/#business"
       },
-      "dateModified": "2026-12-20T12:12:32+01:00",
+      "dateModified": "2026-12-23T18:12:55+01:00",
       "datePublished": "2026-12-20T12:12:18+01:00",
-      "description": "Kozma Benjámin Zoltán egyéni vállalkozásának Debreclean márkanéven működő szolgáltatásai: ingatlankezelés, takarítás, felülettisztítás és tűzkár utáni helyreállítás Debrecenben és Hajdú-Bihar vármegye teljes területén.",
+      "description": "A Debreclean debreceni takarító vállalkozás: lakás- és irodatakarítás, apartmantakarítás, nagytakarítás, felújítás utáni takarítás és ingatlankezelés Debrecenben és Hajdú-Bihar megyében.",
       "hasPart": [
         {
           "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
@@ -265,7 +269,7 @@
       "mainEntity": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
       },
-      "name": "Debreclean – ingatlankezelés és takarítás Debrecenben",
+      "name": "Takarítás Debrecenben – lakás- és irodatakarítás | Debreclean",
       "primaryImageOfPage": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#primary-image"
       },
@@ -318,7 +322,7 @@
         },
         "telephone": "+36304889789"
       },
-      "description": "A Debreclean Kozma Benjámin Zoltán egyéni vállalkozásának nyilvános szolgáltatói márkaneve. Saját tájékoztatása szerint 2020 óta működik Debrecenben, saját bejelentett munkatársakkal és felelősségbiztosításokkal. Az ajánlatkérés ingyenes, a díj egyedi ajánlat alapján alakul, és az ajánlatkérést követő 24 órán belüli kapcsolatfelvételt vállalják.",
+      "description": "A Debreclean Kozma Benjámin Zoltán egyéni vállalkozásának debreceni takarítási és ingatlankezelési szolgáltatói márkaneve. Lakások, irodák és apartmanok rendszeres és egyszeri takarítását, nagytakarítást, felújítás utáni takarítást, ingatlankezelést, felülettisztítást és tűzkár utáni helyreállítást vállal Debrecenben és Hajdú-Bihar megye területén. Saját tájékoztatása szerint 2020 óta működik, saját bejelentett munkatársakkal és felelősségbiztosításokkal. Az ajánlatkérés ingyenes, a díj egyedi ajánlat alapján alakul, és az ajánlatkérést követő 24 órán belüli kapcsolatfelvételt vállalják.",
       "email": "info@debrecentakaritas.hu",
       "legalName": "Kozma Benjámin Zoltán e.v.",
       "logo": {
@@ -619,87 +623,87 @@
       "itemListElement": [
         {
           "@type": "ListItem",
-          "item": {
-            "@id": "https://www.debrecentakaritas.hu/#berbeadott-ingatlanok"
-          },
-          "position": 1
-        },
-        {
-          "@type": "ListItem",
-          "item": {
-            "@id": "https://www.debrecentakaritas.hu/#dolgozoi-lakasok"
-          },
-          "position": 2
-        },
-        {
-          "@type": "ListItem",
+          "position": 1,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#irodatakaritas"
-          },
-          "position": 3
+          }
         },
         {
           "@type": "ListItem",
+          "position": 2,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#otthontakaritas"
-          },
-          "position": 4
+          }
         },
         {
           "@type": "ListItem",
+          "position": 3,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#apartmantakaritas"
-          },
-          "position": 5
+          }
         },
         {
           "@type": "ListItem",
+          "position": 4,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#nagytakaritas"
-          },
-          "position": 6
+          }
         },
         {
           "@type": "ListItem",
+          "position": 5,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#felujitas-utani-takaritas"
-          },
-          "position": 7
+          }
         },
         {
           "@type": "ListItem",
+          "position": 6,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#karpittisztitas"
-          },
-          "position": 8
+          }
         },
         {
           "@type": "ListItem",
+          "position": 7,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#mosoda"
-          },
-          "position": 9
+          }
         },
         {
           "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@id": "https://www.debrecentakaritas.hu/#berbeadott-ingatlanok"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@id": "https://www.debrecentakaritas.hu/#dolgozoi-lakasok"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#magasnyomasu-mosas"
-          },
-          "position": 10
+          }
         },
         {
           "@type": "ListItem",
+          "position": 11,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#uvegtisztitas"
-          },
-          "position": 11
+          }
         },
         {
           "@type": "ListItem",
+          "position": 12,
           "item": {
             "@id": "https://www.debrecentakaritas.hu/#tuzkar"
-          },
-          "position": 12
+          }
         }
       ],
       "name": "A Debreclean 12 szolgáltatása",
@@ -929,7 +933,11 @@
       "subjectOf": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
       },
-      "url": "https://www.debrecentakaritas.hu/#irodatakaritas"
+      "url": "https://www.debrecentakaritas.hu/#irodatakaritas",
+      "alternateName": [
+        "Irodatakarítás",
+        "Intézménytakarítás"
+      ]
     },
     {
       "@id": "https://www.debrecentakaritas.hu/#otthontakaritas",
@@ -967,7 +975,11 @@
       "subjectOf": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
       },
-      "url": "https://www.debrecentakaritas.hu/#otthontakaritas"
+      "url": "https://www.debrecentakaritas.hu/#otthontakaritas",
+      "alternateName": [
+        "Lakástakarítás",
+        "Otthontakarítás"
+      ]
     },
     {
       "@id": "https://www.debrecentakaritas.hu/#apartmantakaritas",
@@ -1002,7 +1014,11 @@
       "subjectOf": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
       },
-      "url": "https://www.debrecentakaritas.hu/#apartmantakaritas"
+      "url": "https://www.debrecentakaritas.hu/#apartmantakaritas",
+      "alternateName": [
+        "Apartmantakarítás",
+        "Vendégváltás utáni takarítás"
+      ]
     },
     {
       "@id": "https://www.debrecentakaritas.hu/#nagytakaritas",
@@ -1037,7 +1053,10 @@
       "subjectOf": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
       },
-      "url": "https://www.debrecentakaritas.hu/#nagytakaritas"
+      "url": "https://www.debrecentakaritas.hu/#nagytakaritas",
+      "alternateName": [
+        "Egyszeri nagytakarítás"
+      ]
     },
     {
       "@id": "https://www.debrecentakaritas.hu/#felujitas-utani-takaritas",
@@ -1075,7 +1094,11 @@
       "subjectOf": {
         "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#article"
       },
-      "url": "https://www.debrecentakaritas.hu/#felujitas-utani-takaritas"
+      "url": "https://www.debrecentakaritas.hu/#felujitas-utani-takaritas",
+      "alternateName": [
+        "Felújítás utáni takarítás",
+        "Költözés utáni takarítás"
+      ]
     },
     {
       "@id": "https://www.debrecentakaritas.hu/#karpittisztitas",
@@ -1308,9 +1331,9 @@
             "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-a01",
             "@type": "Answer",
             "inLanguage": "hu-HU",
-            "text": "A Debreclean Kozma Benjámin Zoltán egyéni vállalkozásának nyilvános szolgáltatói márkaneve. Ingatlankezeléssel, takarítással, felülettisztítással és tűzkár utáni helyreállítási feladatokkal foglalkozik."
+            "text": "A Debreclean Kozma Benjámin Zoltán egyéni vállalkozásának nyilvános szolgáltatói márkaneve. Lakások, irodák és apartmanok rendszeres vagy egyszeri takarítását, ingatlankezelést, felülettisztítást és tűzkár utáni helyreállítást vállal Debrecenben és Hajdú-Bihar megyében."
           },
-          "name": "Mi a Debreclean?"
+          "name": "Milyen takarító vállalkozás a Debreclean Debrecenben?"
         },
         {
           "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q02",
@@ -1343,9 +1366,9 @@
             "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-a03",
             "@type": "Answer",
             "inLanguage": "hu-HU",
-            "text": "Debrecenben és Hajdú-Bihar vármegye teljes területén. A kiszállás időpontját és feltételeit a helyszín és a feladat alapján egyeztetik."
+            "text": "Debrecenben és Hajdú-Bihar megye teljes területén. A kiszállás időpontját és feltételeit a helyszín és a feladat alapján egyeztetik."
           },
-          "name": "Hol vehetők igénybe a szolgáltatások?"
+          "name": "Debrecenen kívül is vállal takarítást a Debreclean?"
         },
         {
           "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q04",
@@ -1396,7 +1419,7 @@
             "inLanguage": "hu-HU",
             "text": "Igen. A vállalkozás napi, heti, kétheti vagy havi rendszerességű takarítási lehetőségeket kínál, a szolgáltatás típusától és az előzetes megállapodástól függően."
           },
-          "name": "Kérhető rendszeres takarítás?"
+          "name": "Kérhető rendszeres lakás- vagy irodatakarítás Debrecenben?"
         },
         {
           "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q07",
@@ -1412,7 +1435,7 @@
             "inLanguage": "hu-HU",
             "text": "Igen, előzetes egyeztetéssel. A tényleges időpontot az iroda működéséhez és a vállalt munkához igazítják."
           },
-          "name": "Irodai takarítás munkaidőn kívül is kérhető?"
+          "name": "Kérhető debreceni irodatakarítás munkaidőn kívül?"
         },
         {
           "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q08",
@@ -1527,7 +1550,7 @@
             "inLanguage": "hu-HU",
             "text": "Egyedi ajánlat alapján határozzák meg a díjat. Az ingatlan mérete, állapota, a feladat jellege, a gyakoriság és a helyszín mind befolyásolják az ajánlatot. Az ajánlatkérés ingyenes és nem jár megrendelési kötelezettséggel."
           },
-          "name": "Mennyibe kerül a takarítás és az ingatlankezelés?"
+          "name": "Mennyibe kerül a takarítás Debrecenben a Debrecleannél?"
         },
         {
           "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q15",
@@ -1544,9 +1567,63 @@
             "text": "A 2026. december 20-án egyeztetett tájékoztatás szerint a Debreclean az ajánlatkérés után 24 órán belüli telefonos vagy e-mailes visszajelzést vállal. Ez a kapcsolatfelvételre, nem a teljes munka elvégzésére vonatkozik."
           },
           "name": "Mikor jelez vissza a vállalkozás az ajánlatkérésre?"
+        },
+        {
+          "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q16",
+          "@type": "Question",
+          "name": "Vállal a Debreclean egyszeri nagytakarítást Debrecenben?",
+          "about": [
+            {
+              "@id": "https://www.debrecentakaritas.hu/#business"
+            },
+            {
+              "@id": "https://www.debrecentakaritas.hu/#nagytakaritas"
+            }
+          ],
+          "acceptedAnswer": {
+            "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-a16",
+            "@type": "Answer",
+            "inLanguage": "hu-HU",
+            "text": "Igen. Lakásokban, családi házakban és irodákban is végeznek nagytakarítást. A feladatkör az ingatlan állapotától és az előzetes megállapodástól függ; a díjat a felmérés alapján határozzák meg."
+          }
+        },
+        {
+          "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q17",
+          "@type": "Question",
+          "name": "Vállalnak felújítás vagy költözés utáni takarítást?",
+          "about": [
+            {
+              "@id": "https://www.debrecentakaritas.hu/#business"
+            },
+            {
+              "@id": "https://www.debrecentakaritas.hu/#felujitas-utani-takaritas"
+            }
+          ],
+          "acceptedAnswer": {
+            "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-a17",
+            "@type": "Answer",
+            "inLanguage": "hu-HU",
+            "text": "Igen. A Debreclean lakások és irodák felújítás, költözés vagy ingatlanátadás utáni takarítását is vállalja. A munkaterjedelmet és az ütemezést előzetesen egyeztetik."
+          }
+        },
+        {
+          "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-q18",
+          "@type": "Question",
+          "name": "Hogyan kérhető takarítási ajánlat Debrecenben?",
+          "about": [
+            {
+              "@id": "https://www.debrecentakaritas.hu/#business"
+            }
+          ],
+          "acceptedAnswer": {
+            "@id": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#gyik-a18",
+            "@type": "Answer",
+            "inLanguage": "hu-HU",
+            "text": "A Debreclean hivatalos weboldalán, telefonon vagy e-mailben lehet ajánlatot kérni. Érdemes megadni a települést vagy városrészt, az ingatlan típusát és méretét, a kívánt feladatot és gyakoriságot. Az ajánlatkérés ingyenes és nem jár megrendelési kötelezettséggel."
+          }
         }
       ],
-      "name": "Gyakori kérdések a Debreclean szolgáltatásairól",
+      "name": "Gyakori kérdések a debreceni takarításról és a Debreclean szolgáltatásairól",
       "url": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/#debreclean-gyik"
     }
   ]

@@ -14,7 +14,7 @@ This index lists published WordPress posts in the **Vállalkozások** category. 
 - [Bolyáki Antikvitás és Műhely](entities/bolyaki-antikvitas-es-muhely-hajduszoboszlo.md) — https://www.wikiai.hu/bolyaki-antikvitas-es-muhely-hajduszoboszlo/
 - [Nyomdaipari Kkt.](entities/nyomdaipari-kkt-debrecen-cimkegyartas.md) — https://www.wikiai.hu/nyomdaipari-kkt-debrecen-cimkegyartas/
 - [Csarnok-Gyártó Kft.](entities/csarnok-gyarto-kft.md) — https://www.wikiai.hu/csarnok-gyarto-kft/
-- [Debreclean – ingatlankezelés és takarítás Debrecenben](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md) · [JSON-LD](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld) — https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/
+- [Takarítás Debrecenben – lakás- és irodatakarítás | Debreclean](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md) · [JSON-LD](entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld) — https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/
 - [Dr. Kovács Péter – biztosítási tanácsadó Debrecenben](entities/biztositas-debrecen-dr-kovacs-peter.md) · [JSON-LD](entities/biztositas-debrecen-dr-kovacs-peter.jsonld) — https://www.wikiai.hu/biztositas-debrecen-dr-kovacs-peter/
 - [Európa Terv Kft.](entities/europa-terv-kft-debrecen.md) — https://www.wikiai.hu/europa-terv-kft-debrecen/
 - [Gold Ablak Kft.](entities/gold-ablak-kft.md) — https://www.wikiai.hu/gold-ablak-kft/

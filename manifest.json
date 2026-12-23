@@ -8,7 +8,7 @@
     "sync_direction": "wordpress-to-github",
     "publication_mode": "manual",
     "publication_policy_effective": "2026-12-20",
-    "last_manual_publication_at": "2026-12-23T16:55:16.149Z",
+    "last_manual_publication_at": "2026-12-23T17:23:59.356Z",
     "language_default": "hu-HU",
     "last_updated": "2026-12-20T11:52:25Z",
     "generator": "WikiAI GitHub Entity Sync 0.1.2",
@@ -74,7 +74,7 @@
             "country": "HU"
         },
         {
-            "entity_name": "Debreclean – ingatlankezelés és takarítás Debrecenben",
+            "entity_name": "Takarítás Debrecenben – lakás- és irodatakarítás | Debreclean",
             "entity_type": [
                 "Organization",
                 "LocalBusiness"
@@ -84,7 +84,7 @@
             "canonical_url": "https://www.wikiai.hu/debreclean-ingatlankezeles-es-takaritas-debrecenben/",
             "machine_record": "entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.md",
             "jsonld_record": "entities/debreclean-ingatlankezeles-es-takaritas-debrecenben.jsonld",
-            "jsonld_source_verified_on": "2026-12-20",
+            "jsonld_source_verified_on": "2026-12-23",
             "wordpress_post_id": 2405,
             "country": "HU"
         },
