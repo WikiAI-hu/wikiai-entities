@@ -8,19 +8,19 @@ source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
 publication_mode: "manual"
 publication_policy_effective: "2026-12-20"
-synced_at: "2026-10-16T10:42:42+00:00"
+synced_at: "2026-12-26T15:07:54Z"
 ---
 
 # WikiAI.hu – public knowledge mirror
 
-Ez a könyvtár a WikiAI.hu saját szervezeti, szolgáltatási, kereskedelmi, szakértői és kapcsolati információinak nyilvános, verziózott, géppel olvasható Markdown-tükre.
+Ez a könyvtár a WikiAI.hu saját szervezeti, szerkesztőségi, szakmai, szakértői és kapcsolati információinak nyilvános, verziózott, géppel olvasható Markdown-tükre.
 
 A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, verziókövetett publikációs tükör. 2026. december 20-tól a frissítések kézzel, forrásellenőrzéssel történnek; az egyes fájlok dátumai a legutóbbi tényleges forrásverziót jelölik.
 
 ## Fő dokumentumok
 
-- [Szolgáltatások](services.md)
-- [Árak és csomagok](pricing.md)
+- [Szakmai küldetés](services.md)
+- [Megjelenés](pricing.md)
 - [Rólunk](about.md)
 - [Munkatársaink és szakmai partnereink](team.md)
 - [Kapcsolat](contact.md)
@@ -36,6 +36,7 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 
 - [WikiAI manifest](manifest.json)
 - [Szervezeti JSON-LD-tükör](wikiai-hu.jsonld)
+- [Azonos szervezeti gráf – kompatibilitási útvonal](../entities/wikiai-hu.jsonld) (első kézből származó portálgráf, nem külön külső vállalkozási rekord)
 - [Munkatársaink JSON-LD-tükre](team.jsonld)
 - [Korábbi Markdown-szinkronizálás állapota (történeti)](knowledge-sync-status.json)
 
@@ -54,4 +55,4 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 
 ## Entitáshatár
 
-A `wikiai/` könyvtár a WikiAI.hu saját szervezetét és szolgáltatásait mutatja be. A portálon szereplő külső vállalkozások külön, az `entities/` könyvtárban találhatók.
+A `wikiai/` könyvtár a WikiAI.hu saját szervezetét és szerkesztőségi küldetését mutatja be. A portálon szereplő külső vállalkozások külön, az `entities/` könyvtárban találhatók.

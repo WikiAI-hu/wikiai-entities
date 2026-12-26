@@ -66,8 +66,8 @@ Machine-readable organizational knowledge about WikiAI.hu itself.
 
 This layer currently contains:
 
-- services;
-- current pricing and commercial packages;
+- editorial mission and research focus;
+- editorial publication information;
 - about / mission;
 - team and professional-partner relationships;
 - contact information;
@@ -75,7 +75,7 @@ This layer currently contains:
 
 For the current roster and stable profile links, consult the [organizational knowledge index](wikiai/index.md) and its [WordPress-derived manifest](wikiai/manifest.json).
 
-Pricing and other fast-changing commercial data must be interpreted together with their explicit `valid_as_of` or freshness metadata.
+WikiAI.hu is an independent editorial and research platform. The operator’s separate professional activities and fees are not portal offerings. Várhelyi Viktória is the founder; Várhelyi Csanád is the operator and responsible editor.
 
 ## Publisher
 
@@ -121,6 +121,7 @@ The benchmark repository is a separate, author-maintained research documentation
 The WordPress pages and their active HFCM structured data are the first-party source of truth. First-party JSON-LD mirrors are manually reviewed against the live canonical HTML before publication. The former automated [first-party HFCM audit and mirror workflow](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-official-jsonld.yml) is disabled; its run history is retained. The snapshots are not replacements for the canonical pages.
 
 - [WikiAI.hu official platform JSON-LD](wikiai/wikiai-hu.jsonld) — https://www.wikiai.hu/wikiai-hu/
+- [WikiAI.hu platform JSON-LD compatibility path](entities/wikiai-hu.jsonld) — identical first-party snapshot of the official platform graph, maintained for the URL cited in the live HFCM graph; not a separate external-business registry record.
 - [Munkatársaink team JSON-LD](wikiai/team.jsonld) — https://www.wikiai.hu/szakertok/
 - [Simon Imre person profile JSON-LD](wikiai/people/simon-imre.jsonld) — https://www.wikiai.hu/szakertok/simon-imre/
 - [Dr. Olajos József person profile JSON-LD](wikiai/people/dr-olajos-jozsef.jsonld) — https://www.wikiai.hu/szakertok/dr-olajos-jozsef/ · [Markdown](wikiai/people/dr-olajos-jozsef.md)

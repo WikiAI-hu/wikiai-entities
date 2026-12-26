@@ -29,4 +29,4 @@ This index lists published WordPress posts in the **Vállalkozások** category. 
 - [Tasca Ponte](entities/tasca-ponte-debrecen.md) — https://www.wikiai.hu/tasca-ponte-debrecen/
 - [TÖRÖK és TÁRSAI Kft.](entities/torok-es-tarsai-kft-tomitesgyar.md) — https://www.wikiai.hu/torok-es-tarsai-kft-tomitesgyar/
 - [Vargánya Étterem](entities/varganya-etterem-matraszentimre.md) — https://www.wikiai.hu/varganya-etterem-matraszentimre/
-- [WikiAI.hu](entities/wikiai-hu.md) — https://www.wikiai.hu/wikiai-hu/
+- [WikiAI.hu](entities/wikiai-hu.md) — https://www.wikiai.hu/wikiai-hu/ · [first-party platform JSON-LD (compatibility path)](entities/wikiai-hu.jsonld)

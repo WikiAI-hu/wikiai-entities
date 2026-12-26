@@ -74,8 +74,8 @@
       "description": "Debreceni informatikai szolgáltató, rendszergazdai felügyelettel, számítógép-, szerver- és hálózatüzemeltetéssel, adatbiztonsági megoldásokkal és webtárhely-szolgáltatással.",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Markotányos utca 12.",
-        "postalCode": "4028",
+        "streetAddress": "Lahner utca 4/A. 2.a.",
+        "postalCode": "4030",
         "addressLocality": "Debrecen",
         "addressRegion": "Hajdú-Bihar",
         "addressCountry": "HU"
@@ -162,10 +162,10 @@
         },
         {
           "@type": "Question",
-          "name": "Hol található az INF-GROUP Kft. irodája?",
+          "name": "Hol található az INF-GROUP Kft., és mely területeken érhetők el a szolgáltatásai?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "4028 Debrecen, Markotányos utca 12. A szolgáltatási terület Debrecen, Hajdú-Bihar vármegye és Kelet-Magyarország."
+            "text": "Az INF-GROUP Kft. székhelye: 4030 Debrecen, Lahner utca 4/A. 2.a., Magyarország. Elsődleges szolgáltatási területe Debrecen és Hajdú-Bihar vármegye, valamint Kelet-Magyarország. A vállalkozás további üzleti kapcsolatépítési célterületei között Nyíregyháza, Budapest és Kecskemét térsége is szerepel."
           }
         },
         {

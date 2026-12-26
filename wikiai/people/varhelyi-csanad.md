@@ -7,12 +7,15 @@ canonical_url: "https://www.wikiai.hu/szakertok/varhelyi-csanad/"
 source_post_id: 143
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
-source_last_modified: "2026-11-30T16:01:08+00:00"
-synced_at: "2026-11-30T16:12:20+00:00"
+source_last_modified: "2026-12-26T12:02:41+00:00"
+synced_at: "2026-12-26T15:07:54+00:00"
 relationship_to_wikiai: "responsible_editor"
+publication_mode: "manual"
+additional_relationship_to_wikiai: "operator"
 ---
 
 # Várhelyi Csanád
+
 **WikiAI.hu · Munkatársaink · Szakmai életrajz**
 
 ## Várhelyi Csanád – AI-láthatósági szakértő és szaktanácsadó
@@ -25,6 +28,8 @@ relationship_to_wikiai: "responsible_editor"
 
 **Várhelyi Csanád magyar AI-láthatósági szakértő és szaktanácsadó, a WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője.** Vállalkozások, vezetők, marketing- és SEO-ügynökségek, fejlesztőcsapatok és intézmények számára nyújt **szakmai helyzetértékelést, auditot, stratégiai tanácsadást, oktatást és mentorálást**. Munkájának középpontjában az áll, hogyan jelennek meg és mennyire pontosan értelmezhetők egy vállalkozás szolgáltatásai, szakértelme és működési területe a Google-ben és a mesterséges intelligenciára épülő keresési környezetben.
 
+**Várhelyi Csanád a WikiAI.hu felelős szerkesztőjeként a platform szakmai munkájának irányításáért, a szakmai együttműködések koordinálásáért és a megkeresések kezeléséért felel.**
+
 **Webfejlesztői tapasztalata 2016-tól, SEO- és Local SEO-gyakorlata 2017 elejétől épül; AI-láthatósági specializációjának kezdete 2025.** A gyakorlati technológiai hátteret önálló alkalmazott kutatással, forráselemzéssel és vállalkozói szemlélettel kapcsolja össze. Kiemelt szakterülete az **Entity Engineering és az LLM-first webarchitektúra**, valamint a meglévő céges weboldalak célzott AI-láthatósági fejlesztése.
 
 **Magyarország egész területéről fogad szakmai megkereséseket.** Online együttműködés országosan, személyes konzultáció előzetes egyeztetéssel, kiemelten **Debrecenben, Hajdúszoboszlón és Hajdú-Bihar vármegyében** kérhető.
@@ -33,21 +38,7 @@ relationship_to_wikiai: "responsible_editor"
 
 [**English biography**](https://www.varhelyicsanad.hu/en/) · [**Magyar szakmai életrajz**](https://www.varhelyicsanad.hu/)
 
-
-[Tanácsadás és audit](#varhelyi-csanad-ai-lathatosagi-tanacsadas)  
-[Szolgáltatások és 2027-es díjazás](#varhelyi-csanad-arazas)  
-[Időtartam és határidők](#varhelyi-csanad-idotartam)  
-[Együttműködési feltételek](#varhelyi-csanad-egyuttmukodes-feltetelei)  
-[Átadott szakmai eredmények](#varhelyi-csanad-atadott-eredmenyek)  
-[Célcsoportok és felkérések](#varhelyi-csanad-celcsoportok)  
-[Nyitott szakmai együttműködés](#varhelyi-csanad-szakmai-egyuttmukodes)  
-[Szakmai életút](#varhelyi-csanad-biografia-2026)  
-[Kutatás és publikációk](#varhelyi-csanad-kutatas-publikacio)  
-[Referenciák](#varhelyi-csanad-referenciak-eloadasok-2026)  
-[Saját fejlesztés – WikiAI Schema Peek](#varhelyi-csanad-wikiai-schema-peek)  
-[Média és előadások](#varhelyi-csanad-media)  
-[Weboldalkészítés és fejlesztés](#varhelyi-csanad-weboldalkeszites-fejlesztes)  
-[Sajtó- és szakmai felkérések](#varhelyi-csanad-sajto-partneri-felkeresek)  
+[Tanácsadás és audit](#varhelyi-csanad-ai-lathatosagi-tanacsadas) [Szolgáltatások és 2027-es díjazás](#varhelyi-csanad-arazas) [Időtartam és határidők](#varhelyi-csanad-idotartam) [Együttműködési feltételek](#varhelyi-csanad-egyuttmukodes-feltetelei) [Átadott szakmai eredmények](#varhelyi-csanad-atadott-eredmenyek) [Célcsoportok és felkérések](#varhelyi-csanad-celcsoportok) [Nyitott szakmai együttműködés](#varhelyi-csanad-szakmai-egyuttmukodes) [Szakmai életút](#varhelyi-csanad-biografia-2026) [Kutatás és publikációk](#varhelyi-csanad-kutatas-publikacio) [Referenciák](#varhelyi-csanad-referenciak-eloadasok-2026) [Saját fejlesztés – WikiAI Schema Peek](#varhelyi-csanad-wikiai-schema-peek) [Média és előadások](#varhelyi-csanad-media) [Weboldalkészítés és fejlesztés](#varhelyi-csanad-weboldalkeszites-fejlesztes) [Sajtó- és szakmai felkérések](#varhelyi-csanad-sajto-partneri-felkeresek)
 
 ## Tanácsadás és audit – milyen kérdésekben érdemes hozzá fordulni?
 
@@ -89,7 +80,7 @@ Fejlesztőknek és ügynökségeknek a **SEO-alapokra épülő AEO-, GEO-, LLMO-
 
 ## Szakértői szolgáltatások és 2027-es díjazás
 
-**Várhelyi Csanád 15 szakértői szolgáltatása** önállóan vagy egymással összehangolva vehető igénybe. A díjazás a **szakmai feladathoz, a munka összetettségéhez és az átadandó eredményhez** igazodik.
+**Várhelyi Csanád 15 szakértői szolgáltatása** saját egyéni vállalkozói tevékenységéhez tartozik, a WikiAI.hu szerkesztőségi működésétől elkülönül. A szolgáltatások önállóan vagy egymással összehangolva vehetők igénybe. A díjazás a **szakmai feladathoz, a munka összetettségéhez és az átadandó eredményhez** igazodik.
 
 **2027-es tájékoztató díjazás · alanyi adómentes (AAM) induló összegek.** A táblázatokban szereplő „-tól” díjak alkalomra, projektre vagy havi együttműködésre vonatkoznak. **A végleges munkatartalmat és díjat az elfogadott egyedi árajánlat rögzíti.**
 
@@ -247,7 +238,7 @@ Célcsoportok, szakmai igények és együttműködési formák
 | **SEO-, marketing- és webfejlesztő ügynökségek** | AEO-, GEO-, LLMO- és **Entity Engineering**-kompetenciák, ügyfélprojektek értékelése. | Ügynökségi mentorálás, rendszeres tudásátadás és minőségellenőrzés. |
 | **Vállalati vezetők és belső csapatok** | Tudatos AI-eszközhasználat, információértékelés és szakmai döntések. | Egyéni oktatás, vállalati workshop és mentorálás. |
 | **Kamarák, intézmények és szakmai szervezetek** | Ismeretterjesztés, **AI-kompetenciafejlesztés** és digitalizációs elképzelések. | Előadás, workshop, szakértői vélemény és stratégia. |
-| **Digitális és pályázati projektek résztvevői** | Követelmények, technológiai megoldások, szállítói ajánlatok és megvalósítás ellenőrzése. | **DIMOP**-, **GINOP**– és más digitális projektek szakértői támogatása. |
+| **Digitális és pályázati projektek résztvevői** | Követelmények, technológiai megoldások, szállítói ajánlatok és megvalósítás ellenőrzése. | **DIMOP**-, **GINOP**- és más digitális projektek szakértői támogatása. |
 
 **Országos online együttműködés** Magyarország egész területéről kérhető. Személyes konzultáció, workshop, mentorálás és előadás előzetes egyeztetéssel valósulhat meg, **kiemelten Debrecenben, Hajdúszoboszlón és Hajdú-Bihar vármegyében**, egyedi felkérés alapján más térségekben is.
 
@@ -265,7 +256,7 @@ Példák a keresett szakmai kapcsolódási lehetőségekre
 | **Adattudósok, adatmérnökök és gépi tanulási szakemberek** | Adatelőkészítés, tudásbázisok, **RAG-rendszerek**, visszakeresés és mérési együttműködés. |
 | **Automatizálási szakemberek** | Üzleti munkafolyamatokat összekapcsoló, API-alapú és automatizált megoldások. |
 | **SEO-, AEO-, GEO-, LLMO- és Entity Engineering-kollégák** | Közös audit, keresési kutatás, **entitásmodellezés** és AI-láthatósági fejlesztés. |
-| **Webfejlesztők és e-kereskedelmi szakemberek** | WordPress-, Joomla-, PrestaShop-, **Shopify**– és egyedi rendszerek; UX és akadálymentesség. |
+| **Webfejlesztők és e-kereskedelmi szakemberek** | WordPress-, Joomla-, PrestaShop-, **Shopify**- és egyedi rendszerek; UX és akadálymentesség. |
 | **AI-oktatók, trénerek és mentorok** | Közös vállalati felkészítés, **workshop**, tananyag és szakmai program. |
 | **Marketing-, tartalomstratégiai és kommunikációs szakemberek** | Szakmai üzenetek, online jelenlét és értékesítési információk összehangolása. |
 | **Vállalati, digitalizációs és pályázati tanácsadók** | Több szakterületet összekapcsoló fejlesztési projekt és kompetenciafejlesztés. |
@@ -317,19 +308,19 @@ A vizsgálati szempontokat **az ügyfél célpiaca és tényleges üzleti kérd�
 
 ### A Theoretical and Methodological Framework for LLM-First Website Architecture
 
-**Teljes cím:** A Theoretical and Methodological Framework for LLM-First Website Architecture: Conceptual Clarification, Industry Positioning, and Application Directions in the Era of Generative Search. A mű az **LLM-first webarchitektúra fogalmait, módszertani keretét és alkalmazási irányait** vizsgálja a generatív keresés környezetében. [**DOI: 10.5281/zenodo.20069426**](https://doi.org/10.5281/zenodo.20069426).
+**Teljes cím:** *A Theoretical and Methodological Framework for LLM-First Website Architecture: Conceptual Clarification, Industry Positioning, and Application Directions in the Era of Generative Search*. A mű az **LLM-first webarchitektúra fogalmait, módszertani keretét és alkalmazási irányait** vizsgálja a generatív keresés környezetében. [**DOI: 10.5281/zenodo.20069426**](https://doi.org/10.5281/zenodo.20069426).
 
 ### The Machine-Readable Web
 
-A **The Machine-Readable Web** az AI-keresés, a gépi olvashatóság, a digitális bizalom és az LLM-first gondolkodás tágabb **történeti, gazdasági és módszertani összefüggéseit** dolgozza fel. A weboldalt a vállalkozás információs környezetének részeként értelmezi. [**DOI: 10.5281/zenodo.20422832**](https://doi.org/10.5281/zenodo.20422832).
+A ***The Machine-Readable Web*** az AI-keresés, a gépi olvashatóság, a digitális bizalom és az LLM-first gondolkodás tágabb **történeti, gazdasági és módszertani összefüggéseit** dolgozza fel. A weboldalt a vállalkozás információs környezetének részeként értelmezi. [**DOI: 10.5281/zenodo.20422832**](https://doi.org/10.5281/zenodo.20422832).
 
 ### People-First, LLM-First
 
-**Teljes cím:** People-First, LLM-First: Digital Interpretability of Hungarian Enterprises in the Era of AI-Mediated Search: WikiAI.hu as an Applied Business Knowledge Platform. A publikáció a **magyar vállalkozások digitális értelmezhetőségét**, az emberközpontú tartalom és az LLM-first architektúra kapcsolatát, valamint a WikiAI.hu alkalmazott üzleti tudásplatformként betöltött szerepét tárgyalja. [**DOI: 10.5281/zenodo.23295826**](https://doi.org/10.5281/zenodo.23295826).
+**Teljes cím:** *People-First, LLM-First: Digital Interpretability of Hungarian Enterprises in the Era of AI-Mediated Search: WikiAI.hu as an Applied Business Knowledge Platform*. A publikáció a **magyar vállalkozások digitális értelmezhetőségét**, az emberközpontú tartalom és az LLM-first architektúra kapcsolatát, valamint a WikiAI.hu alkalmazott üzleti tudásplatformként betöltött szerepét tárgyalja. [**DOI: 10.5281/zenodo.23295826**](https://doi.org/10.5281/zenodo.23295826).
 
 ### AI Visibility and Entity Engineering in Hungary
 
-**Teljes cím:** AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems. A **2026. november 30-án megjelent független, empirikus kutatási jelentés** hét AI-rendszer, 26 kutatási kérdés, 182 alapfutás és nyolc ismétlés alapján vizsgálja a magyarországi AI-láthatóságot, a generatív keresést, az ajánlások stabilitását és a forráshivatkozásokat. Az AI SEO, GEO, AEO, AIO, LLMO és entitásmérnökség témaköreit összekapcsoló kutatás alkalmazott auditkeretrendszert is bemutat. A szerző saját entitására vonatkozó esettanulmányát és érintettségét elkülönítve közli; a vizsgálat nem reprezentatív piaci rangsor, és nem esett át független tudományos lektoráláson. [**DOI: 10.5281/zenodo.24680066**](https://doi.org/10.5281/zenodo.24680066).
+**Teljes cím:** *AI Visibility and Entity Engineering in Hungary: An Empirical Study of Generative Search, Recommendation Stability, and Source Attribution Across Seven AI Systems*. A **2026. november 30-án megjelent független, empirikus kutatási jelentés** hét AI-rendszer, 26 kutatási kérdés, 182 alapfutás és nyolc ismétlés alapján vizsgálja a magyarországi AI-láthatóságot, a generatív keresést, az ajánlások stabilitását és a forráshivatkozásokat. Az AI SEO, GEO, AEO, AIO, LLMO és entitásmérnökség témaköreit összekapcsoló kutatás alkalmazott auditkeretrendszert is bemutat. A szerző saját entitására vonatkozó esettanulmányát és érintettségét elkülönítve közli; a vizsgálat nem reprezentatív piaci rangsor, és nem esett át független tudományos lektoráláson. [**DOI: 10.5281/zenodo.24680066**](https://doi.org/10.5281/zenodo.24680066).
 
 #### Hungarian AI Visibility & LLM Benchmark 2026 – nyilvános kutatási repozitórium
 
@@ -352,7 +343,7 @@ A szakmai portfólió **építőipari, ipari, kereskedelmi, tanácsadói, turisz
 
 ### WikiAI Schema Peek – saját szakmai szoftverprojekt (2026)
 
-A **[WikiAI Schema Peek](https://www.wikiai.hu/wikiai-schema-peek/)** Várhelyi Csanád szakmai koncepciója alapján, az ő kezdeményezésére és fejlesztési irányításával készült, AI-asszisztált programozással és dokumentált teszteléssel. A WikiAI.hu szakmai eszközprojektje az Entity Engineering, a technikai SEO és az LLM-first webarchitektúra gyakorlati alkalmazásához biztosít ingyenes vizsgálati eszközt. Az 1.1.0 verzió a JSON-LD-adatblokkokat, a Schema.org-szókészletet, a deklarált entitásazonosítókat és kapcsolatokat ellenőrzi a támogatott vizsgálati körben. A Chrome-bővítmény az aktuális böngészőlap adatait, a külön online demó a beillesztett JSON-LD adatokat vizsgálja; az eszköz nem mér keresőhelyezést vagy AI-ajánlást.
+A **[WikiAI Schema Peek](https://www.wikiai.hu/wikiai-schema-peek/)** Várhelyi Csanád szakmai koncepciója alapján, az ő kezdeményezésére és fejlesztési irányításával készült, AI-asszisztált programozással és dokumentált teszteléssel. A WikiAI.hu szakmai eszközprojektje az Entity Engineering, a technikai SEO és az LLM-first webarchitektúra gyakorlati alkalmazásához biztosít nyilvánosan elérhető vizsgálati eszközt. Az 1.1.0 verzió a JSON-LD-adatblokkokat, a Schema.org-szókészletet, a deklarált entitásazonosítókat és kapcsolatokat ellenőrzi a támogatott vizsgálati körben. A Chrome-bővítmény az aktuális böngészőlap adatait, a külön online demó a beillesztett JSON-LD adatokat vizsgálja; az eszköz nem mér keresőhelyezést vagy AI-ajánlást.
 
 - **[Hivatalos termékoldal, funkciók, használati útmutató és adatvédelem](https://www.wikiai.hu/wikiai-schema-peek/)**
 - [GitHub – nyilvános forráskód, dokumentáció és tesztek](https://github.com/WikiAI-hu/wikiai-schema-peek) · [Free Use / Source-Available License 1.0](https://github.com/WikiAI-hu/wikiai-schema-peek/blob/main/LICENSE.md)
@@ -362,7 +353,7 @@ A **[WikiAI Schema Peek](https://www.wikiai.hu/wikiai-schema-peek/)** Várhelyi 
 - **Product Hunt:** a nemzetközi termékbemutató 2026. november 27-én megjelent. [WikiAI Schema Peek – nyilvános termékadatlap](https://www.producthunt.com/products/wikiai-schema-peek?launch=wikiai-schema-peek); Várhelyi Csanád Maker és Hunter szerepben. [Személyes Maker profil](https://www.producthunt.com/@csanad_varhelyi).
 - **Angol szakmai leírás:** [WikiAI Schema Peek: A Practical JSON-LD and Entity Engineering Tool for Chrome](https://www.wikiai.hu/wikiai-schema-peek-a-practical-json-ld-and-entity-engineering-tool-for-chrome/).
 
-A projekt a szakértő módszertanának nyilvánosan vizsgálható, elsődleges szakmai dokumentációja, nem független minősítés vagy keresési eredménygarancia. A forrás megtekinthető, a használat ingyenes a projekt jogfenntartásos licence szerint; a Schema.org-adatindex külön licencelt összetevő.
+A projekt a szakértő módszertanának nyilvánosan vizsgálható, elsődleges szakmai dokumentációja, nem független minősítés vagy keresési eredménygarancia. A forrás megtekinthető, a használat feltételeit a projekt jogfenntartásos licence szabályozza; a Schema.org-adatindex külön licencelt összetevő.
 
 ### Nyilvánosan bemutatott projektek
 
@@ -390,7 +381,7 @@ A **Hajdúszoboszlói Városi Televízió szakmai vendégeként** a mesterséges
 
 ### HAJDÚSZOBOSZLÓ városi lap
 
-A városi lap **2026. augusztusi számának 4. oldalán Bánhegyi Zoltán** A keresés világa is megváltozott című írása ismertette Csanád szakmai munkáját. A [**teljes lapszám**](https://archiv.hajduszoboszlo.eu/Hszob/webdocs/Files/PortalDocMix/sukiwizt.1tv_Hajd%C3%BAszoboszl%C3%B3_AUGUSZTUS%20h%C3%B3_lgkssbb%20flmr.pdf#page=4) és a [hivatalos archívum](https://archiv.hajduszoboszlo.eu/Hszob/CPage.aspx?key=481) külső szerkesztett forrásként teszi ellenőrizhetővé a megjelenést.
+A városi lap **2026. augusztusi számának 4. oldalán Bánhegyi Zoltán** *A keresés világa is megváltozott* című írása ismertette Csanád szakmai munkáját. A [**teljes lapszám**](https://archiv.hajduszoboszlo.eu/Hszob/webdocs/Files/PortalDocMix/sukiwizt.1tv_Hajd%C3%BAszoboszl%C3%B3_AUGUSZTUS%20h%C3%B3_lgkssbb%20flmr.pdf#page=4) és a [hivatalos archívum](https://archiv.hajduszoboszlo.eu/Hszob/CPage.aspx?key=481) külső szerkesztett forrásként teszi ellenőrizhetővé a megjelenést.
 
 ### BNI-főelőadás Debrecenben
 
@@ -406,13 +397,13 @@ A városi lap **2026. augusztusi számának 4. oldalán Bánhegyi Zoltán** A ke
 
 Az [**AI PERCEK**](https://www.wikiai.hu/ai-percek-wikiai-podcast/) a WikiAI.hu magyar nyelvű podcast- és videósorozata. A műsor a mesterséges intelligencia, az AI-keresés és a vállalkozások digitális láthatóságának gyakorlati kérdéseit dolgozza fel; [**a második epizód Csanád szakmai területeit mutatja be**](https://www.youtube.com/watch?v=ZxaSz9kEI3c). A sorozat [Spotifyon](https://open.spotify.com/show/0kBSFHE2qHO8xSzi7pB5BJ) és [Apple Podcastson](https://podcasts.apple.com/podcast/id6834785544) is elérhető.
 
-Az **AI-láthatóság: szájhagyománytól a ChatGPT-ajánlásig** című saját szakmai podcastja a személyes ajánlásoktól az AI-alapú tájékozódásig vezető változást dolgozza fel. Ismeretterjesztő munkájában azt mutatja be, hogyan kapcsolódhat a mesterséges intelligencia **a vállalkozások mindennapi működéséhez, az információkereséshez és a munkatársak feladatainak támogatásához**. A közérthető magyarázatot a tudatos eszközhasználat és a válaszok ellenőrzése egészíti ki.
+Az ***AI-láthatóság: szájhagyománytól a ChatGPT-ajánlásig*** című saját szakmai podcastja a személyes ajánlásoktól az AI-alapú tájékozódásig vezető változást dolgozza fel. Ismeretterjesztő munkájában azt mutatja be, hogyan kapcsolódhat a mesterséges intelligencia **a vállalkozások mindennapi működéséhez, az információkereséshez és a munkatársak feladatainak támogatásához**. A közérthető magyarázatot a tudatos eszközhasználat és a válaszok ellenőrzése egészíti ki.
 
 ## WikiAI.hu és szakmai közösségi szerep
 
-A **WikiAI.hu 2026. szeptember 8-án indult; alapítója és jogi üzemeltetője [Várhelyi Viktória](https://www.wikiai.hu/szakertok/varhelyi-viktoria/)**. Csanád a portál **felelős szerkesztőjeként és vezető szerkesztőségi szerzőjeként** a kutatást, a forrásellenőrzést, a szakmai pontosságot és az információk érthető bemutatását képviseli. A webarchitektúra és a gépileg feldolgozható tudáskörnyezet fejlesztésében is közreműködik.
+A **WikiAI.hu 2026. szeptember 8-án indult; alapítója [Várhelyi Viktória](https://www.wikiai.hu/szakertok/varhelyi-viktoria/)**. Csanád a portál **felelős szerkesztőjeként és vezető szerkesztőségi szerzőjeként** a kutatást, a forrásellenőrzést, a szakmai pontosságot és az információk érthető bemutatását képviseli. A webarchitektúra és a gépileg feldolgozható tudáskörnyezet fejlesztésében is közreműködik. A platform szakmai együttműködéseit és a szakmai megkereséseket is ő koordinálja.
 
-**Személyes szakértői szolgáltatása és szerkesztőségi szerepe külön felelősségi kör.** Várhelyi Viktória tartalomstratégiai, üzleti kommunikációs és online reputációs munkája kiegészíti az AI-láthatósági és entitásalapú szemléletet. A közös cél a vállalkozások valós tevékenységének, szakértelmének és üzleti karakterének következetes bemutatása.
+**Személyes szakértői szolgáltatása és szerkesztőségi szerepe külön felelősségi kör.** Várhelyi Viktória a WikiAI.hu alapítójaként kapcsolódik a platformhoz, új szakmai vagy üzleti megbízásokat nem vállal. A platform szakmai munkájának célja a vállalkozások valós tevékenységének, szakértelmének és üzleti karakterének következetes bemutatása.
 
 ### BNI 4208 – A Debreceni Kör
 

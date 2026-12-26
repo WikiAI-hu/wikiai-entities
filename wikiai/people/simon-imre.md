@@ -8,16 +8,15 @@ entity_id: "https://www.wikiai.hu/szakertok/simon-imre/#person"
 source_post_id: 1334
 source_of_truth: "wordpress"
 sync_direction: "wordpress-to-github"
-source_last_modified: "2026-10-09T15:39:06Z"
-synced_at: "2026-10-09T15:40:55Z"
+source_last_modified: "2026-12-26T14:27:20+00:00"
+synced_at: "2026-12-26T15:07:54+00:00"
 relationship_to_wikiai: "external_professional_partner"
 related_organization: "INF-GROUP Kft."
 professional_title: "INF-GROUP Kft. tulajdonosa és ügyvezetője"
+publication_mode: "manual"
 ---
 
 # Simon Imre
-
-Kanonikus szakmai profil: https://www.wikiai.hu/szakertok/simon-imre/
 
 **WikiAI.hu · Munkatársaink · Külső együttműködő szakmai partner**
 
@@ -90,17 +89,11 @@ Nyilvános szakmai hivatkozás: [INF-GROUP Kft. – Modern Vállalkozások Progr
 A személyes szakmai referenciaanyagban szereplő kiemelt megbízások és együttműködések:
 
 - **Országos Gyermekvédelmi Szakszolgálat:** központi rendszergazdai tevékenység és több megyére kiterjedő webhosting-feladatok.
-
 - **Hajdú-Bihar megyei Területi Gyermekvédelmi Szakszolgálat:** rendszergazdai felügyelet és webhosting.
-
 - [Nyírbéltek Nagyközség Önkormányzata](https://nyirbeltek.hu/): informatikai rendszergazdai szolgáltatások, webhosting és adatmentési feladatok.
-
 - [Folkem Kft.](https://folkem.hu/): nyomdaipari és csomagolástechnikai vállalkozás informatikai felügyelete és webhostingja.
-
 - [Európa Terv Kft.](https://europaterv.eu/): vállalati IT-rendszerek felügyelete, karbantartása és kapcsolódó tárhelyszolgáltatások.
-
 - [ICE-STAR Szerviz Kft.](https://www.icestarszerviz.hu/hu): hűtés- és légtechnikai vállalkozás rendszergazdai támogatása és webhostingja.
-
 - [Bákonyi Ügyvédi Iroda](https://drbakonyi.hu/): informatikai rendszerfelügyelet, webhosting és szerver-helyreállítási feladatok.
 
 A referenciák a különböző üzleti és intézményi környezetekben megszerzett informatikai tapasztalatot mutatják be. Nem jelentenek tulajdonosi vagy szervezeti összetartozást az érintett vállalkozásokkal és intézményekkel.
@@ -169,7 +162,7 @@ Simon Imre és az INF-GROUP Kft. elsősorban **mikro-, kis- és középvállalko
 
 ### Hol található az INF-GROUP Kft., és mely területeken érhetők el a szolgáltatásai?
 
-Az INF-GROUP Kft. debreceni irodája a **4028 Debrecen, Markotányos utca 12.** szám alatt található. Elsődleges szolgáltatási területe **Debrecen és Hajdú-Bihar vármegye**, valamint Kelet-Magyarország. A vállalkozás további üzleti kapcsolatépítési célterületei között Nyíregyháza, Budapest és Kecskemét térsége is szerepel.
+Az INF-GROUP Kft. székhelye: **4030 Debrecen, Lahner utca 4/A. 2.a., Magyarország**. Elsődleges szolgáltatási területe **Debrecen és Hajdú-Bihar vármegye**, valamint Kelet-Magyarország. A vállalkozás további üzleti kapcsolatépítési célterületei között Nyíregyháza, Budapest és Kecskemét térsége is szerepel.
 
 ### Milyen szakmai referenciákkal rendelkezik Simon Imre és az INF-GROUP Kft.?
 

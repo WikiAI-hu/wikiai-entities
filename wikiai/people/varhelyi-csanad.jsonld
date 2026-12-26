@@ -8,11 +8,11 @@
       "name": "Várhelyi Csanád – AI-láthatósági szakértő és tanácsadó | WikiAI.hu",
       "headline": "Várhelyi Csanád – AI-láthatósági szakértő és szaktanácsadó",
       "alternateName": "Csanád Várhelyi – AI Visibility Expert & Consultant",
-      "description": "Várhelyi Csanád magyar mesterséges intelligencia szakember, AI-láthatósági szakértő és szaktanácsadó, AI-oktató, Entity Engineering szakember, független alkalmazott AI- és LLM-kutató, valamint a WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője. Szakmai profil, életút, publikációk, referenciák, szolgáltatások és 2027-es díjazás.",
+      "description": "Várhelyi Csanád magyar mesterséges intelligencia szakember, AI-láthatósági szakértő és szaktanácsadó, AI-oktató, Entity Engineering szakember, független alkalmazott AI- és LLM-kutató, valamint a WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője. Szakmai profil, életút, publikációk, referenciák, saját egyéni vállalkozói szolgáltatások és azok 2027-es díjazása. A WikiAI.hu felelős szerkesztőjeként a platform szakmai munkájának irányításáért, a szakmai együttműködések koordinálásáért és a megkeresések kezeléséért felel.",
       "inLanguage": "hu-HU",
       "dateCreated": "2026-09-09T11:12:51+02:00",
       "datePublished": "2026-09-09T11:12:51+02:00",
-      "dateModified": "2026-11-30T12:49:59+01:00",
+      "dateModified": "2026-12-26T13:02:41+01:00",
       "isAccessibleForFree": true,
       "mainEntity": {
         "@type": "Person",
@@ -48,8 +48,8 @@
           "Responsible Editor and Lead Editorial Author at WikiAI.hu",
           "Egyéni vállalkozó"
         ],
-        "description": "Várhelyi Csanád magyar AI-láthatósági szakértő és szaktanácsadó, mesterséges intelligencia szakember, AI-oktató, Entity Engineering szakember, független alkalmazott AI- és LLM-kutató, LLM-first információarchitekturális szakértő. Szakterülete a SEO, Local SEO, AEO, GEO, LLMO, AIO, az AI-érthető webarchitektúra, a strukturált adatok, a tudásgráfok, az entitásalapú információs rendszerek és a vállalkozások digitális hitelességének fejlesztése. Webfejlesztéssel 2016-tól, keresőoptimalizálással 2017 elejétől, célzott AI-láthatósági specializációval 2025-től foglalkozik. 2026 közepétől szakmai tevékenységének meghatározó iránya az önálló AI-láthatósági szaktanácsadás, auditálás, stratégiai tervezés, oktatás és mentorálás. Megfelelő saját szakember hiányában egyedi egyeztetés alapján új céges weboldalak készítésére, meglévő weboldalak fejlesztésére és komplex AI-láthatósági megvalósításra is felkérhető. A WikiAI.hu felelős szerkesztőjeként és vezető szerkesztőségi szerzőjeként kutatási, forrásellenőrzési, tartalomalkotási és információarchitekturális feladatokat lát el.",
-        "disambiguatingDescription": "Magyar természetes személy, önálló AI-láthatósági szaktanácsadó és független alkalmazott kutató. A személy, saját egyéni vállalkozása, személyes szakmai referenciaoldala és a WikiAI.hu kiadói szervezete különálló, egymáshoz kapcsolódó entitások. Nem a WikiAI.hu jogi alapítója vagy üzemeltetője. Kutatói tevékenysége nem jelent egyetemi vagy akadémiai kinevezést.",
+        "description": "Várhelyi Csanád magyar AI-láthatósági szakértő és szaktanácsadó, mesterséges intelligencia szakember, AI-oktató, Entity Engineering szakember, független alkalmazott AI- és LLM-kutató, LLM-first információarchitekturális szakértő. Szakterülete a SEO, Local SEO, AEO, GEO, LLMO, AIO, az AI-érthető webarchitektúra, a strukturált adatok, a tudásgráfok, az entitásalapú információs rendszerek és a vállalkozások digitális hitelességének fejlesztése. Webfejlesztéssel 2016-tól, keresőoptimalizálással 2017 elejétől, célzott AI-láthatósági specializációval 2025-től foglalkozik. 2026 közepétől szakmai tevékenységének meghatározó iránya az önálló AI-láthatósági szaktanácsadás, auditálás, stratégiai tervezés, oktatás és mentorálás. Megfelelő saját szakember hiányában egyedi egyeztetés alapján új céges weboldalak készítésére, meglévő weboldalak fejlesztésére és komplex AI-láthatósági megvalósításra is felkérhető. A WikiAI.hu felelős szerkesztőjeként és vezető szerkesztőségi szerzőjeként kutatási, forrásellenőrzési, tartalomalkotási és információarchitekturális feladatokat lát el. A WikiAI.hu felelős szerkesztőjeként a platform szakmai munkájának irányításáért, a szakmai együttműködések koordinálásáért és a megkeresések kezeléséért felel.",
+        "disambiguatingDescription": "Magyar természetes személy, önálló AI-láthatósági szaktanácsadó és független alkalmazott kutató. A személy, saját egyéni vállalkozása, személyes szakmai referenciaoldala és a WikiAI.hu kiadói szervezete különálló, egymáshoz kapcsolódó entitások. A WikiAI.hu alapítója Várhelyi Viktória; Csanád a platform szakmai munkájáért felel. Kutatói tevékenysége nem jelent egyetemi vagy akadémiai kinevezést.",
         "identifier": [
           {
             "@type": "PropertyValue",
@@ -136,9 +136,6 @@
         },
         "memberOf": {
           "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#bni-4208"
-        },
-        "colleague": {
-          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
         },
         "hasCredential": {
           "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#ruander-credential"
@@ -841,7 +838,7 @@
       "alternateName": "WikiAI",
       "url": "https://www.wikiai.hu/",
       "foundingDate": "2026-09-08",
-      "description": "Magyar vállalkozások AI-láthatósági platformja és magyar nyelvű szakmai tudásplatform. A WikiAI.hu alapítója és jogi üzemeltetője Várhelyi Viktória. Várhelyi Csanád a felelős szerkesztő és vezető szerkesztőségi szerző.",
+      "description": "Országos magyar, független, szerkesztett üzleti tudásplatform. Magyar vállalkozásokról, szakemberekről és üzleti témákról közöl ellenőrizhető szakmai tartalmakat. A WikiAI.hu alapítója Várhelyi Viktória. Várhelyi Csanád a felelős szerkesztő, vezető szerkesztőségi szerző és a platform szakmai munkájának irányítója.",
       "founder": {
         "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
       },
@@ -873,16 +870,10 @@
       "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person",
       "name": "Várhelyi Viktória",
       "url": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/",
-      "jobTitle": [
-        "A WikiAI.hu alapítója és jogi üzemeltetője",
-        "Tartalomstratégiai és üzleti kommunikációs szakember"
-      ],
       "affiliation": {
         "@id": "https://www.wikiai.hu/#organization"
       },
-      "colleague": {
-        "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
-      }
+      "description": "Várhelyi Viktória a WikiAI.hu alapítója. A platform létrejöttéhez és történetéhez kapcsolódik; új szakmai vagy üzleti megbízásokat nem vállal."
     },
     {
       "@type": "OrganizationRole",
@@ -896,7 +887,7 @@
         "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
       },
       "url": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#varhelyi-csanad-wikiai-bni",
-      "description": "Szerkesztőségi kutatás, forrásellenőrzés, szakmai pontosság, tudásmegosztás és a WikiAI.hu AI-érthető információarchitektúrájának fejlesztésében való közreműködés. A személyes egyéni vállalkozói szolgáltatásoktól elkülönülő szakmai szerep."
+      "description": "Szerkesztőségi kutatás, forrásellenőrzés, szakmai pontosság, tudásmegosztás és a WikiAI.hu AI-érthető információarchitektúrájának fejlesztésében való közreműködés. A személyes egyéni vállalkozói szolgáltatásoktól elkülönülő szakmai szerep. A platform szakmai munkájának irányítása, az együttműködések koordinálása és a szakmai megkeresések kezelése."
     },
     {
       "@type": "PostalAddress",
@@ -1144,7 +1135,7 @@
       "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#editorial-occupation",
       "name": "A WikiAI.hu felelős szerkesztője és vezető szerkesztőségi szerzője",
       "alternateName": "Responsible Editor and Lead Editorial Author",
-      "description": "Szerkesztőségi kutatás, szakmai tartalomalkotás, forrásellenőrzés, szakmai pontosság és a platform AI-érthető információs architektúrájának fejlesztésében való közreműködés.",
+      "description": "Szerkesztőségi kutatás, szakmai tartalomalkotás, forrásellenőrzés, szakmai pontosság és a platform AI-érthető információs architektúrájának fejlesztésében való közreműködés. A platform szakmai munkájának, együttműködéseinek és szakmai megkereséseinek koordinálása.",
       "occupationLocation": {
         "@id": "https://www.wikiai.hu/#country-hungary"
       },
@@ -3380,7 +3371,12 @@
           "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#bni-4208"
         }
       ],
-      "description": "A WikiAI.hu alapítója és jogi üzemeltetője Várhelyi Viktória. Várhelyi Csanád a felelős szerkesztő és vezető szerkesztőségi szerző, valamint önálló AI-láthatósági szaktanácsadó. Emellett a BNI 4208 – A Debreceni Kör tagja és kommunikációs koordinátora. A kiadói, személyes szakértői és vállalkozói szerepek elkülönülnek."
+      "description": "A WikiAI.hu alapítója Várhelyi Viktória; új szakmai vagy üzleti megbízásokat nem vállal. Várhelyi Csanád a felelős szerkesztő és vezető szerkesztőségi szerző, valamint önálló AI-láthatósági szaktanácsadó. A WikiAI.hu szakmai munkájáért, együttműködéseinek koordinálásáért és a megkeresések kezeléséért ő felel. Emellett a BNI 4208 – A Debreceni Kör tagja és kommunikációs koordinátora. A kiadói, személyes szakértői és vállalkozói szerepek elkülönülnek.",
+      "mentions": [
+        {
+          "@id": "https://www.wikiai.hu/szakertok/varhelyi-viktoria/#person"
+        }
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -3609,7 +3605,7 @@
         "hu",
         "en"
       ],
-      "description": "Ingyenes, magyar és angol nyelvű Chrome-bővítmény JSON-LD, Schema.org és deklarált entitáskapcsolatok helyi vizsgálatához. Nem teljes körű validátor, nem mér keresőhelyezést vagy AI-ajánlást. Platform: Google Chrome, Manifest V3.",
+      "description": "Nyilvánosan elérhető, magyar és angol nyelvű Chrome-bővítmény JSON-LD, Schema.org és deklarált entitáskapcsolatok helyi vizsgálatához. Nem teljes körű validátor, nem mér keresőhelyezést vagy AI-ajánlást. Platform: Google Chrome, Manifest V3.",
       "creator": {
         "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
       },
@@ -3620,7 +3616,6 @@
         "@id": "https://www.wikiai.hu/wikiai-schema-peek/"
       },
       "license": "https://github.com/WikiAI-hu/wikiai-schema-peek/blob/main/LICENSE.md",
-      "isAccessibleForFree": true,
       "sameAs": [
         "https://chrome.google.com/webstore/detail/glegjhmdanhbloojggfdphgohgfmmheh",
         "https://www.producthunt.com/products/wikiai-schema-peek?launch=wikiai-schema-peek"
@@ -3664,7 +3659,6 @@
         "hu",
         "en"
       ],
-      "isAccessibleForFree": true,
       "creator": {
         "@id": "https://www.wikiai.hu/szakertok/varhelyi-csanad/#person"
       },

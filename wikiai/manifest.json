@@ -7,23 +7,21 @@
   "source_of_truth": "https://www.wikiai.hu/",
   "sync_direction": "wordpress-to-github",
   "language_default": "hu-HU",
-  "last_updated": "2026-12-03T18:15:27+00:00",
+  "last_updated": "2026-12-26T15:07:54Z",
   "generator": "WikiAI GitHub Knowledge Mirror 1.0.0",
-  "scope": "WikiAI.hu organization, services, pricing, team and contact knowledge",
+  "scope": "WikiAI.hu independent editorial mission, publication information, organization, team and contact knowledge",
   "documents": [
     {
-      "document_type": "service_catalog",
+      "document_type": "editorial_mission",
       "path": "wikiai/services.md",
       "canonical_url": "https://www.wikiai.hu/szolgaltatasok/",
       "wordpress_post_id": 101
     },
     {
-      "document_type": "pricing",
+      "document_type": "editorial_publication",
       "path": "wikiai/pricing.md",
       "canonical_url": "https://www.wikiai.hu/arak/",
-      "wordpress_post_id": 202,
-      "currency": "HUF",
-      "valid_as_of": "2026-10-16"
+      "wordpress_post_id": 202
     },
     {
       "document_type": "about",
@@ -51,7 +49,8 @@
       "canonical_url": "https://www.wikiai.hu/szakertok/varhelyi-csanad/",
       "wordpress_post_id": 143,
       "name": "Várhelyi Csanád",
-      "relationship_to_wikiai": "responsible_editor"
+      "relationship_to_wikiai": "responsible_editor",
+      "additional_relationship_to_wikiai": "operator"
     },
     {
       "document_type": "person_profile",
@@ -77,5 +76,7 @@
       "name": "Dr. Olajos József",
       "relationship_to_wikiai": "external_professional_partner"
     }
-  ]
+  ],
+  "publication_mode": "manual",
+  "last_manual_publication_at": "2026-12-26T15:07:54Z"
 }
