@@ -7,8 +7,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'wordpress/snippets/wikiai-virtual-llms-txt.php'
-      - 'wordpress/snippets/wikiai-hfcm-readonly-adapter.php'
       - '.github/workflows/audit-wikiai-machine-chain.yml'
       - '.github/scripts/audit_llms_documents.py'
       - '.github/scripts/test_audit_llms_documents.py'

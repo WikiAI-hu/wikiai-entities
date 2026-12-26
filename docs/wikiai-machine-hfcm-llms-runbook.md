@@ -25,7 +25,7 @@ The deprecated #57 (temporary writable HFCM bridge), #61 (temporary HFCM audit h
 
 ## Internal HFCM adapter
 
-Source: [wordpress/snippets/wikiai-hfcm-readonly-adapter.php](../wordpress/snippets/wikiai-hfcm-readonly-adapter.php)
+Source: the live, privately maintained WordPress Code Snippet (implementation not distributed in this public knowledge mirror).
 
 Endpoints:
 - GET `/wp-json/wikiai-hfcm/v1/list`
@@ -35,7 +35,7 @@ They are read-only. The source is accessible only to authorized administrators o
 
 ## HFCM source watchdog
 
-Source: [wordpress/snippets/wikiai-hfcm-consistency-watchdog.php](../wordpress/snippets/wikiai-hfcm-consistency-watchdog.php)
+Source: the live, privately maintained WordPress Code Snippet (implementation not distributed in this public knowledge mirror).
 
 WordPress cron event: `wikiai_hfcm_watchdog_tick`, custom recurrence `wikiai_hfcm_15min` (900 seconds). WP-Cron runs when traffic or server cron triggers it; do not promise precise 15-minute execution.
 
@@ -55,7 +55,7 @@ Be careful with forced regeneration; no bulk destructive tool is exposed. The cu
 
 ## Virtual llms.txt
 
-Source: [wordpress/snippets/wikiai-virtual-llms-txt.php](../wordpress/snippets/wikiai-virtual-llms-txt.php)
+Source: the live, privately maintained WordPress Code Snippet (implementation not distributed in this public knowledge mirror).
 
 The original Code Snippets #102 is backed up **inactive** as #131, for rollback. Do **not** enable both at the same time because they declare the same PHP functions.
 
@@ -88,7 +88,6 @@ The live audit checks both virtual TXT endpoints. The short index must link to t
 The former first-party HFCM writing audit retried a parseable HTML response that temporarily omitted the expected graph up to twice (3 and 6 seconds). It is disabled. For manual review, persistent omissions, malformed/conflicting graphs, failed identity checks and source/mirror differences block publication; retain the last verified mirror.
 
 - [Daily machine/llms security and discovery audit](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/audit-wikiai-machine-chain.yml)
-- [PHP syntax lint](https://github.com/WikiAI-hu/wikiai-entities/actions/workflows/lint-wikiai-php.yml)
 - [Historical automatic JSON-LD mirror health](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-status.json)
 - [Verified business mirror registry (manual updates)](https://github.com/WikiAI-hu/wikiai-entities/blob/main/jsonld-sync-manifest.json)
 - [Current knowledge mirror](https://github.com/WikiAI-hu/wikiai-entities/blob/main/wikiai/manifest.json)

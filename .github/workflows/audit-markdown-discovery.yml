@@ -7,7 +7,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'wordpress/snippets/wikiai-markdown-head-discovery.php'
       - '.github/workflows/audit-markdown-discovery.yml'
 
 permissions:

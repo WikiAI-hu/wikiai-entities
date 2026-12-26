@@ -78,7 +78,7 @@ Canonical search-engine URLs remain the live WordPress pages, not GitHub Markdow
 
 ## HTML HEAD Markdown discovery (2026-10-17)
 
-After uninstalling the old Knowledge Sync WordPress plugin, the corresponding site-side link discovery was moved to **Code Snippets #128: WikiAI - Global GitHub Markdown Head Discovery**, version 1.1.0. Its authoritative PHP source is versioned at [wordpress/snippets/wikiai-markdown-head-discovery.php](../wordpress/snippets/wikiai-markdown-head-discovery.php).
+After uninstalling the old Knowledge Sync WordPress plugin, the corresponding site-side link discovery was moved to **Code Snippets #128: WikiAI - Global GitHub Markdown Head Discovery**, version 1.1.0. The implementation is maintained privately in WordPress and is not published in the public knowledge mirror. The live link-discovery behavior and its public audit remain unchanged.
 
 - Published organizational pages #101, #202, #21, #22 and #23: GitHub mirror alternate links to their fixed Markdown files.
 - All published expert profiles under /szakertok/SLUG/: dynamically generated GitHub mirror alternate links to wikiai/people/SLUG.md.

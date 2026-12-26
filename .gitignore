@@ -36,3 +36,6 @@ temp/
 
 # Live WordPress uploads are served from the website, not committed as source
 wp-content/uploads/
+
+# Private WordPress implementation source, not part of the public entity mirror
+/wordpress/snippets/
