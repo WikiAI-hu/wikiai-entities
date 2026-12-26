@@ -17,7 +17,7 @@ The October redirect is historical, not current policy. The personal domain has 
 - WikiAI.hu, Organization: https://www.wikiai.hu/#organization
 - WikiAI.hu, WebSite: https://www.wikiai.hu/#website
 
-Várhelyi Viktória founded and operates WikiAI.hu. Várhelyi Csanád is responsible editor and lead editorial author, and independently provides professional services. Do not conflate either person, the sole proprietorship, and the WikiAI publisher.
+Várhelyi Viktória founded WikiAI.hu and now has solely the founder relationship. Várhelyi Csanád is its operator, responsible editor and lead editorial author, and independently provides professional services. Do not conflate either person, the sole proprietorship, and the WikiAI publisher.
 
 ## Source and mirror policy
 

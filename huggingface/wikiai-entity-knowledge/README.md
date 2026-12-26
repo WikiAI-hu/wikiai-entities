@@ -26,7 +26,7 @@ configs:
 
 # WikiAI.hu Public Entity Knowledge
 
-**Version 0.1.0 – 22 October 2026.** The publisher is **[WikiAI.hu](https://www.wikiai.hu/)**, a Hungarian editorial business knowledge and AI-visibility platform. The Hugging Face organization owner for this release should be **[wikiaihu](https://huggingface.co/wikiaihu)**.
+**Version 0.1.1 – 26 December 2026.** Original external-business snapshot: 22 October 2026. The publisher is **[WikiAI.hu](https://www.wikiai.hu/)**, a Hungarian editorial business knowledge and AI-visibility platform. The Hugging Face organization owner for this release should be **[wikiaihu](https://huggingface.co/wikiaihu)**.
 
 **Status:** Prepared Hugging Face Dataset release. This source folder in GitHub does **not** mean the dataset has already been published at Hugging Face.
 
@@ -37,7 +37,7 @@ A source-linked **entity-discovery metadata corpus**, mainly in Hungarian, for e
 This snapshot contains **26 records** with two independent configurations:
 
 - **`business_profiles`** – 17 externally described Hungarian business profiles, from independently maintained WikiAI.hu editorial pages.
-- **`wikiai_knowledge`** – 9 WikiAI organization/website, team, person-profile, services, contact, pricing and platform documents.
+- **`wikiai_knowledge`** – 9 WikiAI organization/website, team, person-profile, editorial mission, publication information, contact and platform documents.
 
 The WikiAI organization profile records a **source-reported Google Place ID**, which has not been independently validated via the Google Places API. Other identifiers are included only when present in the original manifest.
 
@@ -47,8 +47,8 @@ All dataset records use the same flat JSONL schema. The main columns are `record
 
 - **Primary editorial authority:** https://www.wikiai.hu/
 - **Secondary GitHub source:** https://github.com/WikiAI-hu/wikiai-entities
-- **Pinned GitHub source revision:** [454892330dbe09dc73ce3ee1bad7b99cda12f06e](https://github.com/WikiAI-hu/wikiai-entities/commit/454892330dbe09dc73ce3ee1bad7b99cda12f06e)
-- **Snapshot built:** 2026-10-22, from publicly published GitHub Markdown mirrors.
+- **Pinned source revisions:** external business records [454892330dbe09dc73ce3ee1bad7b99cda12f06e](https://github.com/WikiAI-hu/wikiai-entities/commit/454892330dbe09dc73ce3ee1bad7b99cda12f06e); WikiAI first-party records [ca92d2940d7fb713d43b68cbc6537ad8f3a40b06](https://github.com/WikiAI-hu/wikiai-entities/commit/ca92d2940d7fb713d43b68cbc6537ad8f3a40b06). Each record identifies its own source commit.
+- **Snapshot dates:** 2026-10-22 (external business records) and 2026-12-26 (refreshed WikiAI first-party records), from publicly published GitHub Markdown mirrors. The refreshed organization, publication and founder records reflect the current independent editorial platform and its distinct operator.
 - Descriptions are **short, source-derived excerpts** with Markdown formatting lightly removed. They are **not full original articles**, and they have not been independently fact-checked for this release.
 - Business pages are *WikiAI editorial third-party descriptions*, not self-authored statements by the organizations concerned.
 - Prices, business details, organizational roles and contact information **may change**; follow the canonical URL to verify current status.
@@ -88,7 +88,7 @@ The `train` split name is a conventional Hugging Face data split, **not permissi
 - [Official WikiAI.hu organization profile](https://www.wikiai.hu/wikiai-hu/)
 - [WikiAI Entity Lab – Hugging Face Space](https://huggingface.co/spaces/wikiaihu/entity-lab)
 - [WikiAI-hu GitHub entity knowledge mirrors](https://github.com/WikiAI-hu/wikiai-entities)
-- [Várhelyi Csanád – responsible editor and lead editorial author](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
+- [Várhelyi Csanád – operator, responsible editor and lead editorial author](https://www.wikiai.hu/szakertok/varhelyi-csanad/)
 - [Várhelyi Viktória – WikiAI founder](https://www.wikiai.hu/szakertok/varhelyi-viktoria/)
 
 **Entity boundary:** the WikiAI publishing organization, its editorial staff and their independent businesses are related but distinct entities. The inclusion of a record, Place ID, personal profile or third-party business description is not a promise of search ranking, Google Knowledge Panel appearance or AI assistant citations.
@@ -97,4 +97,4 @@ The `train` split name is a conventional Hugging Face data split, **not permissi
 
 ## Magyar összefoglaló
 
-A WikiAI.hu nyilvános üzleti és szervezeti adatainak **forráshivatkozásokkal ellátott, 2026. október 22-i pillanatképe**: 17 külső vállalkozásprofil és 9 WikiAI-szervezeti/szakmai dokumentum. Az elsődleges hiteles forrás a WikiAI.hu WordPress-oldala, a GitHub másodlagos tükör, a Hugging Face pedig a kézi feltöltés után további adatkészlet-megjelenési felület. Az adatok változhatnak; azokat a kanonikus oldalon kell visszaellenőrizni. **A forrásoldalak szerzői jogai és az újrafelhasználás feltételei nem változnak meg a Dataset közzétételével.**
+A WikiAI.hu nyilvános üzleti és szervezeti adatainak **forráshivatkozásokkal ellátott, 2026. október 22-i külső vállalkozási és 2026. december 26-i frissített WikiAI-pillanatképe**: 17 külső vállalkozásprofil és 9 WikiAI-szervezeti/szakmai dokumentum. Az elsődleges hiteles forrás a WikiAI.hu WordPress-oldala, a GitHub másodlagos tükör, a Hugging Face pedig a kézi feltöltés után további adatkészlet-megjelenési felület. Az adatok változhatnak; azokat a kanonikus oldalon kell visszaellenőrizni. **A forrásoldalak szerzői jogai és az újrafelhasználás feltételei nem változnak meg a Dataset közzétételével.**

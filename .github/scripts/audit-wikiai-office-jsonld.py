@@ -194,7 +194,7 @@ def validate(path, minimum, mirrored_graph=None):
 def validate_directory_or_profile(path):
     canonical = BASE + path
     kind = "CollectionPage" if path == "/szakertok/" else "ProfilePage"
-    minimum = 18 if kind == "CollectionPage" else (30 if path.endswith(("/varhelyi-csanad/", "/varhelyi-viktoria/")) else 12 if path.endswith("/dr-olajos-jozsef/") else 4)
+    minimum = 18 if kind == "CollectionPage" else (30 if path.endswith("/varhelyi-csanad/") else 15 if path.endswith("/varhelyi-viktoria/") else 12 if path.endswith("/dr-olajos-jozsef/") else 4)
     candidates = []
     for document in read_head(path):
         graph = document.get("@graph")
@@ -244,6 +244,8 @@ def validate_directory_or_profile(path):
             if (person.get("url") != canonical
                     or person.get("mainEntityOfPage") != {"@id": page["@id"]}):
                 raise ValueError("Unexpected founder profile URL or primary page")
+            if any(key in person for key in ("hasOccupation", "makesOffer", "hasOfferCatalog", "worksFor", "jobTitle", "telephone", "taxID")):
+                raise ValueError("Founder-only profile contains an obsolete occupational or commercial role")
             if "https://www.varhelyicsanad.hu/varhelyi-viktoria.html" in json.dumps(document, ensure_ascii=False):
                 raise ValueError("Founder profile contains a retired URL")
         if path.endswith("/varhelyi-csanad/"):

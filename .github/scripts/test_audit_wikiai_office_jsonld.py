@@ -191,10 +191,15 @@ class OfficialMirrorTests(unittest.TestCase):
             {"@type": "ProfilePage", "@id": canonical + "#webpage", "url": canonical,
              "mainEntity": {"@id": mod.FOUNDER}, "publisher": {"@id": mod.ORG}}, person,
             {"@type": "Organization", "@id": mod.ORG, "name": "WikiAI.hu", "founder": {"@id": mod.FOUNDER}},
-        ] + [{"@type": "Thing", "@id": canonical + "#fixture-" + str(i)} for i in range(27)]}
+        ] + [{"@type": "Thing", "@id": canonical + "#fixture-" + str(i)} for i in range(12)]}
         self.assertEqual(mod.MIRRORS[path].as_posix(), "wikiai/people/varhelyi-viktoria.jsonld")
         with patch.object(mod, "fetch", return_value=html(graph)):
             self.assertEqual(mod.validate_directory_or_profile(path), graph)
+        person["jobTitle"] = "Retired professional role"
+        with patch.object(mod, "fetch", return_value=html(graph)):
+            with self.assertRaisesRegex(ValueError, "Founder-only profile"):
+                mod.validate_directory_or_profile(path)
+        del person["jobTitle"]
         person["url"] = mod.LEGACY_FOUNDER.split("#")[0]
         with patch.object(mod, "fetch", return_value=html(graph)):
             with self.assertRaisesRegex(ValueError, "Unexpected founder profile URL"):

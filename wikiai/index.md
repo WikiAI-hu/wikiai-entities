@@ -42,6 +42,7 @@ A WikiAI.hu WordPress-webhelye az elsődleges forrás. A GitHub másodlagos, ver
 
 ## Személyes JSON-LD-tükrök
 
+- [Várhelyi Viktória – alapítói JSON-LD](people/varhelyi-viktoria.jsonld)
 - [Simon Imre – személyes JSON-LD](people/simon-imre.jsonld)
 - [Dr. Olajos József – személyes JSON-LD](people/dr-olajos-jozsef.jsonld)
 

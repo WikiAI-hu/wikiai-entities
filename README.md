@@ -123,6 +123,7 @@ The WordPress pages and their active HFCM structured data are the first-party so
 - [WikiAI.hu official platform JSON-LD](wikiai/wikiai-hu.jsonld) — https://www.wikiai.hu/wikiai-hu/
 - [WikiAI.hu platform JSON-LD compatibility path](entities/wikiai-hu.jsonld) — identical first-party snapshot of the official platform graph, maintained for the URL cited in the live HFCM graph; not a separate external-business registry record.
 - [Munkatársaink team JSON-LD](wikiai/team.jsonld) — https://www.wikiai.hu/szakertok/
+- [Várhelyi Viktória founder profile JSON-LD](wikiai/people/varhelyi-viktoria.jsonld) — https://www.wikiai.hu/szakertok/varhelyi-viktoria/
 - [Simon Imre person profile JSON-LD](wikiai/people/simon-imre.jsonld) — https://www.wikiai.hu/szakertok/simon-imre/
 - [Dr. Olajos József person profile JSON-LD](wikiai/people/dr-olajos-jozsef.jsonld) — https://www.wikiai.hu/szakertok/dr-olajos-jozsef/ · [Markdown](wikiai/people/dr-olajos-jozsef.md)
 - [Várhelyi Csanád deep Person/ProfilePage JSON-LD snapshot](wikiai/people/varhelyi-csanad.jsonld) — https://www.wikiai.hu/szakertok/varhelyi-csanad/ (validated live-source snapshot)

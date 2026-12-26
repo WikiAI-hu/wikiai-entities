@@ -61,11 +61,17 @@ def validate(root):
                     "Expert role mismatch: " + rel)
     for rel in ("wikiai/about.md", "wikiai/contact.md", "wikiai/pricing.md"):
         body = (root / rel).read_text(encoding="utf-8")
-        low = body.lower()
-        require("70 226 4545" in body and "70 778 4012" in body, "Public contact number missing: " + rel)
-        require("elsődleges mobil" in low and "másodlagos mobil" in low,
-                "Explicit phone priority missing: " + rel)
-        require(low.index("elsődleges mobil") < low.index("másodlagos mobil"), "Phone priority order wrong: " + rel)
+        digits = re.sub(r"[^0-9]", "", body)
+        require("36707784012" not in digits, "Retired contact number present: " + rel)
+    contact = (root / "wikiai/contact.md").read_text(encoding="utf-8")
+    require("+36 70 226 4545" in contact and "info@wikiai.hu" in contact,
+            "Current central contact missing: wikiai/contact.md")
+    for path, kind in (("wikiai/services.md", "editorial_mission"),
+                       ("wikiai/pricing.md", "editorial_publication")):
+        entry = next(x for x in docs if x["path"] == path)
+        require(entry["document_type"] == kind, "Outdated portal document type: " + path)
+        require("currency" not in entry and "valid_as_of" not in entry,
+                "Outdated portal price metadata: " + path)
     print("Knowledge mirror verified:", len(docs), "core pages and", len(people), "published people")
 
 

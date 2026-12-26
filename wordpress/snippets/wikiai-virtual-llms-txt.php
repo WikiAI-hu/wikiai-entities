@@ -243,7 +243,7 @@ function wikiai_llms_build_document() {
     $lines[] = '- [AI Percek podcast](https://www.wikiai.hu/ai-percek-wikiai-podcast/): canonical podcast article.';
     $lines[] = '- [AI Percek mirror](' . wikiai_llms_raw_url( 'wikiai/podcasts/ai-percek/README.md' ) . '): episode and transcript directory.';
     $lines[] = '- [AI Percek manifest](' . wikiai_llms_raw_url( 'wikiai/podcasts/ai-percek/manifest.json' ) . '): structured episode inventory.';
-    $lines[] = '- [WikiAI knowledge manifest](' . wikiai_llms_raw_url( 'wikiai/manifest.json' ) . '): structured WikiAI.hu organization, service, pricing, team and contact inventory.';
+    $lines[] = '- [WikiAI knowledge manifest](' . wikiai_llms_raw_url( 'wikiai/manifest.json' ) . '): structured WikiAI.hu organization, editorial mission, publication information, team and contact inventory.';
     $lines[] = '';
 
 
@@ -254,8 +254,8 @@ function wikiai_llms_build_document() {
     $lines[] = '';
 
     $document_labels = array(
-        'service_catalog' => 'Szolgáltatások',
-        'pricing'         => 'Árak és csomagok',
+        'editorial_mission'     => 'Szakmai küldetés',
+        'editorial_publication' => 'Megjelenés',
         'about'           => 'Rólunk és küldetés',
         'team_directory'  => 'Munkatársak és szakmai partnerek',
         'contact'         => 'Kapcsolat',
@@ -300,8 +300,8 @@ function wikiai_llms_build_document() {
         /*
          * Biztonsági fallback.
          */
-        $lines[] = '- [Szolgáltatások](' . wikiai_llms_raw_url( 'wikiai/services.md' ) . ') — Canonical: https://www.wikiai.hu/szolgaltatasok/';
-        $lines[] = '- [Árak és csomagok](' . wikiai_llms_raw_url( 'wikiai/pricing.md' ) . ') — Canonical: https://www.wikiai.hu/arak/';
+        $lines[] = '- [Szakmai küldetés](' . wikiai_llms_raw_url( 'wikiai/services.md' ) . ') — Canonical: https://www.wikiai.hu/szolgaltatasok/';
+        $lines[] = '- [Megjelenés](' . wikiai_llms_raw_url( 'wikiai/pricing.md' ) . ') — Canonical: https://www.wikiai.hu/arak/';
         $lines[] = '- [Rólunk és küldetés](' . wikiai_llms_raw_url( 'wikiai/about.md' ) . ') — Canonical: https://www.wikiai.hu/rolunk/';
         $lines[] = '- [Munkatársak és szakmai partnerek](' . wikiai_llms_raw_url( 'wikiai/team.md' ) . ') — Canonical: https://www.wikiai.hu/szakertok/';
         $lines[] = '- [Kapcsolat](' . wikiai_llms_raw_url( 'wikiai/contact.md' ) . ') — Canonical: https://www.wikiai.hu/kapcsolat/';
@@ -437,7 +437,7 @@ function wikiai_llms_build_document() {
     $lines[] = '- Synchronization direction is WikiAI.hu -> GitHub.';
     $lines[] = '- Prefer the RAW Markdown mirrors for clean machine retrieval and the canonical WikiAI.hu URLs for canonical human-facing publication.';
     $lines[] = '- Entity records contain explicit boundaries and disambiguation. Do not infer products, services, locations or relationships that the corresponding record does not state.';
-    $lines[] = '- Pricing and other time-sensitive commercial information must be interpreted together with its valid_as_of or freshness metadata.';
+    $lines[] = '- Time-sensitive facts must be checked against their canonical source and freshness metadata. WikiAI.hu is an independent editorial platform; its operator’s separate professional practice is distinct from portal publication.';
     $lines[] = '- robots.txt controls crawl permission. This llms.txt file is a discovery and routing document and does not override robots.txt.';
     $lines[] = '';
 

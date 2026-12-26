@@ -22,8 +22,8 @@ def page(post_id, slug, title, url=None, modified="2026-10-17T08:00:00"):
 
 def pages():
     p = [
-        page(101,"szolgaltatasok","Szolgáltatások"),
-        page(202,"arak","Árak"),
+        page(101,"szolgaltatasok","Szakmai küldetés"),
+        page(202,"arak","Megjelenés"),
         page(21,"rolunk","Rólunk"),
         page(22,"szakertok","Munkatársaink"),
         page(23,"kapcsolat","Kapcsolat"),

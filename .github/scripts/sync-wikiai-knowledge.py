@@ -31,8 +31,8 @@ INDEX = ROOT / "wikiai/index.md"
 
 # Fixed organizational pages; experts themselves are discovered dynamically.
 CORE = [
-    (101, "service_catalog", "wikiai/services.md", "szolgaltatasok"),
-    (202, "pricing", "wikiai/pricing.md", "arak"),
+    (101, "editorial_mission", "wikiai/services.md", "szolgaltatasok"),
+    (202, "editorial_publication", "wikiai/pricing.md", "arak"),
     (21, "about", "wikiai/about.md", "rolunk"),
     (22, "team_directory", "wikiai/team.md", "szakertok"),
     (23, "contact", "wikiai/contact.md", "kapcsolat"),
@@ -220,8 +220,8 @@ def to_markdown(record, page, role, now):
     ]
     if doctype == "person_profile":
         fields.append(("relationship_to_wikiai", role))
-    if doctype == "pricing":
-        fields.append(("currency", "HUF"))
+        if page["id"] == 143:
+            fields.append(("additional_relationship_to_wikiai", "operator"))
     head = ["---"] + [f"{key}: {int(value) if key == 'source_post_id' else front_matter_value(value)}"
                         for key, value in fields] + ["---", "", "# " + name, ""]
     return "\n".join(head) + document + "\n"
@@ -229,7 +229,7 @@ def to_markdown(record, page, role, now):
 
 def make_person_entry(record, role):
     p, _, path, _ = record
-    return {
+    entry = {
         "document_type": "person_profile",
         "path": path,
         "canonical_url": canonical(p["link"]),
@@ -237,18 +237,17 @@ def make_person_entry(record, role):
         "name": cleaned_title(p["title"]["rendered"]),
         "relationship_to_wikiai": role,
     }
+    if p["id"] == 143:
+        entry["additional_relationship_to_wikiai"] = "operator"
+    return entry
 
 
 def make_document_entry(record, existing_docs):
     p, kind, path, _ = record
-    old = next((x for x in existing_docs if x.get("path") == path), {})
     entry = {
         "document_type": kind, "path": path, "canonical_url": canonical(p["link"]),
         "wordpress_post_id": p["id"],
     }
-    for key in ("currency", "valid_as_of"):
-        if key in old:
-            entry[key] = old[key]
     return entry
 
 
